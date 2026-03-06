@@ -27,7 +27,8 @@
 <li>Paste <strong>Client ID</strong> and <strong>Client Secret</strong> into the IGDB section</li>
 <li>Tap <strong>Verify Connection</strong></li>
 </ol>
-&lt;!-- ![App credentials screen](screenshot) --&gt;
+<img width="951" height="536" alt="igdb setting" src="https://github.com/user-attachments/assets/206e4d90-4596-4389-a16d-a49fbe74e366" />
+
 <p>✅ Done! You now have access to 250,000+ games across 220 platforms.</p>
 <h3>Troubleshooting</h3>
 <ul>
