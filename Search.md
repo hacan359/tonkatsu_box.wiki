@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Search</h1>
 <p>The Search screen lets you find games, movies, TV shows, anime, and visual novels across multiple databases.</p>
 <h2>Overview</h2>
 &lt;!-- ![Search screen](screenshot) --&gt;
