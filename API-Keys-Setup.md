@@ -7,7 +7,7 @@
 <ol>
 <li>Go to <a href="https://dev.twitch.tv/console">dev.twitch.tv/console</a> and log in (or create a free Twitch account)</li>
 </ol>
-&lt;!-- ![Twitch console](screenshot) --&gt;
+
 <ol start="2">
 <li>Click <strong>Register Your Application</strong></li>
 <li>Fill in the form:
