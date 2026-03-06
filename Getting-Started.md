@@ -9,11 +9,10 @@
 2. Install and launch the app
 
 ## Welcome Wizard
-<img width="951" height="536" alt="WIZARD" src="https://github.com/user-attachments/assets/829c6557-ffcd-4a23-a68a-1db9801becfb" />
 
 The first time you open the app, a 6-step wizard will guide you through setup.
 
-<!-- ![Welcome Wizard](screenshot) -->
+<img width="951" height="536" alt="WIZARD" src="https://github.com/user-attachments/assets/829c6557-ffcd-4a23-a68a-1db9801becfb" />
 
 **Step 1 — Welcome**: Overview of the app and its features. Just read and tap **Next**.
 
@@ -35,7 +34,7 @@ The first time you open the app, a 6-step wizard will guide you through setup.
 
 Go to the **Search** tab. Pick a source from the dropdown (Movies, TV Shows, Games, Anime, Visual Novels). Type a title.
 
-<!-- ![Search screen](screenshot) -->
+<img width="951" height="536" alt="search screen" src="https://github.com/user-attachments/assets/76e94bcd-8862-4593-92b8-bad3824de8f2" />
 
 ### 2. Add to a collection
 
