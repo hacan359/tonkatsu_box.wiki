@@ -1,5 +1,3 @@
-# Settings
-
 The Settings screen is organized into sections. Access it from the **Settings** tab (gear icon).
 
 ## Profile
