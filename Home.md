@@ -2,7 +2,8 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Tonkatsu Box</h1>
 <p>Free, open-source collection manager for games, movies, TV shows, anime, and visual novels.</p>
-![01-main-all](https://github.com/user-attachments/assets/e5d253cb-78e9-4f69-a7f7-c386f2b61148)
+![01-main-all](https://github.com/user-attachments/assets/979e468b-70f8-4b63-9af9-92be99561deb)
+
 <p>🇬🇧 <strong>[[English documentation|Getting-Started]]</strong> | 🇷🇺 <strong>[[Документация на русском|Getting-Started-RU]]</strong></p>
 <h2>Quick links</h2>
 
