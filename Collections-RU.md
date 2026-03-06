@@ -107,7 +107,7 @@
 
 ### Из готовых коллекций
 
-1. Скачайте `.xcollx` файл с [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+1. Скачайте `.xcollx` файл с [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 2. В приложении: **Коллекции** → **Импорт** → выберите файл
 3. Библиотека импортируется с обложками и метаданными
 
