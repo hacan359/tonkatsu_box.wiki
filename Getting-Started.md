@@ -52,7 +52,7 @@ Switch to the **Collections** tab. Open your collection. You'll see a grid of it
 
 Tap any item to open its details. Set a status (playing, completed, dropped...), rate it 1-10, and add personal notes.
 
-<!-- ![Item details](screenshot) -->
+<img width="951" height="536" alt="detail" src="https://github.com/user-attachments/assets/3516ded8-18bb-40a3-84fb-166f7a2b3466" />
 
 ## What works without API keys?
 
