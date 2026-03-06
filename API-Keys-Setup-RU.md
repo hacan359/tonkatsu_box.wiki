@@ -85,7 +85,7 @@ IGDB принадлежит Twitch (Amazon), поэтому нужен акка�
 
 ### Пошаговая инструкция
 
-1. Перейдите на [[dev.twitch.tv/console](https://dev.twitch.tv/console)](https://dev.twitch.tv/console) и войдите (или создайте бесплатный аккаунт Twitch)
+1. Перейдите на [dev.twitch.tv/console](https://dev.twitch.tv/console) и войдите (или создайте бесплатный аккаунт Twitch)
 
 <!-- ![Консоль Twitch](screenshot) -->
 
@@ -116,7 +116,7 @@ IGDB принадлежит Twitch (Amazon), поэтому нужен акка�
 
 ## TMDB — для фильмов, сериалов и аниме (рекомендуется)
 
-1. Перейдите на [[themoviedb.org](https://www.themoviedb.org/)](https://www.themoviedb.org/) и создайте бесплатный аккаунт
+1. Перейдите на [themoviedb.org](https://www.themoviedb.org/) и создайте бесплатный аккаунт
 2. В профиле TMDB: **Settings → API**
 3. Нажмите **Request an API Key** → выберите **Developer**
 4. Заполните форму (любые данные — для личного использования)
@@ -139,7 +139,7 @@ IGDB принадлежит Twitch (Amazon), поэтому нужен акка�
 
 ## SteamGridDB — для арта игр на досках (опционально)
 
-1. Перейдите на [[steamgriddb.com](https://www.steamgriddb.com/)](https://www.steamgriddb.com/) и создайте бесплатный аккаунт
+1. Перейдите на [steamgriddb.com](https://www.steamgriddb.com/) и создайте бесплатный аккаунт
 2. Перейдите в **Preferences → API**
 3. Скопируйте ваш **API Key**
 4. В Tonkatsu Box: **Настройки → API ключи → секция SteamGridDB** → вставьте
