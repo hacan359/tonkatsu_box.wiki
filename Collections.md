@@ -107,7 +107,7 @@ The Collections tab shows all your collections as visual cards. Each card shows 
 
 ### From pre-made collection files
 
-1. Download a `.xcollx` file from [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+1. Download a `.xcollx` file from [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 2. In the app: **Collections** → **Import** → select the file
 3. The entire library imports with covers and metadata
 
