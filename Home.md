@@ -1,26 +1,24 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Tonkatsu Box</h1>
-
-![01-main-all](https://github.com/user-attachments/assets/e5d253cb-78e9-4f69-a7f7-c386f2b61148)
-
 <p>Free, open-source collection manager for games, movies, TV shows, anime, and visual novels.</p>
-<p>🇬🇧 <strong><a href="https://claude.ai/chat/Getting-Started">English documentation</a></strong> | 🇷🇺 <strong><a href="https://claude.ai/chat/Getting-Started-RU">Документация на русском</a></strong></p>
+![01-main-all](https://github.com/user-attachments/assets/e5d253cb-78e9-4f69-a7f7-c386f2b61148)
+<p>🇬🇧 <strong>[[English documentation|Getting-Started]]</strong> | 🇷🇺 <strong>[[Документация на русском|Getting-Started-RU]]</strong></p>
 <h2>Quick links</h2>
 
   | English | Русский
 -- | -- | --
-🚀 | Getting Started | Быстрый старт
-🔑 | API Keys Setup | Настройка API ключей
-📦 | Collections | Коллекции
-🔍 | Search | Поиск
-📋 | Item Details | Детали элемента
-🎨 | Canvas Board | Визуальные доски
-📝 | Wishlist | Список желаний
-📥 | Import / Export | Импорт / Экспорт
-📺 | Trakt Import | Импорт из Trakt
-⚙️ | Settings | Настройки
-❓ | FAQ | FAQ
+🚀 | [[Getting Started | Getting-Started]]
+🔑 | [[API Keys Setup | API-Keys-Setup]]
+📦 | [[Collections | Collections]]
+🔍 | [[Search | Search]]
+📋 | [[Item Details | Item-Details]]
+🎨 | [[Canvas Board | Canvas-Board]]
+📝 | [[Wishlist | Wishlist]]
+📥 | [[Import / Export | Import-Export]]
+📺 | [[Trakt Import | Trakt-Import]]
+⚙️ | [[Settings | Settings]]
+❓ | [[FAQ | FAQ]]
 
 
 <h2>Download</h2>
@@ -39,23 +37,23 @@
 
 Free, open-source collection manager for games, movies, TV shows, anime, and visual novels.
 
-🇬🇧 **[[English documentation](https://claude.ai/chat/Getting-Started)](Getting-Started)** | 🇷🇺 **[[Документация на русском](https://claude.ai/chat/Getting-Started-RU)](Getting-Started-RU)**
+🇬🇧 **[[English documentation|Getting-Started]]** | 🇷🇺 **[[Документация на русском|Getting-Started-RU]]**
 
 ## Quick links
 
 | | English | Русский |
 |---|---|---|
-| 🚀 | [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started) | [[Быстрый старт](https://claude.ai/chat/Getting-Started-RU)](Getting-Started-RU) |
-| 🔑 | [[API Keys Setup](https://claude.ai/chat/API-Keys-Setup)](API-Keys-Setup) | [[Настройка API ключей](https://claude.ai/chat/API-Keys-Setup-RU)](API-Keys-Setup-RU) |
-| 📦 | [[Collections](https://claude.ai/chat/Collections)](Collections) | [[Коллекции](https://claude.ai/chat/Collections-RU)](Collections-RU) |
-| 🔍 | [[Search](https://claude.ai/chat/Search)](Search) | [[Поиск](https://claude.ai/chat/Search-RU)](Search-RU) |
-| 📋 | [[Item Details](https://claude.ai/chat/Item-Details)](Item-Details) | [[Детали элемента](https://claude.ai/chat/Item-Details-RU)](Item-Details-RU) |
-| 🎨 | [[Canvas Board](https://claude.ai/chat/Canvas-Board)](Canvas-Board) | [[Визуальные доски](https://claude.ai/chat/Canvas-Board-RU)](Canvas-Board-RU) |
-| 📝 | [[Wishlist](https://claude.ai/chat/Wishlist)](Wishlist) | [[Список желаний](https://claude.ai/chat/Wishlist-RU)](Wishlist-RU) |
-| 📥 | [[Import / Export](https://claude.ai/chat/Import-Export)](Import-Export) | [[Импорт / Экспорт](https://claude.ai/chat/Import-Export-RU)](Import-Export-RU) |
-| 📺 | [[Trakt Import](https://claude.ai/chat/Trakt-Import)](Trakt-Import) | [[Импорт из Trakt](https://claude.ai/chat/Trakt-Import-RU)](Trakt-Import-RU) |
-| ⚙️ | [[Settings](https://claude.ai/chat/Settings)](Settings) | [[Настройки](https://claude.ai/chat/Settings-RU)](Settings-RU) |
-| ❓ | [[FAQ](https://claude.ai/chat/FAQ)]([FAQ](https://claude.ai/chat/FAQ)) | [FAQ](FAQ) |
+| 🚀 | [[Getting Started|Getting-Started]] | [[Быстрый старт|Getting-Started-RU]] |
+| 🔑 | [[API Keys Setup|API-Keys-Setup]] | [[Настройка API ключей|API-Keys-Setup-RU]] |
+| 📦 | [[Collections|Collections]] | [[Коллекции|Collections-RU]] |
+| 🔍 | [[Search|Search]] | [[Поиск|Search-RU]] |
+| 📋 | [[Item Details|Item-Details]] | [[Детали элемента|Item-Details-RU]] |
+| 🎨 | [[Canvas Board|Canvas-Board]] | [[Визуальные доски|Canvas-Board-RU]] |
+| 📝 | [[Wishlist|Wishlist]] | [[Список желаний|Wishlist-RU]] |
+| 📥 | [[Import / Export|Import-Export]] | [[Импорт / Экспорт|Import-Export-RU]] |
+| 📺 | [[Trakt Import|Trakt-Import]] | [[Импорт из Trakt|Trakt-Import-RU]] |
+| ⚙️ | [[Settings|Settings]] | [[Настройки|Settings-RU]] |
+| ❓ | [[FAQ|FAQ]] | [[FAQ|FAQ]] |
 
 ## Download
 
@@ -64,6 +62,6 @@ Free, open-source collection manager for games, movies, TV shows, anime, and vis
 
 ## Links
 
-* [GitHub Repository](https://github.com/hacan359/tonkatsu_box)
-* [Pre-made Collections](https://github.com/hacan359/tonkatsu-collections)
-* [Report a Bug](https://github.com/hacan359/tonkatsu_box/issues)
+* [[GitHub Repository](https://github.com/hacan359/tonkatsu_box)](https://github.com/hacan359/tonkatsu_box)
+* [[Pre-made Collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+* [[Report a Bug](https://github.com/hacan359/tonkatsu_box/issues)](https://github.com/hacan359/tonkatsu_box/issues)
