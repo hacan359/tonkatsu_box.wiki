@@ -1,5 +1,3 @@
-# Item Details
-
 The detail screen shows everything about a single item in your collection — metadata, your rating, status, notes, and activity dates.
 
 ## Overview
