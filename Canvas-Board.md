@@ -1,5 +1,3 @@
-# Canvas Board
-
 Canvas is a free-form visual board where you can arrange items from your collection, add notes, images, and draw connections.
 
 ## Overview
