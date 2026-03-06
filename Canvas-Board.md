@@ -1,0 +1,65 @@
+# Canvas Board
+
+Canvas is a free-form visual board where you can arrange items from your collection, add notes, images, and draw connections.
+
+## Overview
+
+<!-- ![Canvas board](screenshot) -->
+
+Think of it as a mix between Pinterest and a mind map — but for your media collection.
+
+## Opening Canvas
+
+1. Open any collection
+2. Tap the **Board** icon in the toolbar (or switch view mode)
+3. The canvas opens with your items as draggable cards
+
+## What you can add
+
+### Collection items
+
+Items from the current collection appear as poster cards on the canvas. Drag them to arrange.
+
+### Text notes
+
+Tap the **T** button → type your note → place it on the board. Use for labels, categories, or personal thoughts.
+
+### Images
+
+Tap the **Image** button → select an image from your device → place it on the board.
+
+### SteamGridDB artwork (games only)
+
+If you have a SteamGridDB API key set up:
+
+1. Tap the **artwork** button on a game card
+2. Browse high-quality game art (grids, heroes, logos, icons)
+3. Select → it's added to your board
+
+<!-- ![SteamGridDB artwork](screenshot) -->
+
+## Connections
+
+Draw lines between items to show relationships:
+
+1. Long-press an item to enter connection mode
+2. Drag to another item
+3. A connection line appears between them
+
+Great for: franchise timelines, "if you liked X try Y", thematic groupings.
+
+## Navigation
+
+* **Pan**: drag empty space to move around the board
+* **Zoom**: pinch (mobile) or scroll wheel (desktop) to zoom in/out
+* **Double-tap**: zoom to fit all items
+
+## Item canvas
+
+Each collection item also has its own personal canvas — a dedicated board just for that item. Open it from the item detail screen. Use it for notes about a specific game/movie, save screenshots, plan your playthrough.
+
+## Tips
+
+* Canvas saves automatically — no need to manually save
+* Items on the canvas stay synced with the collection — if you update a rating or status, the canvas card updates too
+* Canvas works offline — all data is stored locally
