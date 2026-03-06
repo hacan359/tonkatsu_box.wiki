@@ -46,7 +46,7 @@
 
 Перейдите на вкладку **Коллекции**. Откройте коллекцию — вы увидите сетку элементов с обложками.
 
-<!-- ![Сетка коллекции](screenshot) -->
+<img width="951" height="536" alt="collection" src="https://github.com/user-attachments/assets/e76cb9ab-43df-43ae-9f01-62d510fe017c" />
 
 ### 4. Оценивайте и отслеживайте
 
