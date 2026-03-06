@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download the latest release for your platform from [[Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)](https://github.com/hacan359/tonkatsu_box/releases/latest)
+1. Download the latest release for your platform from [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
    * **Windows**: `.msix` installer or portable `.zip`
    * **Linux**: `.AppImage` or `.deb`
    * **Android**: `.apk`
