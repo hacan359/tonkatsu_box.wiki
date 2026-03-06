@@ -8,7 +8,6 @@
 <ol>
 <li>Перейдите на <a href="https://dev.twitch.tv/console">dev.twitch.tv/console</a> и войдите (или создайте бесплатный аккаунт Twitch)</li>
 </ol>
-&lt;!-- ![Консоль Twitch](screenshot) --&gt;
 <ol start="2">
 <li>Нажмите <strong>Register Your Application</strong></li>
 <li>Заполните форму:
@@ -22,13 +21,12 @@
 <li>Откройте созданное приложение → скопируйте <strong>Client ID</strong></li>
 <li>Нажмите <strong>New Secret</strong> → скопируйте <strong>Client Secret</strong></li>
 </ol>
-&lt;!-- ![Данные приложения Twitch](screenshot) --&gt;
 <ol start="7">
 <li>В Tonkatsu Box: перейдите в <strong>Настройки → API ключи</strong></li>
 <li>Вставьте <strong>Client ID</strong> и <strong>Client Secret</strong> в секцию IGDB</li>
 <li>Нажмите <strong>Проверить подключение</strong></li>
 </ol>
-&lt;!-- ![Экран настройки ключей](screenshot) --&gt;
+<img width="951" height="536" alt="igdb setting" src="https://github.com/user-attachments/assets/206e4d90-4596-4389-a16d-a49fbe74e366" />
 <p>✅ Готово! Теперь у вас доступ к 250 000+ игр на 220 платформах.</p>
 <h3>Решение проблем</h3>
 <ul>
