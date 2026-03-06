@@ -2,7 +2,7 @@
 
 ## Installation
 
-1. Download the latest release for your platform from [[Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)](https://github.com/hacan359/tonkatsu_box/releases/latest)
+1. Download the latest release for your platform from [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
    * **Windows**: `.msix` installer or portable `.zip`
    * **Linux**: `.AppImage` or `.deb`
    * **Android**: `.apk`
@@ -68,7 +68,7 @@ API keys unlock **search** for games (IGDB) and movies/TV shows (TMDB). [[Set up
 
 Don't want to set up API keys? Download ready-made collections with thousands of games:
 
-1. Go to [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+1. Go to [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 2. Download any `.xcollx` file (e.g. `snes-full-library.xcollx`)
 3. In the app: **Collections** → **Import** → select the file
 4. Done — browse the full library with covers
