@@ -21,7 +21,7 @@
 <li>Open your new app → copy <strong>Client ID</strong></li>
 <li>Click <strong>New Secret</strong> → copy <strong>Client Secret</strong></li>
 </ol>
-&lt;!-- ![Twitch app credentials](screenshot) --&gt;
+
 <ol start="7">
 <li>In Tonkatsu Box: go to <strong>Settings → API Keys</strong></li>
 <li>Paste <strong>Client ID</strong> and <strong>Client Secret</strong> into the IGDB section</li>
