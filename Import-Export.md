@@ -54,7 +54,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 
 ## Pre-made collections
 
-Download ready-made collections from [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections):
+Download ready-made collections from [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections):
 
 * **23 retro platforms** — complete game libraries with covers (Atari, NES, SNES, Genesis, PS1, N64, GBA, and more)
 * **Curated "Top Rated"** lists for PS2, PS3, PS4, PS5, Xbox 360, Xbox One, Wii, Switch, PC
@@ -64,7 +64,7 @@ Each file is 1-22 MB depending on the platform and number of games.
 
 ## File format
 
-`.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format — you can unzip and inspect the contents. See [[RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md)](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
+`.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format — you can unzip and inspect the contents. See [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
 
 ## Tips
 
