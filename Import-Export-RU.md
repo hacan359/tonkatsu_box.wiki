@@ -54,7 +54,7 @@ Tonkatsu Box использует файлы `.xcollx` для обмена ко�
 
 ## Готовые коллекции
 
-Скачайте готовые коллекции с [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections):
+Скачайте готовые коллекции с [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections):
 
 * **23 ретро-платформы** — полные библиотеки игр с обложками (Atari, NES, SNES, Genesis, PS1, N64, GBA и другие)
 * **Подборки «Лучшие»** для PS2, PS3, PS4, PS5, Xbox 360, Xbox One, Wii, Switch, PC
@@ -64,7 +64,7 @@ Tonkatsu Box использует файлы `.xcollx` для обмена ко�
 
 ## Формат файла
 
-`.xcollx` — ZIP-архив с JSON-данными и встроенными изображениями. Это открытый формат — можно распаковать и изучить содержимое. Полная спецификация: [[RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md)](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md).
+`.xcollx` — ZIP-архив с JSON-данными и встроенными изображениями. Это открытый формат — можно распаковать и изучить содержимое. Полная спецификация: [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md).
 
 ## Советы
 
