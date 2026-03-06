@@ -34,11 +34,11 @@ Free, open-source collection manager for games, movies, TV shows, anime, and vis
 
 ## Download
 
-* **Windows / Linux**: [[Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)](https://github.com/hacan359/tonkatsu_box/releases/latest)
-* **Android**: [[Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)](https://github.com/hacan359/tonkatsu_box/releases/latest)
+* **Windows / Linux**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
+* **Android**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
 
 ## Links
 
-* [[GitHub Repository](https://github.com/hacan359/tonkatsu_box)](https://github.com/hacan359/tonkatsu_box)
-* [[Pre-made Collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
-* [[Report a Bug](https://github.com/hacan359/tonkatsu_box/issues)](https://github.com/hacan359/tonkatsu_box/issues)
+* [GitHub Repository](https://github.com/hacan359/tonkatsu_box)
+* [Pre-made Collections](https://github.com/hacan359/tonkatsu-collections)
+* [Report a Bug](https://github.com/hacan359/tonkatsu_box/issues)
