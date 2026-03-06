@@ -1,0 +1,175 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Collections</h1>
+<p>Collections are the core of Tonkatsu Box — lists of items (games, movies, shows, etc.) that you organize, rate, and track.</p>
+<h2>Collections screen</h2>
+&lt;!-- ![Collections list](screenshot) --&gt;
+<p>The Collections tab shows all your collections as visual cards. Each card shows the name, item count, and a preview of covers.</p>
+<h2>Creating a collection</h2>
+<ol>
+<li>Go to <strong>Collections</strong> tab</li>
+<li>Tap <strong>+ New Collection</strong></li>
+<li>Enter a name (e.g. "SNES RPGs", "2025 Watchlist", "Studio Ghibli")</li>
+<li>Done — the collection is ready, start adding items</li>
+</ol>
+<h2>Adding items</h2>
+<h3>From Search</h3>
+<ol>
+<li>Go to <strong>Search</strong> tab</li>
+<li>Find a game, movie, or show</li>
+<li>Tap the result → tap <strong>Add to Collection</strong></li>
+<li>Select which collection (or create a new one)</li>
+</ol>
+&lt;!-- ![Adding from search](screenshot) --&gt;
+<h3>From pre-made collection files</h3>
+<ol>
+<li>Download a <code>.xcollx</code> file from <a href="https://github.com/hacan359/tonkatsu-collections">tonkatsu-collections</a></li>
+<li>In the app: <strong>Collections</strong> → <strong>Import</strong> → select the file</li>
+<li>The entire library imports with covers and metadata</li>
+</ol>
+<p>[[More about Import/Export|Import-Export]]</p>
+<h2>Collection views</h2>
+<h3>Grid view</h3>
+&lt;!-- ![Grid view](screenshot) --&gt;
+<p>The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.</p>
+<h3>Board view (Canvas)</h3>
+&lt;!-- ![Board view](screenshot) --&gt;
+<p>A free-form canvas where you drag posters, add text notes, images, and draw connections between items. Great for franchise maps, "if you liked X try Y" boards, or visual backlogs.</p>
+<p>[[Learn more about Canvas|Canvas Board]]</p>
+<h2>Item status</h2>
+<p>Each item in a collection has a status:</p>
+
+Status | Meaning
+-- | --
+Not Started | Haven't touched it yet
+In Progress | Currently playing / watching / reading
+Completed | Finished
+Dropped | Gave up
+Planned | Want to play / watch later
+On Hold | Paused for now
+
+
+<p>Change status by tapping an item → status selector at the top of the detail screen.</p>
+<h2>Rating</h2>
+<p>Rate any item from 1 to 10. Your personal rating is stored separately from the API rating (IGDB, TMDB). You can sort by either.</p>
+<h2>Sorting and filtering</h2>
+<p>Tap the sort/filter icons in the collection toolbar:</p>
+<p><strong>Sort by:</strong></p>
+<ul>
+<li>Name (A-Z / Z-A)</li>
+<li>Your rating (highest / lowest)</li>
+<li>API rating (IGDB or TMDB score)</li>
+<li>Release year (newest / oldest)</li>
+<li>Date added</li>
+<li>Status</li>
+</ul>
+<p><strong>Filter by:</strong></p>
+<ul>
+<li>Media type (Games, Movies, TV Shows, etc.)</li>
+<li>Status (Completed, In Progress, etc.)</li>
+<li>Platform (for games)</li>
+</ul>
+<h2>Editing a collection</h2>
+<ul>
+<li><strong>Rename</strong>: long-press (or right-click) the collection → Rename</li>
+<li><strong>Delete</strong>: long-press → Delete (items are not deleted, they become uncategorized)</li>
+</ul>
+<h2>Uncategorized items</h2>
+<p>Items that are not in any collection appear in the "All Items" screen on the Home tab. You can move them to a collection at any time from the item detail screen.</p></body></html><!--EndFragment-->
+</body>
+</html># Collections
+
+Collections are the core of Tonkatsu Box — lists of items (games, movies, shows, etc.) that you organize, rate, and track.
+
+## Collections screen
+
+<!-- ![Collections list](screenshot) -->
+
+The Collections tab shows all your collections as visual cards. Each card shows the name, item count, and a preview of covers.
+
+## Creating a collection
+
+1. Go to **Collections** tab
+2. Tap **+ New Collection**
+3. Enter a name (e.g. "SNES RPGs", "2025 Watchlist", "Studio Ghibli")
+4. Done — the collection is ready, start adding items
+
+## Adding items
+
+### From Search
+
+1. Go to **Search** tab
+2. Find a game, movie, or show
+3. Tap the result → tap **Add to Collection**
+4. Select which collection (or create a new one)
+
+<!-- ![Adding from search](screenshot) -->
+
+### From pre-made collection files
+
+1. Download a `.xcollx` file from [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+2. In the app: **Collections** → **Import** → select the file
+3. The entire library imports with covers and metadata
+
+[[More about Import/Export|Import-Export]]
+
+## Collection views
+
+### Grid view
+
+<!-- ![Grid view](screenshot) -->
+
+The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.
+
+### Board view (Canvas)
+
+<!-- ![Board view](screenshot) -->
+
+A free-form canvas where you drag posters, add text notes, images, and draw connections between items. Great for franchise maps, "if you liked X try Y" boards, or visual backlogs.
+
+[[Learn more about Canvas|Canvas Board]]
+
+## Item status
+
+Each item in a collection has a status:
+
+| Status | Meaning |
+|--------|---------|
+| Not Started | Haven't touched it yet |
+| In Progress | Currently playing / watching / reading |
+| Completed | Finished |
+| Dropped | Gave up |
+| Planned | Want to play / watch later |
+| On Hold | Paused for now |
+
+Change status by tapping an item → status selector at the top of the detail screen.
+
+## Rating
+
+Rate any item from 1 to 10. Your personal rating is stored separately from the API rating (IGDB, TMDB). You can sort by either.
+
+## Sorting and filtering
+
+Tap the sort/filter icons in the collection toolbar:
+
+**Sort by:**
+* Name (A-Z / Z-A)
+* Your rating (highest / lowest)
+* API rating (IGDB or TMDB score)
+* Release year (newest / oldest)
+* Date added
+* Status
+
+**Filter by:**
+* Media type (Games, Movies, TV Shows, etc.)
+* Status (Completed, In Progress, etc.)
+* Platform (for games)
+
+## Editing a collection
+
+* **Rename**: long-press (or right-click) the collection → Rename
+* **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
+
+## Uncategorized items
+
+Items that are not in any collection appear in the "All Items" screen on the Home tab. You can move them to a collection at any time from the item detail screen.
