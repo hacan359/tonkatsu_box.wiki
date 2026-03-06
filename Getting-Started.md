@@ -40,7 +40,7 @@ Go to the **Search** tab. Pick a source from the dropdown (Movies, TV Shows, Gam
 
 Tap any search result → tap **Add to Collection** → select an existing collection or create a new one.
 
-<!-- ![Add to collection](screenshot) -->
+<img width="951" height="536" alt="add item" src="https://github.com/user-attachments/assets/89d039b0-0ac3-4ae5-a39e-501ee2a032a0" />
 
 ### 3. Browse your collection
 
