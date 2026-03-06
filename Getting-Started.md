@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 
 1. Download the latest release for your platform from [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
