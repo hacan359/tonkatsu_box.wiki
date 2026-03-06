@@ -85,7 +85,7 @@ IGDB is powered by Twitch (Amazon), so you need a Twitch developer account.
 
 ### Step by step
 
-1. Go to [[dev.twitch.tv/console](https://dev.twitch.tv/console)](https://dev.twitch.tv/console) and log in (or create a free Twitch account)
+1. Go to [dev.twitch.tv/console](https://dev.twitch.tv/console) and log in (or create a free Twitch account)
 
 <!-- ![Twitch console](screenshot) -->
 
@@ -116,7 +116,7 @@ IGDB is powered by Twitch (Amazon), so you need a Twitch developer account.
 
 ## TMDB — for movies, TV shows & anime (recommended)
 
-1. Go to [[themoviedb.org](https://www.themoviedb.org/)](https://www.themoviedb.org/) and create a free account
+1. Go to [themoviedb.org](https://www.themoviedb.org/) and create a free account
 2. Go to **Settings → API** in your TMDB profile
 3. Click **Request an API Key** → choose **Developer**
 4. Fill in the form (any info works — personal use is fine)
@@ -139,7 +139,7 @@ This controls the language of titles, descriptions, and genres from TMDB.
 
 ## SteamGridDB — for game artwork on boards (optional)
 
-1. Go to [[steamgriddb.com](https://www.steamgriddb.com/)](https://www.steamgriddb.com/) and create a free account
+1. Go to [steamgriddb.com](https://www.steamgriddb.com/) and create a free account
 2. Go to **Preferences → API**
 3. Copy your **API Key**
 4. In Tonkatsu Box: **Settings → API Keys → SteamGridDB section** → paste
