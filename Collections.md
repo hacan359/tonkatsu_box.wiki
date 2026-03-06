@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Collections</h1>
 <p>Collections are the core of Tonkatsu Box — lists of items (games, movies, shows, etc.) that you organize, rate, and track.</p>
 <h2>Collections screen</h2>
 &lt;!-- ![Collections list](screenshot) --&gt;
