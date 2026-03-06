@@ -2,7 +2,7 @@
 
 ## Установка
 
-1. Скачайте последнюю версию для вашей платформы: [[Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)](https://github.com/hacan359/tonkatsu_box/releases/latest)
+1. Скачайте последнюю версию для вашей платформы: [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
    * **Windows**: установщик `.msix` или портативный `.zip`
    * **Linux**: `.AppImage` или `.deb`
    * **Android**: `.apk`
@@ -68,7 +68,7 @@ API ключи открывают **поиск** игр (IGDB) и фильмов
 
 Не хотите настраивать API ключи? Скачайте готовые коллекции с тысячами игр:
 
-1. Перейдите на [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+1. Перейдите на [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 2. Скачайте любой `.xcollx` файл (например, `snes-full-library.xcollx`)
 3. В приложении: **Коллекции** → **Импорт** → выберите файл
 4. Готово — полная библиотека с обложками
