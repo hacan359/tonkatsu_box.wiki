@@ -46,7 +46,7 @@ Tap any search result → tap **Add to Collection** → select an existing colle
 
 Switch to the **Collections** tab. Open your collection. You'll see a grid of items with cover art.
 
-<!-- ![Collection grid](screenshot) -->
+<img width="951" height="536" alt="collection" src="https://github.com/user-attachments/assets/e76cb9ab-43df-43ae-9f01-62d510fe017c" />
 
 ### 4. Rate and track
 
