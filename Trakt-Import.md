@@ -73,7 +73,7 @@ Animated content | Auto-detected as Anime
 </body>
 </html># Trakt Import
 
-Import your watch history, ratings, and watchlist from [[Trakt.tv](https://trakt.tv/)](https://trakt.tv) into Tonkatsu Box.
+Import your watch history, ratings, and watchlist from [Trakt.tv](https://trakt.tv/) into Tonkatsu Box.
 
 ## What gets imported
 
@@ -88,7 +88,7 @@ Import your watch history, ratings, and watchlist from [[Trakt.tv](https://trakt
 
 ## How to export from Trakt
 
-1. Go to [[trakt.tv](https://trakt.tv/)](https://trakt.tv) and log in
+1. Go to [trakt.tv](https://trakt.tv/) and log in
 2. Go to **Settings** → scroll down to **Export**
 3. Click **Export** → download the ZIP file
 4. Save it to your device
