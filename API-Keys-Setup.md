@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>API Keys Setup</h1>
 <p>Tonkatsu Box uses free APIs to fetch game and movie data. All keys are free and take a few minutes to set up.</p>
 <h2>IGDB — for games (recommended)</h2>
 <p>IGDB is powered by Twitch (Amazon), so you need a Twitch developer account.</p>
