@@ -1,6 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Trakt Import</h1>
 <p>Import your watch history, ratings, and watchlist from <a href="https://trakt.tv/">Trakt.tv</a> into Tonkatsu Box.</p>
 <h2>What gets imported</h2>
 
