@@ -1,5 +1,3 @@
-# FAQ
-
 ## 🇬🇧 English
 
 <details>
