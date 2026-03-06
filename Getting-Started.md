@@ -9,6 +9,7 @@
 2. Install and launch the app
 
 ## Welcome Wizard
+<img width="951" height="536" alt="WIZARD" src="https://github.com/user-attachments/assets/829c6557-ffcd-4a23-a68a-1db9801becfb" />
 
 The first time you open the app, a 6-step wizard will guide you through setup.
 
