@@ -20,7 +20,7 @@
 <li>Tap the result → tap <strong>Add to Collection</strong></li>
 <li>Select which collection (or create a new one)</li>
 </ol>
-&lt;!-- ![Adding from search](screenshot) --&gt;
+<img width="951" height="536" alt="add item" src="https://github.com/user-attachments/assets/e4bf8300-47bc-44ad-98ae-2ac3d9d54211" />
 <h3>From pre-made collection files</h3>
 <ol>
 <li>Download a <code>.xcollx</code> file from <a href="https://github.com/hacan359/tonkatsu-collections">tonkatsu-collections</a></li>
