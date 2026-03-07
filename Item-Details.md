@@ -4,7 +4,6 @@ The detail screen shows everything about a single item in your collection — me
 
 ![Screenshot_2026-03-01-18-59-35-880_com hacan359 tonkatsubox](https://github.com/user-attachments/assets/e867604b-6246-47af-8bb3-70ca99d763b0)
 
-
 The screen has several sections from top to bottom:
 
 ## Cover and metadata
@@ -56,7 +55,7 @@ Tap the edit icon next to Started or Completed to change the date manually.
 
 For TV shows and anime series, an episode tracker appears:
 
-<!-- ![Episode tracker](screenshot) -->
+<img width="940" height="536" alt="seies_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
 
 * See all seasons and episodes
 * Mark individual episodes as watched
