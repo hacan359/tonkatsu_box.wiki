@@ -167,6 +167,7 @@ Tap the sort/filter icons in the collection toolbar:
 * Platform (for games)
 
 ## Editing a collection
+<img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 
 * **Rename**: long-press (or right-click) the collection → Rename
 * **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
