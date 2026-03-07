@@ -2,7 +2,8 @@
 <body>
 <p>The Search screen lets you find games, movies, TV shows, anime, and visual novels across multiple databases.</p>
 <h2>Overview</h2>
-&lt;!-- ![Search screen](screenshot) --&gt;
+<img width="951" height="536" alt="search_source" src="https://github.com/user-attachments/assets/3f349d84-14e8-45e6-b71d-e470c88bfc40" />
+
 <p>At the top — a search field and a <strong>source dropdown</strong>. Select a source, type a query, browse results.</p>
 <h2>Available sources</h2>
 
