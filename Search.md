@@ -25,7 +25,8 @@ Visual Novels | Visual novels from VNDB | No
 <li>Select a collection (or create a new one)</li>
 <li>The item is added and cached locally</li>
 </ol>
-&lt;!-- ![Add to collection](screenshot) --&gt;
+<img width="951" height="536" alt="add item" src="https://github.com/user-attachments/assets/36a12451-4d99-4ad9-a3bb-33bc5ed47f41" />
+
 <h2>Tips</h2>
 <ul>
 <li><strong>No results?</strong> Check that you selected the right source (Games vs Movies) and that the API key is set up</li>
