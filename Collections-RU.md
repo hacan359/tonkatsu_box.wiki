@@ -31,7 +31,8 @@
 <p>[[Подробнее об импорте/экспорте →|Import-Export-RU]]</p>
 <h2>Режимы просмотра</h2>
 <h3>Сетка (Grid)</h3>
-&lt;!-- ![Сетка](screenshot) --&gt;
+<img width="951" height="536" alt="grid_collection" src="https://github.com/user-attachments/assets/81abfeaa-00b2-4cf1-9458-4ae82203b697" />
+
 <p>Режим по умолчанию. Элементы отображаются в виде сетки с обложками. Нажмите на элемент для открытия деталей.</p>
 <h3>Доска (Canvas)</h3>
 &lt;!-- ![Доска](screenshot) --&gt;
