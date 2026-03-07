@@ -2,7 +2,8 @@
 <body>
 <p>Collections are the core of Tonkatsu Box — lists of items (games, movies, shows, etc.) that you organize, rate, and track.</p>
 <h2>Collections screen</h2>
-![collection222](https://github.com/user-attachments/assets/9c1ae043-1edf-4253-9b2d-182202bac008)
+<img width="951" height="536" alt="collection_list" src="https://github.com/user-attachments/assets/b7886411-769c-4c83-b27b-045801ab9afb" />
+
 <p>The Collections tab shows all your collections as visual cards. Each card shows the name, item count, and a preview of covers.</p>
 <h2>Creating a collection</h2>
 <ol>
