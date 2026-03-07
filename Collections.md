@@ -33,7 +33,8 @@
 <img width="951" height="536" alt="grid_collection" src="https://github.com/user-attachments/assets/81abfeaa-00b2-4cf1-9458-4ae82203b697" />
 <p>The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.</p>
 <h3>Board view (Canvas)</h3>
-&lt;!-- ![Board view](screenshot) --&gt;
+<img width="951" height="536" alt="mood_board" src="https://github.com/user-attachments/assets/f2defdf1-f93e-4975-8cca-b12a103e5c61" />
+
 <p>A free-form canvas where you drag posters, add text notes, images, and draw connections between items. Great for franchise maps, "if you liked X try Y" boards, or visual backlogs.</p>
 <p>[[Learn more about Canvas|Canvas Board]]</p>
 <h2>Item status</h2>
