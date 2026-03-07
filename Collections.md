@@ -30,7 +30,7 @@
 <p>[[More about Import/Export|Import-Export]]</p>
 <h2>Collection views</h2>
 <h3>Grid view</h3>
-&lt;!-- ![Grid view](screenshot) --&gt;
+<img width="951" height="536" alt="grid_collection" src="https://github.com/user-attachments/assets/81abfeaa-00b2-4cf1-9458-4ae82203b697" />
 <p>The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.</p>
 <h3>Board view (Canvas)</h3>
 &lt;!-- ![Board view](screenshot) --&gt;
