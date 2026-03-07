@@ -72,6 +72,7 @@
 <li>Платформа (для игр)</li>
 </ul>
 <h2>Редактирование коллекции</h2>
+<img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 <ul>
 <li><strong>Переименовать</strong>: долгое нажатие (или правый клик) на коллекцию → Переименовать</li>
 <li><strong>Удалить</strong>: долгое нажатие → Удалить (элементы не удаляются, становятся некатегоризированными)</li>
