@@ -4,7 +4,7 @@
 
 ## Обзор
 
-<!-- ![Детали элемента](screenshot) -->
+![Screenshot_2026-03-01-18-59-35-880_com hacan359 tonkatsubox](https://github.com/user-attachments/assets/e867604b-6246-47af-8bb3-70ca99d763b0)
 
 Экран состоит из нескольких секций сверху вниз:
 
