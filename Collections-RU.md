@@ -20,7 +20,8 @@
 <li>Нажмите на результат → <strong>Добавить в коллекцию</strong></li>
 <li>Выберите коллекцию (или создайте новую)</li>
 </ol>
-&lt;!-- ![Добавление из поиска](screenshot) --&gt;
+<img width="951" height="536" alt="add item" src="https://github.com/user-attachments/assets/e4bf8300-47bc-44ad-98ae-2ac3d9d54211" />
+
 <h3>Из готовых коллекций</h3>
 <ol>
 <li>Скачайте <code>.xcollx</code> файл с <a href="https://github.com/hacan359/tonkatsu-collections">tonkatsu-collections</a></li>
