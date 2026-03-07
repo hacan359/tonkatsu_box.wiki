@@ -57,7 +57,8 @@
 
 Для сериалов и аниме появляется трекер серий:
 
-<!-- ![Трекер серий](screenshot) -->
+<img width="940" height="536" alt="seies_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
+
 
 * Все сезоны и эпизоды
 * Отметка отдельных серий как просмотренных
