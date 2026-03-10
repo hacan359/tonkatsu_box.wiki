@@ -9,7 +9,7 @@ Tonkatsu Box использует файлы `.xcollx` для обмена ко�
 3. Выберите куда сохранить файл `.xcollx`
 4. Готово — файл включает всё: элементы, обложки, оценки, статусы, Canvas
 
-<!-- ![Экспорт](screenshot) -->
+<img width="951" height="536" alt="export_col" src="https://github.com/user-attachments/assets/26a57a04-e711-4073-acff-f03af3ab0093" />
 
 ### Что включается в экспорт
 
