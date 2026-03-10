@@ -2,7 +2,7 @@ Canvas is a free-form visual board where you can arrange items from your collect
 
 ## Overview
 
-<!-- ![Canvas board](screenshot) -->
+<img width="951" height="536" alt="mood_board" src="https://github.com/user-attachments/assets/f2defdf1-f93e-4975-8cca-b12a103e5c61" />
 
 Think of it as a mix between Pinterest and a mind map — but for your media collection.
 
