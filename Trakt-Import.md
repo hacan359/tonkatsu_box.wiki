@@ -26,8 +26,6 @@ Animated content | Auto-detected as Anime
 <li>Tap <strong>Select file</strong> and choose the downloaded <code>.zip</code></li>
 </ol>
 
-<img width="951" height="569" alt="trakt" src="https://github.com/user-attachments/assets/2d59920b-cfbd-4343-861a-857181bbccc4" />
-
 <ol start="3">
 <li>
 <p>Configure import options:</p>
