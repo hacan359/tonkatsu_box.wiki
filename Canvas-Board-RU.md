@@ -4,7 +4,7 @@ Canvas — свободная визуальная доска, на которо
 
 ## Обзор
 
-<!-- ![Визуальная доска](screenshot) -->
+<img width="951" height="536" alt="mood_board" src="https://github.com/user-attachments/assets/f2defdf1-f93e-4975-8cca-b12a103e5c61" />
 
 Представьте Pinterest скрещённый с майнд-картой — но для вашей медиа-коллекции.
 
