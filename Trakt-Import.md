@@ -25,7 +25,9 @@ Animated content | Auto-detected as Anime
 <li>In Tonkatsu Box: go to <strong>Settings → Import → Trakt Import</strong></li>
 <li>Tap <strong>Select file</strong> and choose the downloaded <code>.zip</code></li>
 </ol>
-&lt;!-- ![Trakt import screen](screenshot) --&gt;
+
+<img width="951" height="569" alt="trakt" src="https://github.com/user-attachments/assets/2d59920b-cfbd-4343-861a-857181bbccc4" />
+
 <ol start="3">
 <li>
 <p>Configure import options:</p>
@@ -43,7 +45,7 @@ Animated content | Auto-detected as Anime
 <p>The app processes the file, matches items against TMDB, and adds them to your collection</p>
 </li>
 </ol>
-&lt;!-- ![Trakt import progress](screenshot) --&gt;
+<img width="951" height="569" alt="trakt" src="https://github.com/user-attachments/assets/2d59920b-cfbd-4343-861a-857181bbccc4" />
 <h2>Import progress</h2>
 <p>During import you'll see:</p>
 <ul>
