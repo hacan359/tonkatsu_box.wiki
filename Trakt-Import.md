@@ -43,7 +43,7 @@ Animated content | Auto-detected as Anime
 <p>The app processes the file, matches items against TMDB, and adds them to your collection</p>
 </li>
 </ol>
-<img width="951" height="569" alt="trakt" src="https://github.com/user-attachments/assets/2d59920b-cfbd-4343-861a-857181bbccc4" />
+
 <h2>Import progress</h2>
 <p>During import you'll see:</p>
 <ul>
@@ -108,7 +108,7 @@ Import your watch history, ratings, and watchlist from [Trakt.tv](https://trakt.
 4. Tap **Import**
 5. The app processes the file, matches items against TMDB, and adds them to your collection
 
-<!-- ![Trakt import progress](screenshot) -->
+<img width="951" height="569" alt="trakt" src="https://github.com/user-attachments/assets/2d59920b-cfbd-4343-861a-857181bbccc4" />
 
 ## Import progress
 
