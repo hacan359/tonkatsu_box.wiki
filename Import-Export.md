@@ -34,7 +34,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 4. Choose: create a new collection or add to an existing one
 5. Import runs — items are matched against the database and added
 
-<!-- ![Import](screenshot) -->
+<img width="951" height="536" alt="import_col" src="https://github.com/user-attachments/assets/95865443-d3eb-46eb-bb51-a7d971c7bca5" />
 
 ### Import modes
 
