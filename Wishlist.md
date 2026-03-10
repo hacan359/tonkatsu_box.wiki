@@ -2,11 +2,13 @@ The Wishlist is a quick-add list for things you want to play, watch, or read —
 
 ## Overview
 
-<!-- ![Wishlist](screenshot) -->
+<img width="951" height="536" alt="wishlist" src="https://github.com/user-attachments/assets/e590d1d5-d8ac-41b8-a56b-1d7a9e9300c7" />
 
 Unlike collections (which require finding and adding items from a database), the Wishlist is a simple text list. Just type a name and optionally tag it with a media type.
 
 ## Adding items
+
+<img width="951" height="536" alt="add_wishlist" src="https://github.com/user-attachments/assets/483ad48d-7390-48dc-9504-6a9c01ddcaf2" />
 
 1. Go to the **Wishlist** tab
 2. Tap **+ Add**
