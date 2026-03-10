@@ -7,7 +7,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 3. Choose where to save the `.xcollx` file
 4. Done — the file includes everything: items, covers, ratings, statuses, canvas
 
-<!-- ![Export](screenshot) -->
+<img width="951" height="536" alt="export_col" src="https://github.com/user-attachments/assets/26a57a04-e711-4073-acff-f03af3ab0093" />
 
 ### What's included in the export
 
