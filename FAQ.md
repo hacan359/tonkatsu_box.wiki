@@ -92,7 +92,7 @@ Please [[open an issue on GitHub](https://github.com/hacan359/tonkatsu_box/issue
 
 Да! Можно импортировать готовые коллекции (.xcollx файлы), организовывать элементы, оценивать, использовать Canvas и экспортировать — всё без ключей. Ключи нужны только для поиска новых элементов.
 
-Скачать готовые коллекции: [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+Скачать готовые коллекции: [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 </details>
 
 <details>
@@ -128,7 +128,7 @@ Windows, Linux и Android. macOS и iOS пока не поддерживаютс
 <details>
 <summary><b>Приложение вылетает / что-то не работает</b></summary>
 
-Пожалуйста, [[создайте issue на GitHub](https://github.com/hacan359/tonkatsu_box/issues)](https://github.com/hacan359/tonkatsu_box/issues):
+Пожалуйста, [создайте issue на GitHub](https://github.com/hacan359/tonkatsu_box/issues):
 * Что вы делали когда это произошло
 * Платформа (Windows/Linux/Android) и версия приложения
 * Скриншот если возможно
