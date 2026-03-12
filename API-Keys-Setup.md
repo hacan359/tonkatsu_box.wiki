@@ -45,7 +45,6 @@
 <li>Copy the <strong>API Key (v3 auth)</strong></li>
 <li>In Tonkatsu Box: <strong>Settings → API Keys → TMDB section</strong> → paste the key</li>
 </ol>
-&lt;!-- ![TMDB key setup](screenshot) --&gt;
 <p>✅ Done! You now have access to movies, TV shows, and anime search.</p>
 <blockquote>
 <p>💡 The app comes with a built-in TMDB key for basic use. Your own key is recommended if you search a lot.</p>
@@ -87,7 +86,6 @@ IGDB is powered by Twitch (Amazon), so you need a Twitch developer account.
 
 1. Go to [dev.twitch.tv/console](https://dev.twitch.tv/console) and log in (or create a free Twitch account)
 
-<!-- ![Twitch console](screenshot) -->
 
 2. Click **Register Your Application**
 3. Fill in the form:
