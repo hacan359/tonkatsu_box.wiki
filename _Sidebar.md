@@ -35,3 +35,6 @@
 * [[Тир-листы|Tier-Lists-RU]]
 * [[Настройки|Settings-RU]]
 * [[FAQ|FAQ]]
+
+---
+💬 [Discord](https://discord.gg/JZVNPF7cS2)
