@@ -55,7 +55,6 @@ Tap the **Export** button (image icon) to save the tier list as a PNG file. The 
 * Item covers with names below each cover
 * Platform labels for games
 
-<img width="1600" height="1596" alt="My steam tier-list" src="https://github.com/user-attachments/assets/79186ebb-d450-4cbf-a526-b78d3ba68187" />
 <img width="683" height="689" alt="t-l" src="https://github.com/user-attachments/assets/840c9b43-fd48-497d-a223-63ff799a9a58" />
 
 
