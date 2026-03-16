@@ -36,6 +36,10 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * ⚙️ [[Настройки|Settings-RU]]
 * ❓ [[FAQ]]
 
+## Community
+
+* 💬 [Discord](https://discord.gg/JZVNPF7cS2) — chat, support, feature requests
+
 ## Download
 
 * **Windows / Linux**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
