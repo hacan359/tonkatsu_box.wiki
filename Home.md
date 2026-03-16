@@ -15,6 +15,8 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 📝 [[Wishlist]]
 * 📥 [[Import Export]]
 * 📺 [[Trakt Import]]
+* 🎮 [[Steam Import]]
+* 🏆 [[Tier Lists]]
 * ⚙️ [[Settings]]
 * ❓ [[FAQ]]
 
@@ -29,6 +31,8 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 📝 [[Список желаний|Wishlist-RU]]
 * 📥 [[Импорт / Экспорт|Import-Export-RU]]
 * 📺 [[Импорт из Trakt|Trakt-Import-RU]]
+* 🎮 [[Импорт из Steam|Steam-Import-RU]]
+* 🏆 [[Тир-листы|Tier-Lists-RU]]
 * ⚙️ [[Настройки|Settings-RU]]
 * ❓ [[FAQ]]
 

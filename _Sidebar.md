@@ -13,6 +13,8 @@
 * [[Wishlist|Wishlist]]
 * [[Import / Export|Import-Export]]
 * [[Trakt Import|Trakt-Import]]
+* [[Steam Import|Steam-Import]]
+* [[Tier Lists|Tier-Lists]]
 * [[Settings|Settings]]
 * [[FAQ|FAQ]]
 
@@ -29,5 +31,7 @@
 * [[Список желаний|Wishlist-RU]]
 * [[Импорт / Экспорт|Import-Export-RU]]
 * [[Импорт из Trakt|Trakt-Import-RU]]
+* [[Импорт из Steam|Steam-Import-RU]]
+* [[Тир-листы|Tier-Lists-RU]]
 * [[Настройки|Settings-RU]]
 * [[FAQ|FAQ]]
