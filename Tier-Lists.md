@@ -4,7 +4,7 @@ Rank items from your collections into customizable tiers — S, A, B, C, D or an
 
 ## Overview
 
-<!-- ![Tier list overview](screenshot) -->
+![tier-list-show](https://github.com/user-attachments/assets/d916ae4d-b202-4581-9464-10c9967c843f)
 
 Tier lists let you visually rank items by dragging them into tiers. Each tier has a label, a color, and a list of items.
 
@@ -18,7 +18,7 @@ Tier lists let you visually rank items by dragging them into tiers. Each tier ha
    * **From collection** — rank items from a specific collection
 5. Tap **Create**
 
-<!-- ![Create tier list dialog](screenshot) -->
+![create-tier-list](https://github.com/user-attachments/assets/16031817-3843-46ff-afac-cdcddd5ee070)
 
 You can also create a tier list directly from a collection: open the collection → menu (⋮) → **Create Tier List**.
 
@@ -30,7 +30,7 @@ Each tier list starts with default tiers: **S, A, B, C, D**. All items begin in 
 * **Drag between tiers** to move items up or down
 * **Drag back to Unranked** to unrank
 
-<!-- ![Drag and drop](screenshot) -->
+![add-item-to-tier-list](https://github.com/user-attachments/assets/1433b2d5-268d-42ab-95ed-2ad4e32ca3ec)
 
 ## Customizing tiers
 
@@ -41,7 +41,7 @@ Tap a tier label to access options:
 * **Delete tier** — remove the tier (items return to Unranked)
 * **Add tier** — add a new tier at the bottom
 
-<!-- ![Tier customization](screenshot) -->
+![edit-tier-list-line](https://github.com/user-attachments/assets/96ff8fb2-2189-4ed2-a2fe-3c0954e81d4c)
 
 ## Filtering unranked items
 
@@ -55,7 +55,8 @@ Tap the **Export** button (image icon) to save the tier list as a PNG file. The 
 * Item covers with names below each cover
 * Platform labels for games
 
-<!-- ![Exported tier list](screenshot) -->
+<img width="1600" height="1596" alt="My steam tier-list" src="https://github.com/user-attachments/assets/79186ebb-d450-4cbf-a526-b78d3ba68187" />
+
 
 ## Managing tier lists
 
