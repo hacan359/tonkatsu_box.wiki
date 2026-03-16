@@ -22,19 +22,18 @@ Import your Steam game library into Tonkatsu Box. Games are matched against the 
 * **Public Steam profile** — your game library must be visible
 
 ## How to import
+![steam-keys](https://github.com/user-attachments/assets/23feb407-4d89-4455-9429-ff5f793fb56d)
 
 1. In Tonkatsu Box: go to **Settings → Import → Steam Library**
 2. Enter your **Steam API Key**
 3. Enter your **Steam ID (64-bit)**
 
-<!-- ![Steam import input](screenshot) -->
+![steam-keys](https://github.com/user-attachments/assets/8478f906-92d7-45f5-8784-a36257ee61da)
 
 4. Choose target collection:
    * **Create new collection** — creates "Steam Library"
    * **Use existing collection** — select from dropdown
 5. Tap **Import**
-
-<!-- ![Steam import progress](screenshot) -->
 
 ## Import progress
 
@@ -44,8 +43,8 @@ During import you'll see:
 * Progress bar with current / total count
 * Name of the game being matched
 * Live counters: imported, added to wishlist, updated
+![steam-compleate](https://github.com/user-attachments/assets/75ddbebd-fc07-4dfd-8c9f-a0d1d78c1c9d)
 
-<!-- ![Steam import result](screenshot) -->
 
 ## How matching works
 
