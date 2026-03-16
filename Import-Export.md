@@ -38,9 +38,11 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 
 ### Import modes
 
-**Full import** (from .xcollx with embedded data): All items, covers, and metadata are restored from the file. No API calls needed. Works offline.
+**Full export** (`.xcollx`): All items, covers, metadata, canvas layout, and tier lists. Works offline on import. (since v0.14.0)
 
-**Light import** (from .xcollx without embedded data): The file contains only IDs and basic info. The app fetches full details from the API (IGDB, TMDB, VNDB). Requires API keys and internet.
+**Light export** (`.xcoll`): Items and metadata only, smaller file size. Requires API keys on import to fetch covers and details. (since v0.14.0)
+
+When importing into an **existing collection**, duplicates are updated (author comment, rating) instead of skipped, and canvas/tier lists from the file are not imported to avoid duplication. (since v0.21.0)
 
 ### What happens during import
 

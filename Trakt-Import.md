@@ -66,7 +66,7 @@ Animated content | Auto-detected as Anime
 <h2>Tips</h2>
 <ul>
 <li>Large libraries (1000+ items) may take a few minutes to import — the app needs to fetch details from TMDB for each item</li>
-<li>You can re-import — duplicates are detected and skipped</li>
+<li>You can re-import — duplicates are detected and updated (status, ratings, dates) instead of skipped (since v0.21.0)</li>
 <li>Episode progress is preserved — if you watched seasons 1-3 of a show, the tracker will reflect that</li>
 </ul></body></html><!--EndFragment-->
 </body>
@@ -135,5 +135,5 @@ If a movie or show from your Trakt history can't be matched in TMDB, it's saved 
 ## Tips
 
 * Large libraries (1000+ items) may take a few minutes to import — the app needs to fetch details from TMDB for each item
-* You can re-import — duplicates are detected and skipped
+* You can re-import — duplicates are detected and updated (status, ratings, dates) instead of skipped (since v0.21.0)
 * Episode progress is preserved — if you watched seasons 1-3 of a show, the tracker will reflect that

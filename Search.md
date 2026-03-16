@@ -14,6 +14,7 @@ TV Shows | Series from TMDB | TMDB key (or built-in)
 Anime | Animated movies & series from TMDB | TMDB key (or built-in)
 Games | Games from IGDB (250K+ titles, 220 platforms) | IGDB key
 Visual Novels | Visual novels from VNDB | No
+Manga | Manga from AniList | No
 
 
 <p>To browse: select a source, leave the search field empty, apply filters and sort.</p>

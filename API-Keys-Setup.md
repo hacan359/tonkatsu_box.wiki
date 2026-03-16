@@ -153,6 +153,7 @@ These sources work without any API key:
 | Source | What it provides |
 |--------|-----------------|
 | **VNDB** | Visual novels — search, browse by tags, ratings |
+| **AniList** | Manga — search, browse by genre/format, reading progress (since v0.18.0) |
 | **Pre-made collections** | .xcollx files with full libraries — fully offline |
 
 ## Summary
@@ -163,3 +164,4 @@ These sources work without any API key:
 | TMDB | Movies, TV, Anime | Yes (free) or use built-in | ~3 min |
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
 | VNDB | Visual novels | No | — |
+| AniList | Manga (since v0.18.0) | No | — |

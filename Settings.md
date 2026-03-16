@@ -35,6 +35,8 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Trakt Import** — import your watch history, ratings, and watchlist from Trakt.tv. [[Learn more|Trakt Import]]
 
+**Steam Library** — import your Steam game library with IGDB matching, playtime tracking, and wishlist fallback. Requires IGDB API key and Steam Web API key. (since v0.21.0) [[Learn more|Steam-Import]]
+
 ## About
 
 **Welcome Guide** — replay the Welcome Wizard to review the setup steps.

@@ -47,7 +47,6 @@ In Progress | Currently playing / watching / reading
 Completed | Finished
 Dropped | Gave up
 Planned | Want to play / watch later
-On Hold | Paused for now
 
 
 <p>Change status by tapping an item → status selector at the top of the detail screen.</p>
@@ -141,7 +140,6 @@ Each item in a collection has a status:
 | Completed | Finished |
 | Dropped | Gave up |
 | Planned | Want to play / watch later |
-| On Hold | Paused for now |
 
 Change status by tapping an item → status selector at the top of the detail screen.
 
@@ -154,17 +152,16 @@ Rate any item from 1 to 10. Your personal rating is stored separately from the A
 Tap the sort/filter icons in the collection toolbar:
 
 **Sort by:**
+* Manual (drag-and-drop order)
 * Name (A-Z / Z-A)
 * Your rating (highest / lowest)
 * API rating (IGDB or TMDB score)
-* Release year (newest / oldest)
 * Date added
 * Status
 
 **Filter by:**
-* Media type (Games, Movies, TV Shows, etc.)
-* Status (Completed, In Progress, etc.)
-* Platform (for games)
+* Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga)
+* Platform (for games) — multi-select with search (since v0.20.0)
 
 ## Editing a collection
 <img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />

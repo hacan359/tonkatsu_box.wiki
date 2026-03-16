@@ -17,6 +17,8 @@ At the top — the cover image, title, and key information:
 * For games: **platforms**
 * For TV shows: **seasons and episodes count**
 * For movies: **runtime**
+* For manga: **chapters and volumes** (since v0.18.0)
+* For visual novels: **length, developers, platforms** (since v0.16.0)
 
 ## Status
 
@@ -24,7 +26,7 @@ At the top — the cover image, title, and key information:
 
 Tap the status chip to change it:
 
-* Not Started → In Progress → Completed → Dropped → Planned → On Hold
+* Not Started → In Progress → Completed → Dropped → Planned
 
 When you set "In Progress" — the **Started** date is automatically set to today (if not already set).
 When you set "Completed" — the **Completed** date is automatically set.
@@ -50,6 +52,8 @@ Two comment fields:
 * **Last Activity** — last time you changed anything (automatic)
 
 Tap the edit icon next to Started or Completed to change the date manually.
+
+When both Started and Completed dates are set, a **Completion time** is displayed (e.g. "Completed in 2 weeks"). (since v0.18.0)
 
 ## Episode tracker (TV shows only)
 
