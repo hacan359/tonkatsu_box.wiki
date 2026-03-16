@@ -133,3 +133,9 @@ Windows, Linux и Android. macOS и iOS пока не поддерживаютс
 * Платформа (Windows/Linux/Android) и версия приложения
 * Скриншот если возможно
 </details>
+
+<details>
+<summary><b>Контакты</b></summary>
+
+[Discord server](https://discord.gg/JZVNPF7cS2)
+</details>
