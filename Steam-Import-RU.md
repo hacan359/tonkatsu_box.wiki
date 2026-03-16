@@ -26,6 +26,7 @@
 1. В Tonkatsu Box: перейдите в **Настройки → Импорт → Библиотека Steam**
 2. Введите **API ключ Steam**
 3. Введите **Steam ID (64-бит)**
+
 ![steam-keys](https://github.com/user-attachments/assets/8478f906-92d7-45f5-8784-a36257ee61da)
 
 4. Выберите целевую коллекцию:
