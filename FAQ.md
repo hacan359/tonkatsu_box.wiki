@@ -65,6 +65,12 @@ Please [[open an issue on GitHub](https://github.com/hacan359/tonkatsu_box/issue
 * A screenshot if possible
 </details>
 
+<details>
+<summary><b>Where to get help</b></summary>
+
+Join our [Discord server](https://discord.gg/JZVNPF7cS2) for questions and discussions.
+</details>
+
 ---
 
 ## 🇷🇺 Русский
