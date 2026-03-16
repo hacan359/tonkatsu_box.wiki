@@ -43,6 +43,7 @@ During import you'll see:
 * Progress bar with current / total count
 * Name of the game being matched
 * Live counters: imported, added to wishlist, updated
+
 ![steam-compleate](https://github.com/user-attachments/assets/75ddbebd-fc07-4dfd-8c9f-a0d1d78c1c9d)
 
 
