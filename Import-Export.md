@@ -71,3 +71,9 @@ Each file is 1-22 MB depending on the platform and number of games.
 * Export your collections regularly as backups
 * Share `.xcollx` files with friends — they can import them directly
 * Pre-made collections work without any API keys
+
+## See also
+
+* [[Trakt Import|Trakt-Import]] — import movies and TV shows from Trakt.tv
+* [[Steam Import|Steam-Import]] — import your Steam game library
+* [[RetroAchievements Import|RetroAchievements-Import]] — import retro games with achievement progress

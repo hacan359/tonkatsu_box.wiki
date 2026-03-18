@@ -14,6 +14,7 @@
 * [[Import / Export|Import-Export]]
 * [[Trakt Import|Trakt-Import]]
 * [[Steam Import|Steam-Import]]
+* [[RetroAchievements Import|RetroAchievements-Import]]
 * [[Tier Lists|Tier-Lists]]
 * [[Settings|Settings]]
 * [[FAQ|FAQ]]
@@ -32,9 +33,9 @@
 * [[Импорт / Экспорт|Import-Export-RU]]
 * [[Импорт из Trakt|Trakt-Import-RU]]
 * [[Импорт из Steam|Steam-Import-RU]]
+* [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
 * [[Тир-листы|Tier-Lists-RU]]
 * [[Настройки|Settings-RU]]
 * [[FAQ|FAQ]]
-
 ---
 💬 [Discord](https://discord.gg/JZVNPF7cS2)
