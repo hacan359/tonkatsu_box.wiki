@@ -121,6 +121,20 @@ The Collections tab shows all your collections as visual cards. Each card shows 
 
 The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.
 
+### List view
+
+A vertical list with larger tiles showing the cover, title, subtitle, ratings, description, and comments. Best for browsing with more detail per item.
+
+### Table view
+
+<!-- ![Table view](screenshot) -->
+
+A spreadsheet-like view with compact rows and sortable columns: name, media type, platform, status, rating, and release year. Click any column header to sort ascending or descending. Ideal for large collections where you need to quickly filter and compare items at a glance.
+
+### Switching views
+
+Use the view toggle button in the collection toolbar to cycle between views: **Grid** → **List** → **Table** → **Grid**. The icon changes to show which view comes next.
+
 ### Board view (Canvas)
 
 <!-- ![Board view](screenshot) -->
