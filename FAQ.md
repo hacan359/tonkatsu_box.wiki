@@ -45,6 +45,26 @@ All data is stored locally in a SQLite database on your device. The app does not
 </details>
 
 <details>
+<summary><b>How do I back up my data?</b></summary>
+
+All app data is stored in the Application Support directory:
+
+| Platform | Path |
+|----------|------|
+| Windows | `%APPDATA%\tonkatsu_box\` |
+| Linux | `~/.local/share/tonkatsu_box/` |
+| Android | `/data/data/com.hacan359.tonkatsu_box/files/tonkatsu_box/` |
+
+**Full backup:** copy the entire `tonkatsu_box` folder. This includes the database (`tonkatsu_box.db`) and cached images.
+
+**Database only:** copy just `tonkatsu_box.db` — this contains all your collections, items, ratings, canvas layouts, and settings.
+
+To restore, replace the folder or database file and restart the app.
+
+> **Note:** API keys are stored separately in system settings (SharedPreferences / Windows Registry), not in this folder. They will need to be re-entered after a clean install.
+</details>
+
+<details>
 <summary><b>What platforms are supported?</b></summary>
 
 Windows, Linux, and Android. macOS and iOS are not currently supported.
@@ -117,6 +137,26 @@ Join our [Discord server](https://discord.gg/JZVNPF7cS2) for questions and discu
 <summary><b>Мои данные в безопасности?</b></summary>
 
 Все данные хранятся локально в SQLite на вашем устройстве. Приложение не отправляет данные куда-либо. Регулярно экспортируйте как резервную копию.
+</details>
+
+<details>
+<summary><b>Как сделать резервную копию данных?</b></summary>
+
+Все данные приложения хранятся в папке Application Support:
+
+| Платформа | Путь |
+|-----------|------|
+| Windows | `%APPDATA%\tonkatsu_box\` |
+| Linux | `~/.local/share/tonkatsu_box/` |
+| Android | `/data/data/com.hacan359.tonkatsu_box/files/tonkatsu_box/` |
+
+**Полный бэкап:** скопируйте всю папку `tonkatsu_box`. В ней находится база данных (`tonkatsu_box.db`) и кэшированные изображения.
+
+**Только база данных:** скопируйте файл `tonkatsu_box.db` — в нём хранятся все коллекции, элементы, оценки, раскладки Canvas и настройки.
+
+Для восстановления замените папку или файл базы данных и перезапустите приложение.
+
+> **Примечание:** API ключи хранятся отдельно в системных настройках (SharedPreferences / реестр Windows), а не в этой папке. После чистой установки их нужно будет ввести заново.
 </details>
 
 <details>
