@@ -177,6 +177,34 @@ Tap the sort/filter icons in the collection toolbar:
 * Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga)
 * Platform (for games) — multi-select with search (since v0.20.0)
 
+## Right-click context menu (since v0.23.0)
+
+On desktop, right-clicking items and collections shows a context menu — no need to find the ⋮ button:
+
+* **On collection cards** (Home screen): Open, Rename, Delete
+* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove
+
+On mobile, use long-press for the same actions.
+
+## Copy as Text (since v0.23.0)
+
+Copy your collection as a text list to the clipboard for sharing on forums, Reddit, or social media.
+
+**Quick copy**: Menu (⋮) → **Copy as List** — copies all items using the default template `{name} ({year})`.
+
+**Custom template**: Menu (⋮) → **Copy as Text…** — opens a dialog where you can:
+
+* Edit the template using tokens: `{name}`, `{year}`, `{rating}`, `{myRating}`, `{platform}`, `{status}`, `{genres}`, `{notes}`, `{type}`, `{#}`
+* Insert tokens by tapping chips below the text field
+* Choose sort order (current, name, rating, year, date added)
+* See a live preview of the first 5 items
+* Your template is saved for next time
+
+Example template: `{#}. {name} ({year}) — ★{rating} — {platform}`
+Produces: `1. Elden Ring (2022) — ★9.5 — PS5`
+
+Empty tokens are automatically cleaned up with their surrounding separators.
+
 ## Editing a collection
 <img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 

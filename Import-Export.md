@@ -62,6 +62,19 @@ Download ready-made collections from [tonkatsu-collections](https://github.com/h
 
 Each file is 1-22 MB depending on the platform and number of games.
 
+## Copy as Text (since v0.23.0)
+
+In addition to file export, you can copy your collection as formatted text to the clipboard:
+
+* **Copy as List**: Quick copy using the default template `{name} ({year})` — one click, no dialog
+* **Copy as Text…**: Opens a dialog with a customizable template, token chips, sort options, and a live preview
+
+Available tokens: `{name}`, `{year}`, `{rating}`, `{myRating}`, `{platform}`, `{status}`, `{genres}`, `{notes}`, `{type}`, `{#}`
+
+Your custom template is saved between sessions.
+
+[[More details in Collections|Collections]]
+
 ## File format
 
 `.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format — you can unzip and inspect the contents. See [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
