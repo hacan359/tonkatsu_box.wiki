@@ -16,6 +16,7 @@
 * [[Steam Import|Steam-Import]]
 * [[RetroAchievements Import|RetroAchievements-Import]]
 * [[Tier Lists|Tier-Lists]]
+* [[User Profiles|User-Profiles]]
 * [[Settings|Settings]]
 * [[FAQ|FAQ]]
 
@@ -35,6 +36,7 @@
 * [[Импорт из Steam|Steam-Import-RU]]
 * [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
 * [[Тир-листы|Tier-Lists-RU]]
+* [[Профили пользователей|User-Profiles-RU]]
 * [[Настройки|Settings-RU]]
 * [[FAQ|FAQ]]
 ---

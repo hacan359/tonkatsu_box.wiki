@@ -1,5 +1,11 @@
 The Settings screen is organized into sections. Access it from the **Settings** tab (gear icon).
 
+## Profiles
+
+**Current profile** — shows the name of the active profile. Tap to open the Profiles management screen where you can create, edit, delete, and switch between profiles. Each profile has its own isolated database and image cache. (since v0.23.0)
+
+[[Learn more about User Profiles →|User-Profiles]]
+
 ## Profile
 
 **Author name** — the name that appears as the author on collections you create and export. Other users will see this name when they import your collection.
