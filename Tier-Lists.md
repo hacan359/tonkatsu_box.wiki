@@ -32,6 +32,10 @@ Each tier list starts with default tiers: **S, A, B, C, D**. All items begin in 
 
 ![add-item-to-tier-list](https://github.com/user-attachments/assets/1433b2d5-268d-42ab-95ed-2ad4e32ca3ec)
 
+## Adding tiers
+
+Tap the **+** button in the top bar to add a new tier. On desktop you can also press **Ctrl+Enter**.
+
 ## Customizing tiers
 
 Tap a tier label to access options:
@@ -39,7 +43,6 @@ Tap a tier label to access options:
 * **Rename** — change the tier label (e.g. "S" → "Masterpiece")
 * **Change color** — pick from 12 preset colors
 * **Delete tier** — remove the tier (items return to Unranked)
-* **Add tier** — add a new tier at the bottom
 
 ![edit-tier-list-line](https://github.com/user-attachments/assets/96ff8fb2-2189-4ed2-a2fe-3c0954e81d4c)
 
@@ -60,9 +63,9 @@ Tap the **Export** button (image icon) to save the tier list as a PNG file. The 
 
 ## Managing tier lists
 
-* **Rename**: open the tier list → edit the name in the app bar
-* **Delete**: open the tier list → menu (⋮) → Delete
-* **Clear all**: menu (⋮) → Clear all — moves all items back to Unranked
+* **Rename**: long press (mobile) or right-click (desktop) a tier list card → Rename
+* **Delete**: long press (mobile) or right-click (desktop) a tier list card → Delete
+* **Clear all**: open the tier list → menu (⋮) → Clear all — moves all items back to Unranked
 
 ## Tips
 

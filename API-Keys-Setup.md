@@ -30,6 +30,9 @@
 <img width="951" height="536" alt="igdb setting" src="https://github.com/user-attachments/assets/206e4d90-4596-4389-a16d-a49fbe74e366" />
 
 <p>✅ Done! You now have access to 250,000+ games across 220 platforms.</p>
+<h3>Automatic token refresh (since v0.22.0)</h3>
+<p>IGDB tokens expire periodically. The app automatically refreshes expired tokens using your Client Secret — no manual action needed. If you see "Connected" status on app startup, the token is already valid.</p>
+
 <h3>Troubleshooting</h3>
 <ul>
 <li><strong>"Connection error"</strong>: Double-check that you copied both Client ID and Client Secret correctly, without extra spaces</li>

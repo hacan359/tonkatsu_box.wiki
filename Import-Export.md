@@ -14,13 +14,23 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 * All collection items with their metadata
 * Cover images (embedded in the file)
 * Your ratings and statuses
-* Author comments (personal comments are NOT exported)
+* Author comments
 * Canvas layout — items, text notes, connections, positions
 * Canvas images
 
+### Include personal data (since v0.24.0)
+
+When exporting, an optional **"Include personal data"** checkbox is available. When enabled, the export also includes:
+
+* User status and dates (started, completed, last activity)
+* Personal notes (user comments)
+* Episode progress (current season, current episode)
+* Sort order and date added
+
+Files with personal data have a `user_data: true` flag in the header. On import, personal data is automatically restored when present. Files without the flag import as before (backward compatible).
+
 ### What's NOT included
 
-* Personal comments (private to you)
 * Wishlist items
 * API keys or app settings
 
@@ -79,9 +89,19 @@ Your custom template is saved between sessions.
 
 `.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format — you can unzip and inspect the contents. See [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
 
+## Full backup & restore (since v0.24.0)
+
+Back up everything in one click: **Settings → Backup → Backup All Data**. The backup `.zip` includes:
+
+* All collections (full export with user data, canvas, images, tier lists)
+* Wishlist items
+* App settings
+
+To restore: **Settings → Backup → Restore from Backup** → select the `.zip` file. A confirmation dialog shows a manifest preview (collection count, item count, wishlist count) with checkboxes for restoring wishlist and settings. Collections are always created as new (no merge). Wishlist entries are deduplicated by text.
+
 ## Tips
 
-* Export your collections regularly as backups
+* Use **Full Backup** for a complete snapshot — it's faster than exporting collections individually
 * Share `.xcollx` files with friends — they can import them directly
 * Pre-made collections work without any API keys
 

@@ -79,6 +79,48 @@ Don't want to set up API keys? Download ready-made collections with thousands of
 
 Available: 23 retro platforms, 25,000+ games. Plus movie and anime collections.
 
+## Keyboard shortcuts (desktop, since v0.23.0)
+
+On desktop (Windows, Linux) you can navigate the app entirely with keyboard:
+
+**Global shortcuts** (work everywhere):
+
+| Shortcut | Action |
+|----------|--------|
+| Ctrl+1..6 | Switch to tab 1-6 |
+| Ctrl+Tab / Ctrl+Shift+Tab | Next / previous tab |
+| Escape / Alt+Left | Go back |
+| Ctrl+F | Focus search |
+| F5 | Refresh current screen |
+| F1 | Show keyboard shortcuts for the current screen |
+
+**Screen-specific shortcuts:**
+
+* **Home**: Ctrl+N (create collection), Ctrl+I (import), Ctrl+Shift+V (toggle view), Delete/F2 (on focused card)
+* **Collection**: Ctrl+N/E/I, Ctrl+B (toggle board), Ctrl+Shift+V (toggle view), Delete/Ctrl+M/F2 (on focused item)
+* **Item Detail**: Alt+0..5 (set rating), Ctrl+B (board toggle), Ctrl+L (lock), Ctrl+M (move)
+* **Tier Lists**: Ctrl+N (create), Delete/F2 (on focused card)
+* **Wishlist**: Ctrl+N (add), Ctrl+H (toggle resolved), Ctrl+Shift+D (clear resolved)
+
+> 💡 Press **F1** on any screen to see a cheat sheet of all available shortcuts.
+
+## Gamepad support (since v0.23.0)
+
+Tonkatsu Box supports gamepad navigation on Windows, Linux, and Android (great for handhelds like Odin 2 or Steam Deck).
+
+**Button mapping:**
+
+| Button | Action |
+|--------|--------|
+| LB / RB | Switch main tabs |
+| LT / RT | Switch filters / sub-tabs |
+| D-pad | Navigate content |
+| A | Confirm / open |
+| B | Back (same as Escape) |
+| Y | Context menu (same as right-click) |
+
+Focus automatically moves to the first content item when switching tabs. Focusable items show a visual border in gamepad mode.
+
 ## What's next?
 
 * [[Set up API keys|API Keys Setup]] for full search access

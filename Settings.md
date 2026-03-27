@@ -37,11 +37,21 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 * Import configuration — restore settings from a backup
 * Reset database — delete all data and start fresh (⚠️ irreversible)
 
+## Backup (since v0.24.0)
+
+**Backup All Data** — creates a single `.zip` archive with all collections (full export with user data, canvas, images, tier lists), wishlist, and app settings.
+
+**Restore from Backup** — restores from a backup `.zip`. Shows a manifest preview with collection/item/wishlist counts and checkboxes for wishlist and settings restoration.
+
+[[More about Backup & Restore|Import-Export]]
+
 ## Import
 
 **Trakt Import** — import your watch history, ratings, and watchlist from Trakt.tv. [[Learn more|Trakt Import]]
 
 **Steam Library** — import your Steam game library with IGDB matching, playtime tracking, and wishlist fallback. Requires IGDB API key and Steam Web API key. (since v0.21.0) [[Learn more|Steam-Import]]
+
+**RetroAchievements** — import your retro game library with achievement progress, platform mapping, and IGDB matching. Requires IGDB API key and RetroAchievements username + API key. (since v0.22.0) [[Learn more|RetroAchievements-Import]]
 
 ## About
 
@@ -53,4 +63,4 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 ## Debug (development only)
 
-Visible only in debug builds. Contains developer tools for testing image loading, SteamGridDB integration, and gamepad support.
+Visible only in debug builds. Contains developer tools for testing image loading, SteamGridDB integration, and gamepad diagnostics (button mapping, raw events log with export to file).

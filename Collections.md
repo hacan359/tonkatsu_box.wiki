@@ -211,6 +211,39 @@ Empty tokens are automatically cleaned up with their surrounding separators.
 * **Rename**: long-press (or right-click) the collection → Rename
 * **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
 
+## Status filter on All Items (since v0.23.0)
+
+The "All Items" screen on the Home tab has a status filter dropdown chip. Filter your items by:
+
+* **In Progress** (default) — what you're currently playing / watching
+* **Planned** — your backlog
+* **Not Started** — items with no activity yet
+* **Completed** — finished items
+* **Dropped** — items you gave up on
+
+Your selection persists between sessions.
+
+## Sort in collection picker (since v0.23.0)
+
+When adding an item to a collection (from Search or item detail), the collection picker dialog has a sort toggle in the header. Cycle through: **A-Z**, **Z-A**, **date ascending**, **date descending**. The initial sort follows your home screen sort setting.
+
+## Custom items (since v0.24.0)
+
+You can manually create items that aren't in any database. Open a collection → menu (⋮) → **Add Custom Item**.
+
+Fill in the details:
+* **Title** and optional alternate title
+* **Cover image** — from file or URL (2:3 aspect ratio recommended)
+* **Year**, **genres** (searchable multi-select), **platform**
+* **Description** and **rating**
+* **Display type** — style the item as a game, movie, TV show, etc. (affects colors and icons)
+
+Custom items work like any other item — they appear on canvas, in tier lists, and in exports.
+
+## Table view column filtering (since v0.24.0)
+
+In table view, clicking the **Status**, **Type**, or **Rating** column header cycles through values that exist in your collection instead of just toggling sort direction. Only values present in the current collection are shown. The filter resets automatically when items change.
+
 ## Uncategorized items
 
 Items that are not in any collection appear in the "All Items" screen on the Home tab. You can move them to a collection at any time from the item detail screen.
