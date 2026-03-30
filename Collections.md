@@ -26,6 +26,14 @@ The Collections tab shows all your collections as visual cards. Each card shows 
 
 <!-- ![Adding from search](screenshot) -->
 
+### Same game on multiple platforms (since v0.24.0)
+
+You can add the same game to a collection multiple times with different platforms. For example, add *Final Fantasy VI* for both SNES and GBA.
+
+When selecting a platform, already-added platforms are marked with a ✓ checkmark. Adding the same game on the same platform is blocked (duplicate), but different platforms are allowed.
+
+On the Canvas board, each platform version appears as a separate card.
+
 ### From pre-made collection files
 
 1. Download a `.xcollx` file from [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
