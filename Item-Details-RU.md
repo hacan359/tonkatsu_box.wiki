@@ -65,13 +65,15 @@
 
 Для сериалов и аниме появляется трекер серий:
 
-<img width="940" height="536" alt="seies_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
+<img width="940" height="536" alt="series_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
 
 
 * Все сезоны и эпизоды
 * Отметка отдельных серий как просмотренных
 * Отметка целых сезонов
 * Прогресс-бар показывает сколько просмотрено
+
+[[Подробнее об отслеживании серий →|Collections-RU]]
 
 ## Рекомендации (фильмы и сериалы)
 

@@ -43,7 +43,7 @@
 * Название игры, которая сейчас ищется
 * Счётчики в реальном времени: импортировано, в вишлист, обновлено
 
-![steam-compleate](https://github.com/user-attachments/assets/75ddbebd-fc07-4dfd-8c9f-a0d1d78c1c9d)
+![steam-complete](https://github.com/user-attachments/assets/75ddbebd-fc07-4dfd-8c9f-a0d1d78c1c9d)
 
 ## Как работает матчинг
 

@@ -1,3 +1,5 @@
+# Item Details
+
 The detail screen shows everything about a single item in your collection — metadata, your rating, status, notes, and activity dates.
 
 ## Overview
@@ -63,7 +65,7 @@ When both Started and Completed dates are set, a **Completion time** is displaye
 
 For TV shows and anime series, an episode tracker appears:
 
-<img width="940" height="536" alt="seies_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
+<img width="940" height="536" alt="series_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
 
 * See all seasons and episodes
 * Mark individual episodes as watched

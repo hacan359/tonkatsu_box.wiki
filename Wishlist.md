@@ -1,3 +1,5 @@
+# Wishlist
+
 The Wishlist is a quick-add list for things you want to play, watch, or read — even before adding them to a collection.
 
 ## Overview

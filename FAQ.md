@@ -23,7 +23,7 @@ Yes. IGDB (via Twitch), TMDB, and SteamGridDB all offer free API keys. VNDB does
 
 Yes! You can import pre-made collections (.xcollx files), organize items, rate them, use canvas boards, and export collections — all without API keys. Keys are only needed for searching new items.
 
-Download pre-made collections: [[tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)](https://github.com/hacan359/tonkatsu-collections)
+Download pre-made collections: [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 </details>
 
 <details>
@@ -79,7 +79,7 @@ Yes. Export a collection as a `.xcollx` file and send it. The recipient imports 
 <details>
 <summary><b>The app crashes / something doesn't work</b></summary>
 
-Please [[open an issue on GitHub](https://github.com/hacan359/tonkatsu_box/issues)](https://github.com/hacan359/tonkatsu_box/issues) with:
+Please [open an issue on GitHub](https://github.com/hacan359/tonkatsu_box/issues) with:
 * What you were doing when it happened
 * Your platform (Windows/Linux/Android) and app version
 * A screenshot if possible

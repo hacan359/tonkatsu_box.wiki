@@ -44,7 +44,7 @@ During import you'll see:
 * Name of the game being matched
 * Live counters: imported, added to wishlist, updated
 
-![steam-compleate](https://github.com/user-attachments/assets/75ddbebd-fc07-4dfd-8c9f-a0d1d78c1c9d)
+![steam-complete](https://github.com/user-attachments/assets/75ddbebd-fc07-4dfd-8c9f-a0d1d78c1c9d)
 
 
 ## How matching works

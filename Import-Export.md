@@ -1,3 +1,5 @@
+# Import / Export
+
 Tonkatsu Box uses `.xcollx` files to share collections. A single file contains all items, metadata, covers, canvas layouts, and settings.
 
 ## Exporting a collection
