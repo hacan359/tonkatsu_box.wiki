@@ -227,6 +227,31 @@ Your selection persists between sessions.
 
 When adding an item to a collection (from Search or item detail), the collection picker dialog has a sort toggle in the header. Cycle through: **A-Z**, **Z-A**, **date ascending**, **date descending**. The initial sort follows your home screen sort setting.
 
+## Collection tags (since v0.24.0)
+
+Organize items within a collection into sections using custom tags. Tags act as visual groups — each item belongs to at most one tag (or none).
+
+### Managing tags
+
+1. Open a collection → menu (⋮) → **Manage Tags**
+2. Enter a tag name (e.g. "RPG", "Favorites", "Backlog") and tap **+**
+3. Rename or delete tags from the same dialog
+
+### Assigning tags
+
+There are two ways to assign a tag to an item:
+
+* **From the poster card** — tap the tag badge in the bottom-right corner of any card → select a tag from the popup
+* **From the detail screen** — tap the tag chip in the header (next to the source badge and media type)
+
+### How it looks
+
+When tags exist, items are automatically grouped into sections with divider headers showing the tag name and item count — similar to how the "All Items" screen groups by collection. Items without a tag appear in a separate section at the bottom.
+
+### Export / Import
+
+Tags are included in full exports (`.xcollx`). On import, tags are recreated and items are reassigned by tag name.
+
 ## Custom items (since v0.24.0)
 
 You can manually create items that aren't in any database. Open a collection → menu (⋮) → **Add Custom Item**.

@@ -20,6 +20,10 @@ At the top — the cover image, title, and key information:
 * For manga: **chapters and volumes** (since v0.18.0)
 * For visual novels: **length, developers, platforms** (since v0.16.0)
 
+## Tag (since v0.24.0)
+
+If the collection has tags, a tag chip appears in the header next to the source badge and media type. Tap it to assign or change the tag. See [[Collections|Collections]] for more about tags.
+
 ## Status
 
 <!-- ![Status selector](screenshot) -->

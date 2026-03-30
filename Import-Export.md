@@ -17,6 +17,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 * Author comments
 * Canvas layout — items, text notes, connections, positions
 * Canvas images
+* Collection tags and item-tag assignments (since v0.24.0)
 
 ### Include personal data (since v0.24.0)
 
