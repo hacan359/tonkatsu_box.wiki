@@ -55,7 +55,7 @@ Files with personal data have a `user_data: true` flag in the header. On import,
 
 **Light export** (`.xcoll`): Items and metadata only, smaller file size. Requires API keys on import to fetch covers and details. (since v0.14.0)
 
-When importing into an **existing collection**, duplicates are updated (author comment, rating) instead of skipped, and canvas/tier lists from the file are not imported to avoid duplication. (since v0.21.0)
+When importing into an **existing collection**, duplicates are updated (author comment, rating) instead of skipped. Tier lists and tags from the file are imported normally. Canvas layout is skipped to avoid duplication (canvas items have no unique constraint). (since v0.21.0, tier list/tag import since v0.25.0)
 
 ### What happens during import
 
@@ -65,15 +65,11 @@ When importing into an **existing collection**, duplicates are updated (author c
 4. Canvas layout is restored (if present)
 5. If media data is not embedded — it's fetched from the API
 
-## Pre-made collections
+## Browse Online Collections (since v0.25.0)
 
-Download ready-made collections from [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections):
+Download ready-made collections directly from the app: **Settings > Import > Browse Online Collections**. The catalog includes 45+ collections across 32 platforms, plus movies and anime.
 
-* **23 retro platforms** — complete game libraries with covers (Atari, NES, SNES, Genesis, PS1, N64, GBA, and more)
-* **Curated "Top Rated"** lists for PS2, PS3, PS4, PS5, Xbox 360, Xbox One, Wii, Switch, PC
-* **Movie and anime** collections from TMDB
-
-Each file is 1-22 MB depending on the platform and number of games.
+[[Full details|Browse-Collections]]
 
 ## Copy as Text (since v0.23.0)
 
@@ -110,6 +106,7 @@ To restore: **Settings → Backup → Restore from Backup** → select the `.zip
 
 ## See also
 
+* [[Browse Online Collections|Browse-Collections]] — download pre-made collections from the catalog
 * [[Trakt Import|Trakt-Import]] — import movies and TV shows from Trakt.tv
 * [[Steam Import|Steam-Import]] — import your Steam game library
 * [[RetroAchievements Import|RetroAchievements-Import]] — import retro games with achievement progress

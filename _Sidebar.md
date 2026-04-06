@@ -12,12 +12,14 @@
 * [[Canvas Board|Canvas-Board]]
 * [[Wishlist|Wishlist]]
 * [[Import / Export|Import-Export]]
+* [[Browse Online Collections|Browse-Collections]]
 * [[Trakt Import|Trakt-Import]]
 * [[Steam Import|Steam-Import]]
 * [[RetroAchievements Import|RetroAchievements-Import]]
 * [[Tier Lists|Tier-Lists]]
 * [[User Profiles|User-Profiles]]
 * [[Settings|Settings]]
+* [[Contributing Collections|Contributing-Collections]]
 * [[FAQ|FAQ]]
 
 ---
@@ -32,12 +34,14 @@
 * [[Визуальные доски|Canvas-Board-RU]]
 * [[Список желаний|Wishlist-RU]]
 * [[Импорт / Экспорт|Import-Export-RU]]
+* [[Каталог коллекций|Browse-Collections-RU]]
 * [[Импорт из Trakt|Trakt-Import-RU]]
 * [[Импорт из Steam|Steam-Import-RU]]
 * [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
 * [[Тир-листы|Tier-Lists-RU]]
 * [[Профили пользователей|User-Profiles-RU]]
 * [[Настройки|Settings-RU]]
+* [[Контрибуция коллекций|Contributing-Collections-RU]]
 * [[FAQ|FAQ]]
 ---
 💬 [Discord](https://discord.gg/JZVNPF7cS2)
