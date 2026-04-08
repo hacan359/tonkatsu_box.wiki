@@ -1,6 +1,8 @@
 # RetroAchievements Import
 
 Import your retro gaming library from [RetroAchievements](https://retroachievements.org/) into Tonkatsu Box. Games are matched against the IGDB database, with achievement progress and status tracking.
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/d87767d6-6e2f-4011-af23-3d01a335b1d8" />
+
 
 ## What gets imported
 
