@@ -46,7 +46,10 @@
 4. Выберите коллекцию (или создайте новую)
 5. Элемент добавлен и кэширован локально
 
-<img width="951" height="536" alt="add item" src="https://github.com/user-attachments/assets/36a12451-4d99-4ad9-a3bb-33bc5ed47f41" />
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/c8300d79-c157-4493-b51f-8fe57d4b069c" />
+
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/ef0ebac3-f579-4d6e-84bf-aa628ddbbbf8" />
+
 
 ## Лента Discover (с v0.22.0)
 
