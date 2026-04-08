@@ -4,7 +4,13 @@
 
 ## Обзор
 
+Фильмы
+
 <img width="951" height="536" alt="search_source" src="https://github.com/user-attachments/assets/3f349d84-14e8-45e6-b71d-e470c88bfc40" />
+
+Игры
+
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/742c7ac2-6340-48e9-b37d-df1544aaa58c" />
 
 Вверху — поле поиска и **выпадающий список источников**. Выберите источник, введите запрос, просматривайте результаты.
 
