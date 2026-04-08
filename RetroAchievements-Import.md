@@ -61,6 +61,9 @@ For each game in your RA library:
 
 ## Platform mapping
 
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/f5522c5d-1985-4626-b012-27333f7bab27" />
+
+
 The importer maps 50+ RetroAchievements consoles to IGDB platforms, including:
 
 NES, SNES, N64, Game Boy, GBA, Game Boy Color, Genesis/Mega Drive, Master System, Game Gear, Saturn, Dreamcast, Sega CD, 32X, PlayStation, PS2, PSP, Nintendo DS, 3DS, TurboGrafx-16, PC Engine, Neo Geo, Atari 2600/7800/Jaguar/Lynx, 3DO, ColecoVision, Virtual Boy, WonderSwan, Game & Watch, Arcade, and more.
