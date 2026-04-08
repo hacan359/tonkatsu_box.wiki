@@ -47,7 +47,9 @@ To browse: select a source, leave the search field empty, apply filters and sort
 4. Select a collection (or create a new one)
 5. The item is added and cached locally
 
-<img width="951" height="536" alt="add item" src="https://github.com/user-attachments/assets/36a12451-4d99-4ad9-a3bb-33bc5ed47f41" />
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/c8300d79-c157-4493-b51f-8fe57d4b069c" />
+
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/ef0ebac3-f579-4d6e-84bf-aa628ddbbbf8" />
 
 ## Discover feed (since v0.22.0)
 
