@@ -29,7 +29,7 @@ Import your retro gaming library from [RetroAchievements](https://retroachieveme
 3. Enter your **RA API Key**
 4. (Optional) Tap **Verify Connection** to preview your profile
 
-<!-- ![RA import input](screenshot) -->
+<img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/31b5b8a7-df40-49d4-8530-4d68fd632deb" />
 
 5. Configure options:
    * **Add unmatched games to Wishlist** — saves games that couldn't be found in IGDB
@@ -37,8 +37,6 @@ Import your retro gaming library from [RetroAchievements](https://retroachieveme
    * **Create new collection** — creates "RA Games"
    * **Use existing collection** — select from dropdown
 7. Tap **Start Import**
-
-<!-- ![RA import progress](screenshot) -->
 
 ## Import progress
 
