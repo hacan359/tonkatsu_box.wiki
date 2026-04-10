@@ -20,6 +20,15 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Recommendations** — show or hide the "Similar titles" section on movie and TV show detail pages. When enabled, you'll see recommendations from TMDB at the bottom of each detail screen. Turn off if you prefer a cleaner detail view.
 
+**Discord Rich Presence** (desktop only) — show the currently viewed collection item in your Discord status. When enabled, opening an item detail card displays the activity in Discord:
+
+* **Games**: "Playing Final Fantasy VII" — platform, year, and RetroAchievements progress (if linked)
+* **Anime/TV**: "Watching Attack on Titan" — episode progress
+* **Movies**: "Watching Inception" — runtime, year
+* **Manga/VN**: "Reading One Piece" — chapter progress
+
+The RA icon appears on games linked to RetroAchievements, showing achievement count and award status (Beaten/Mastered). Status clears when you leave the detail screen. Requires Discord desktop app to be running.
+
 ## Data Sources
 
 **API Keys** — configure connections to external databases (IGDB, TMDB, SteamGridDB). Shows how many keys are active. Tap to open the full credentials screen.

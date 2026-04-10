@@ -19,6 +19,7 @@
 * [[Tier Lists|Tier-Lists]]
 * [[User Profiles|User-Profiles]]
 * [[Settings|Settings]]
+* [[Discord Rich Presence|Discord-Rich-Presence]]
 * [[Contributing Collections|Contributing-Collections]]
 * [[FAQ|FAQ]]
 
@@ -41,6 +42,7 @@
 * [[Тир-листы|Tier-Lists-RU]]
 * [[Профили пользователей|User-Profiles-RU]]
 * [[Настройки|Settings-RU]]
+* [[Discord Rich Presence|Discord-Rich-Presence-RU]]
 * [[Контрибуция коллекций|Contributing-Collections-RU]]
 * [[FAQ|FAQ]]
 ---

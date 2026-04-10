@@ -21,7 +21,7 @@ Sources in the dropdown are grouped by provider with section headers and divider
 
 * **TMDB** — Movies, TV Shows, Anime
 * **IGDB** — Games
-* **AniList** — Manga (Anime coming soon)
+* **AniList** — Anime, Manga
 * **VNDB** — Visual Novels
 
 This makes it easy to find the right source when the list grows.
@@ -34,8 +34,9 @@ This makes it easy to find the right source when the list grows.
 | TV Shows | Series from TMDB | TMDB key (or built-in) |
 | Anime | Animated movies & series from TMDB | TMDB key (or built-in) |
 | Games | Games from IGDB (250K+ titles, 220 platforms) | IGDB key |
-| Visual Novels | Visual novels from VNDB | No |
+| Anime | Japanese anime from AniList (episodes, studios, seasons, format) | No |
 | Manga | Manga from AniList | No |
+| Visual Novels | Visual novels from VNDB | No |
 
 To browse: select a source, leave the search field empty, apply filters and sort.
 
