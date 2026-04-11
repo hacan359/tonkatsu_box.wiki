@@ -2,7 +2,14 @@
 
 Show what you're currently viewing in your Discord status. Desktop only (Windows, Linux, macOS).
 
-## How it looks
+## Two modes
+
+Discord Rich Presence works in two modes:
+
+1. **Collection mode** (default) — shows the item you're currently viewing in the app
+2. **RetroAchievements sync** — streams your live RA activity to Discord (game name, in-game status, achievement progress)
+
+## Collection mode
 
 When you open an item detail card, your Discord status updates automatically:
 
@@ -49,6 +56,32 @@ Visual Novel (2009)
 02:00 elapsed
 ```
 
+## RetroAchievements sync mode
+
+When enabled, the app polls your RetroAchievements profile every 30 seconds and shows your live emulator activity in Discord:
+
+```
+Kingdom Hearts (PlayStation 2)
+World: Agrabah | Sora • Donald • Goofy | Dalmatians 48/99 | Normal · 12/67
+```
+
+- **Line 1**: game title and platform (fetched from RA game info)
+- **Line 2**: in-game Rich Presence string from the emulator + achievement progress
+- **Large image**: Tonkatsu Box logo
+- **Small image**: RetroAchievements icon
+
+When the emulator is not running, the Discord status is cleared automatically.
+
+When RA sync is active, opening item cards in the app does **not** override the Discord status — RA always takes priority.
+
+### How to enable RA sync
+
+1. Set up your RetroAchievements credentials in **Settings > API Keys**
+2. Enable **Discord Rich Presence** in **Settings > Appearance**
+3. A new toggle **Sync RetroAchievements** appears below — enable it
+
+The RA sync toggle only appears when Discord Rich Presence is on **and** RA credentials are configured.
+
 ## How to enable
 
 1. Open **Settings**
@@ -59,13 +92,13 @@ The toggle is only visible on desktop platforms. On Android it is hidden.
 
 ## How it works
 
-- Status appears when you open an item detail card
-- Status clears when you leave the detail screen
+- **Collection mode**: status appears when you open an item detail card, clears when you leave
+- **RA sync mode**: status updates every 30 seconds via RA API polling
 - If Discord is not running, nothing happens — no errors
-- If Discord starts after the app, it reconnects automatically on the next card open
-- Same item won't send duplicate updates
+- If Discord starts after the app, it reconnects automatically
+- Same item / same RA status won't send duplicate updates
 
-## RetroAchievements integration
+## RetroAchievements integration (collection mode)
 
 For games linked to RetroAchievements:
 - Small **RA icon** appears in the corner of the status
@@ -82,3 +115,4 @@ Games without RA link show no small icon.
 - Discord desktop app must be running on the same computer
 - Works via local IPC pipe — no internet needed for the connection itself
 - No Discord account setup required in the app — it uses the locally running Discord client
+- **RA sync mode** additionally requires RetroAchievements credentials configured in Settings

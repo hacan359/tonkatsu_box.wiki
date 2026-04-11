@@ -61,6 +61,23 @@ Tap the edit icon next to Started or Completed to change the date manually.
 
 When both Started and Completed dates are set, a **Completion time** is displayed (e.g. "Completed in 2 weeks"). (since v0.18.0)
 
+## RetroAchievements tracker (games only, since v0.25.0)
+
+For games imported from RetroAchievements, a dedicated tracker section appears showing your achievement progress:
+
+* **Progress bars** — normal and hardcore completion with earned/total counts
+* **Award badge** — Mastered, Beaten, Hardcore Mastered, or Hardcore Beaten (if earned)
+* **Points** — earned vs total achievement points
+* **Recent Unlocks** — your last 3 unlocked achievements with badge icons, descriptions, and dates
+* **Up Next** — next 3 locked achievements (sorted by display order), with "MISSABLE" warnings where applicable
+* **View All** — expand to see the full achievement list
+
+Achievement details load automatically (lazy loading) the first time you open a game card, and are cached for fast subsequent access. Use the **Refresh** button to fetch the latest data from RetroAchievements.
+
+On wide screens (600px+), the tracker section and comments are shown side by side for better use of space.
+
+> See [[RetroAchievements Import|RetroAchievements-Import]] for how to set up the import.
+
 ## Episode tracker (TV shows only)
 
 For TV shows and anime series, an episode tracker appears:
