@@ -73,6 +73,8 @@ For games linked to RetroAchievements:
 - Award status shown: **Beaten** or **Mastered**
 - Hover over the RA icon to see the award tooltip
 
+![RA SYCN](https://github.com/user-attachments/assets/44ee0b2b-0415-4259-b067-73b4a0c301cb)
+
 Games without RA link show no small icon.
 
 ## Requirements
