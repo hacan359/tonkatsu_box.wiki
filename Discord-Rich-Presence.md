@@ -1,4 +1,4 @@
-# Discord Rich Presence
+# Discord Rich Presence (0.26.0)
 
 Show what you're currently viewing in your Discord status. Desktop only (Windows, Linux, macOS).
 
