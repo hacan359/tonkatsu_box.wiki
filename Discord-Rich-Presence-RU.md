@@ -1,4 +1,4 @@
-# Discord Rich Presence
+# Discord Rich Presence (0.26.0)
 
 Показывает текущий просматриваемый элемент в статусе Discord. Только десктоп (Windows, Linux, macOS).
 
