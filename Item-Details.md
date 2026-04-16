@@ -22,6 +22,14 @@ At the top — the cover image, title, and key information:
 * For manga: **chapters and volumes** (since v0.18.0)
 * For visual novels: **length, developers, platforms** (since v0.16.0)
 
+## Time Spent (since v0.26.0)
+
+In the header row, next to the source badge and media type, a small timer icon shows total time you've spent on the item (e.g. `⏱ 2h 30m`). If no time is logged, it shows `⏱ —`.
+
+Tap the timer to open a dialog where you enter hours and minutes. The value replaces the current total. You can enter any number in the minutes field (e.g. 90 minutes = 1h 30m).
+
+Time Spent is included in `.xcollx` exports when "Include user data" is enabled.
+
 ## Tag (since v0.24.0)
 
 If the collection has tags, a tag chip appears in the header next to the source badge and media type. Tap it to assign or change the tag. See [[Collections|Collections]] for more about tags.
