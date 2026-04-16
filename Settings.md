@@ -64,6 +64,10 @@ The RA icon appears on games linked to RetroAchievements, showing achievement co
 
 **RetroAchievements** — import your retro game library with achievement progress, platform mapping, and IGDB matching. Requires IGDB API key and RetroAchievements username + API key. (since v0.22.0) [[Learn more|RetroAchievements-Import]]
 
+## Integrations
+
+**Kodi Sync** — two-way sync with Kodi media library. Imports watched status, ratings, and progress for movies, TV shows, and anime from your Kodi instance. Requires Kodi JSON-RPC endpoint (host, port, credentials). (since v0.26.0) [[Learn more|Kodi-Sync]]
+
 ## About
 
 **Welcome Guide** — replay the Welcome Wizard to review the setup steps.

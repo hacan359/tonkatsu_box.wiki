@@ -48,6 +48,8 @@ Two comment fields:
 * **Author comment** — your notes visible when sharing the collection (e.g. "Must play!", "Best RPG of 2024")
 * **Personal comment** — private notes only for you (e.g. "Stuck on chapter 5", "Need to rewatch")
 
+Both comment fields auto-save with a 1-second debounce — no need to press a save button. (since v0.26.0)
+
 ## Activity dates
 
 <!-- ![Activity dates](screenshot) -->
@@ -78,7 +80,7 @@ On wide screens (600px+), the tracker section and comments are shown side by sid
 
 > See [[RetroAchievements Import|RetroAchievements-Import]] for how to set up the import.
 
-## Episode tracker (TV shows only)
+## Episode tracker (TV shows & anime)
 
 For TV shows and anime series, an episode tracker appears:
 
@@ -88,6 +90,8 @@ For TV shows and anime series, an episode tracker appears:
 * Mark individual episodes as watched
 * Mark entire seasons as watched
 * Progress bar shows how much you've seen
+
+For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes. (since v0.26.0)
 
 [[More about episode tracking →|Collections]]
 
