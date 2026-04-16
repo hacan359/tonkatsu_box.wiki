@@ -31,10 +31,26 @@ Enable remote control in Kodi so Tonkatsu Box can connect:
 4. Note the **Port** (default: 8080)
 5. Optionally set a **Username** and **Password**
 
+## How to find Kodi's IP address
+
+You need the local IP of the device running Kodi. Both devices (Kodi and Tonkatsu Box) must be on the same Wi-Fi / LAN network.
+
+**Option 1 — Inside Kodi:**
+1. Go to **Settings > System Information > Network**
+2. The **IP address** is shown on screen (e.g. `192.168.1.105`)
+
+**Option 2 — On the Kodi device itself:**
+* **Windows:** open Command Prompt → type `ipconfig` → look for **IPv4 Address** under your Wi-Fi or Ethernet adapter
+* **Linux:** open terminal → type `ip a` or `hostname -I`
+* **Android (Kodi on a TV box):** Settings > Network > Wi-Fi > tap connected network → IP address
+* **macOS:** System Preferences > Network → the IP is shown for the active connection
+
+> **Tip:** The IP usually looks like `192.168.x.x` or `10.0.x.x`. If you're connecting from a phone, make sure it's on the same Wi-Fi network as Kodi — not on mobile data.
+
 ## How to set up sync
 
 1. In Tonkatsu Box: go to **Settings > Integrations > Kodi**
-2. Enter **Host** (IP address of the machine running Kodi, e.g. `192.168.1.100`)
+2. Enter **Host** — the IP address you found above (e.g. `192.168.1.105`)
 3. Enter **Port** (default: `8080`)
 4. Enter **Username** and **Password** (if set in Kodi)
 5. Click **Test connection** to verify the connection works
