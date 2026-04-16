@@ -110,6 +110,17 @@ For games linked to RetroAchievements:
 
 Games without RA link show no small icon.
 
+## Status badge in top bar
+
+When Discord Rich Presence is enabled, a small Discord icon appears in the top bar (desktop only), between the search field and the settings gear.
+
+- **Colored** (Discord blurple) — connected to Discord IPC
+- **Gray** — disconnected (Discord may not be running)
+- **Click** to toggle: disconnect from Discord or reconnect
+- **Hover** for a tooltip showing status and whether RA sync is active
+
+This lets you see at a glance if Discord RPC is connected and quickly disconnect/reconnect without opening Settings.
+
 ## Requirements
 
 - Discord desktop app must be running on the same computer

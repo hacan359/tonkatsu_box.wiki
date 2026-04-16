@@ -94,6 +94,18 @@ When the import ratings option is enabled:
 * Ratings always overwrite — the latest Kodi rating takes priority
 * Disable this option if you want to manage ratings manually in Tonkatsu Box
 
+## Status badge in top bar
+
+When Kodi sync is configured and enabled, a small Kodi icon appears in the top bar (desktop only), between the search field and the settings gear.
+
+- **Colored** (Kodi blue) — sync timer is running
+- **Gray** — sync is stopped
+- **Pulsing** — a sync cycle is in progress right now
+- **Click** to toggle: stop the sync timer or restart it
+- **Hover** for a tooltip with the current status
+
+This lets you quickly see if Kodi sync is active and pause/resume it without opening Settings.
+
 ## Auto-stop
 
 If the target collection is deleted from Tonkatsu Box, the Kodi sync automatically stops. Re-enable sync by selecting a new target collection in settings.
