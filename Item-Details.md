@@ -58,6 +58,8 @@ Two comment fields:
 
 Both comment fields auto-save with a 1-second debounce — no need to press a save button. (since v0.26.0)
 
+**Tap-to-edit anywhere in the block (since v0.28.0)** — no longer need to find the ✏️ icon: a single click anywhere on the notes or review block puts the field into editing mode. Markdown links inside rendered text still work (tapping a link opens it instead of starting an edit). For read-only collections, tapping the author review is a no-op.
+
 ## Activity dates
 
 <!-- ![Activity dates](screenshot) -->

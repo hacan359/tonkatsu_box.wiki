@@ -2,13 +2,17 @@
 
 The Settings screen is organized into sections. Access it from the **Settings** tab (gear icon).
 
-## Profiles
+## App profiles
+
+> Since v0.28.0 this block was renamed from «Profiles» to **«App profiles»** to distinguish it from the "Collection author" block below.
 
 **Current profile** — shows the name of the active profile. Tap to open the Profiles management screen where you can create, edit, delete, and switch between profiles. Each profile has its own isolated database and image cache. (since v0.23.0)
 
 [[Learn more about User Profiles →|User-Profiles]]
 
-## Profile
+## Collection author
+
+> Since v0.28.0 this block was renamed from «Profile» to **«Collection author»** for clarity.
 
 **Author name** — the name that appears as the author on collections you create and export. Other users will see this name when they import your collection.
 
@@ -67,6 +71,8 @@ The RA icon appears on games linked to RetroAchievements, showing achievement co
 ## Integrations
 
 **Kodi Sync** — two-way sync with Kodi media library. Imports watched status, ratings, and progress for movies, TV shows, and anime from your Kodi instance. Requires Kodi JSON-RPC endpoint (host, port, credentials). (since v0.26.0) [[Learn more|Kodi-Sync]]
+
+> **Since v0.28.0** the whole Kodi screen is fully localized (Russian): «Подключение / Синхронизация / Отладка», Host/Port/Username/Password fields, all hints and statuses. Technical Raw JSON-RPC labels (Kodi API method names) stay in English because they match Kodi's API.
 
 ## About
 

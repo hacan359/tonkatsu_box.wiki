@@ -106,14 +106,26 @@ Tap the sort/filter icons in the collection toolbar:
 * Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga)
 * Platform (for games) — multi-select with search (since v0.20.0)
 
+**The search field** (top bar) inside a collection and on the All Items screen matches against:
+
+* Title name
+* Tag name
+* **Personal notes and author review (since v0.28.0)** — you can find titles by what you wrote about them
+
+Case-insensitive.
+
 ## Right-click context menu (since v0.23.0)
 
 On desktop, right-clicking items and collections shows a context menu — no need to find the ⋮ button:
 
 * **On collection cards** (Home screen): Open, Rename, Delete
 * **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove
+* **On empty area of the Collections screen** (since v0.28.0): New Collection, Import Collection, Toggle view
+* **On a card in All Items** (since v0.28.0): Move / Copy / Remove — same menu as inside a collection
 
 On mobile, use long-press for the same actions.
+
+> **Terminology (since v0.28.0):** the Russian wording «элемент» was replaced with «тайтл» in stats, tooltips, and dialogs (EN remains "item"). On the canvas «элемент» is kept because there it refers to board primitives (text/sticker/image), not collection items.
 
 ## Copy as Text (since v0.23.0)
 
