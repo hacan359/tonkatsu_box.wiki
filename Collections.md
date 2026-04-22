@@ -119,9 +119,9 @@ Case-insensitive.
 On desktop, right-clicking items and collections shows a context menu — no need to find the ⋮ button:
 
 * **On collection cards** (Home screen): Open, Rename, Delete
-* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove
+* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove — and since v0.28.0 a bottom strip with all five statuses. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
 * **On empty area of the Collections screen** (since v0.28.0): New Collection, Import Collection, Toggle view
-* **On a card in All Items** (since v0.28.0): Move / Copy / Remove — same menu as inside a collection
+* **On a card in All Items** (since v0.28.0): Move / Copy / Remove + the same inline status switcher
 
 On mobile, use long-press for the same actions.
 

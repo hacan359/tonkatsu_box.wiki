@@ -30,10 +30,11 @@ Import your Steam game library into Tonkatsu Box. Games are matched against the 
 
 ![steam-keys](https://github.com/user-attachments/assets/8478f906-92d7-45f5-8784-a36257ee61da)
 
-4. Choose target collection:
+4. (Optional) Tick **Remember credentials** to save the API key and Steam ID locally — next time the form opens prefilled. Unchecking and starting an import wipes the saved pair.
+5. Choose target collection:
    * **Create new collection** — creates "Steam Library"
    * **Use existing collection** — select from dropdown
-5. Tap **Import**
+6. Tap **Import**
 
 ## Import progress
 
