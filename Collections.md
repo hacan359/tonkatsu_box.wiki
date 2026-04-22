@@ -149,8 +149,21 @@ Empty tokens are automatically cleaned up with their surrounding separators.
 ## Editing a collection
 <img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 
-* **Rename**: long-press (or right-click) the collection → Rename
+* **Rename / edit** (since v0.28.0 the dialog also handles description and cover image): long-press (or right-click) the collection → Rename — opens a dialog where you can change the name, add a description, and pick a cover image (see *Personalized view* below)
 * **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
+
+## Personalized view (since v0.28.0)
+
+Give each collection its own cover image and one-line description. Toggle **Settings → Appearance → Rich collection view** to enable.
+
+When on:
+
+* **Collection cards on the Home screen** switch from the 3+3 cover mosaic to a full-bleed hero image, with the name, description, and stats overlaid in the bottom-left corner. Collections without a custom cover use one of a few bundled default banners (assigned automatically).
+* **The collection screen** gets a large hero banner at the top (image on the right, title and description on the left) that scrolls along with the grid.
+
+Pick a cover via long-press / right-click on a collection → **Rename** (the dialog also handles description and cover) → **Choose image**. Recommended dimensions: **2560×1080 (21:9)**. Place the main subject on the **right side** — the left is covered by the title, and the bottom fades into the background. Use **Remove image** to fall back to the bundled default.
+
+Covers are stored locally and included in full `.xcollx` exports, so they travel with the collection.
 
 ## Status filter on All Items (since v0.23.0)
 
