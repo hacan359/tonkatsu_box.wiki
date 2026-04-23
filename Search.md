@@ -40,6 +40,44 @@ This makes it easy to find the right source when the list grows.
 
 To browse: select a source, leave the search field empty, apply filters and sort.
 
+## Filters
+
+Filters are chip rows above the results. Most are multi-select popovers — tap to open, pick one or several values, apply. A value of "Any" clears the filter. Filters work both during text search and in empty-query browse mode.
+
+### Movies / TV / Anime (TMDB)
+
+* **Genre** — multi-select (Action + Thriller → titles that match any selected genre)
+* **Year** — individual years from the current year down to **1980**, plus decade buckets for **1970s** and **1960s**. The popover is searchable because the list is long
+* **Min rating** — Any / 6+ / 7+ / 8+ / 9+ (uses TMDB's 1–10 scale, sent as `vote_average.gte`)
+* **Min votes** — Any / 100 / 500 / 1000 / 5000. Pair with Min rating to filter out "10/10 with one vote" noise. Previously this auto-applied only on the "Top rated" sort and was not user-adjustable
+* **Original language** — dropdown of the 10 most common languages (en, ja, ko, zh, fr, es, de, ru, it, pt). Useful for anime (ja), K-drama (ko), C-drama (zh)
+
+### Games (IGDB)
+
+* **Genre** — multi-select (OR match)
+* **Platform** — multi-select across IGDB's 220 platforms
+* **Year** — same wide list (1980–current + 1970s/1960s)
+* **Min rating** — Any / 6+ / 7+ / 8+ / 9+ on the familiar 1–10 scale (converted to IGDB's native 0–100 under the hood)
+* **Game mode** — Single player / Multiplayer / Co-operative / Split screen / MMO / Battle Royale (multi-select)
+
+### Anime (AniList)
+
+* **Genre** — multi-select
+* **Status** — Releasing / Finished / Not yet released / Cancelled / Hiatus
+* **Format** — TV / Movie / OVA / ONA / Special / TV Short / Music
+* **Year** — filters by the anime's start date, which works reliably for all titles including older and cancelled ones
+
+### Manga (AniList)
+
+* **Genre** — multi-select
+* **Format** — Manga / Novel / One-shot (AniList's own `MediaFormat` enum; manhwa/manhua are tracked separately by country of origin and aren't exposed as format values)
+* **Status** — Publishing / Finished / Not yet published / Cancelled / Hiatus
+* **Year** — filters by publication start date
+
+### Visual Novels (VNDB)
+
+* **Tags** — VNDB's native tagging (content, style, setting)
+
 ## Adding to collection
 
 1. Tap a search result
