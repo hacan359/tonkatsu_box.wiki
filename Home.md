@@ -14,12 +14,17 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🎨 [[Canvas Board]]
 * 📝 [[Wishlist]]
 * 📥 [[Import Export]]
+* 🌐 [[Browse Collections]]
 * 📺 [[Trakt Import]]
 * 🎮 [[Steam Import]]
+* 🏆 [[RetroAchievements Import]]
+* 🍥 [[MyAnimeList Import]] (in v0.29.0)
 * 🎬 [[Kodi Sync]]
 * 🏆 [[Tier Lists]]
 * 👤 [[User Profiles]]
 * ⚙️ [[Settings]]
+* 🎧 [[Discord Rich Presence]]
+* 🤝 [[Contributing Collections]]
 * ❓ [[FAQ]]
 
 ## 🇷🇺 Русский
@@ -32,12 +37,17 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🎨 [[Визуальные доски|Canvas-Board-RU]]
 * 📝 [[Список желаний|Wishlist-RU]]
 * 📥 [[Импорт / Экспорт|Import-Export-RU]]
+* 🌐 [[Каталог коллекций|Browse-Collections-RU]]
 * 📺 [[Импорт из Trakt|Trakt-Import-RU]]
 * 🎮 [[Импорт из Steam|Steam-Import-RU]]
+* 🏆 [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
+* 🍥 [[Импорт из MyAnimeList|MyAnimeList-Import-RU]] (в v0.29.0)
 * 🎬 [[Синхронизация Kodi|Kodi-Sync-RU]]
 * 🏆 [[Тир-листы|Tier-Lists-RU]]
 * 👤 [[Профили пользователей|User-Profiles-RU]]
 * ⚙️ [[Настройки|Settings-RU]]
+* 🎧 [[Discord Rich Presence|Discord-Rich-Presence-RU]]
+* 🤝 [[Контрибуция коллекций|Contributing-Collections-RU]]
 * ❓ [[FAQ]]
 
 ## Community

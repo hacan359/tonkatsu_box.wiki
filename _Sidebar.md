@@ -16,6 +16,7 @@
 * [[Trakt Import|Trakt-Import]]
 * [[Steam Import|Steam-Import]]
 * [[RetroAchievements Import|RetroAchievements-Import]]
+* [[MyAnimeList Import|MyAnimeList-Import]] (in v0.29.0)
 * [[Kodi Sync|Kodi-Sync]]
 * [[Tier Lists|Tier-Lists]]
 * [[User Profiles|User-Profiles]]
@@ -40,6 +41,7 @@
 * [[Импорт из Trakt|Trakt-Import-RU]]
 * [[Импорт из Steam|Steam-Import-RU]]
 * [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
+* [[Импорт из MyAnimeList|MyAnimeList-Import-RU]] (в v0.29.0)
 * [[Синхронизация Kodi|Kodi-Sync-RU]]
 * [[Тир-листы|Tier-Lists-RU]]
 * [[Профили пользователей|User-Profiles-RU]]
