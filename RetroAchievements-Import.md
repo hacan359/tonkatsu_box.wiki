@@ -56,11 +56,12 @@ During import you'll see:
 
 For each game in your RA library:
 
-1. The app searches IGDB by the game's title, filtered by the mapped platform (e.g., SNES → IGDB platform 19)
-2. It picks the best match: exact name > substring match > first result
-3. If no results with platform filter — retries without the filter
-4. If found — the game is added to the collection with the correct retro platform
-5. If not found — the game is saved to your **Wishlist** with console name
+1. **Manual links win first.** If you've already linked the game to RA in its card (achievement section → "Link to RA") in a previous session, the importer reuses that IGDB id and skips the IGDB search entirely. The game won't be re-offered to the wishlist.
+2. Otherwise, the app searches IGDB by the game's title, filtered by the mapped platform (e.g., SNES → IGDB platform 19)
+3. It picks the best match: exact name > substring match > first result
+4. If no results with platform filter — retries without the filter
+5. If found — the game is added to the collection with the correct retro platform
+6. If not found — the game is saved to your **Wishlist** with console name
 
 ## Platform mapping
 
