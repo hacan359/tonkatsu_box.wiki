@@ -127,6 +127,34 @@ On mobile, use long-press for the same actions.
 
 > **Terminology (since v0.28.0):** the Russian wording «элемент» was replaced with «тайтл» in stats, tooltips, and dialogs (EN remains "item"). On the canvas «элемент» is kept because there it refers to board primitives (text/sticker/image), not collection items.
 
+## Bulk actions (since v0.29.0)
+
+Select multiple items and act on them in one go — works in every view (Grid, List, Table, manual-reorder) inside a collection **and** on the All Items home screen.
+
+**Entering selection mode:**
+
+* **Desktop** — hover any card, a check-circle fades in at the top-left corner; click it to select. Once at least one item is selected, the circles stay visible on every card, and plain left-click toggles selection instead of opening the detail screen.
+* **Mobile** — long-press any card to enter selection mode and select it; further taps toggle other items.
+* **Table view** also has a checkbox column. The header checkbox toggles select-all for the currently visible rows (respects table column filters); each row has its own checkbox.
+
+**The bulk action bar** appears above the list as soon as the selection is non-empty. From it you can:
+
+* **Move** selected items to another collection
+* **Copy** selected items to another collection
+* **Change status** for the whole selection (Not Started / Playing / Completed / Dropped / Planned — labels adapt to media type)
+* **Remove** selected items from the collection (with confirmation showing the count)
+* **Move to top / Move to bottom** — visible only when the collection is set to manual (custom) sort; the selected group keeps its relative order in the new position
+
+Press the **×** button on the left side of the bar to clear selection.
+
+On the All Items home screen the bar operates across collections — each item's source collection is invalidated independently, so stats and counters everywhere stay consistent.
+
+> **Heads-up about long-press on mobile (since v0.29.0):** long-press now enters selection mode instead of opening the per-item context menu. Move / Copy / Remove / Change status remain available — select the item with long-press, then use the bulk bar.
+
+## Quick reorder: Move to top / Move to bottom (since v0.29.0)
+
+When the collection is set to manual (custom) sort, the right-click (or long-press) menu of a single row now also has **Move to top** and **Move to bottom**. One click jumps the item to the beginning or end of the list without dragging through the whole collection. The entries are hidden in other sort modes, where they would have no visible effect.
+
 ## Copy as Text (since v0.23.0)
 
 Copy your collection as a text list to the clipboard for sharing on forums, Reddit, or social media.
