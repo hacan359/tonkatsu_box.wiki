@@ -19,8 +19,10 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🎮 [[Steam Import]]
 * 🏆 [[RetroAchievements Import]]
 * 🍥 [[MyAnimeList Import]] (in v0.29.0)
+* 🌸 [[AniList Import]] (in v0.29.0)
 * 🎬 [[Kodi Sync]]
 * 🏆 [[Tier Lists]]
+* 🖼️ [[Mood Grid]] (in v0.29.0)
 * 👤 [[User Profiles]]
 * ⚙️ [[Settings]]
 * 🎧 [[Discord Rich Presence]]
@@ -42,8 +44,10 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🎮 [[Импорт из Steam|Steam-Import-RU]]
 * 🏆 [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
 * 🍥 [[Импорт из MyAnimeList|MyAnimeList-Import-RU]] (в v0.29.0)
+* 🌸 [[Импорт из AniList|AniList-Import-RU]] (в v0.29.0)
 * 🎬 [[Синхронизация Kodi|Kodi-Sync-RU]]
 * 🏆 [[Тир-листы|Tier-Lists-RU]]
+* 🖼️ [[Mood-сетка|Mood-Grid-RU]] (в v0.29.0)
 * 👤 [[Профили пользователей|User-Profiles-RU]]
 * ⚙️ [[Настройки|Settings-RU]]
 * 🎧 [[Discord Rich Presence|Discord-Rich-Presence-RU]]

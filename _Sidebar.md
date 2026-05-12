@@ -17,8 +17,10 @@
 * [[Steam Import|Steam-Import]]
 * [[RetroAchievements Import|RetroAchievements-Import]]
 * [[MyAnimeList Import|MyAnimeList-Import]] (in v0.29.0)
+* [[AniList Import|AniList-Import]] (in v0.29.0)
 * [[Kodi Sync|Kodi-Sync]]
 * [[Tier Lists|Tier-Lists]]
+* [[Mood Grid|Mood-Grid]] (in v0.29.0)
 * [[User Profiles|User-Profiles]]
 * [[Settings|Settings]]
 * [[Discord Rich Presence|Discord-Rich-Presence]]
@@ -42,8 +44,10 @@
 * [[Импорт из Steam|Steam-Import-RU]]
 * [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
 * [[Импорт из MyAnimeList|MyAnimeList-Import-RU]] (в v0.29.0)
+* [[Импорт из AniList|AniList-Import-RU]] (в v0.29.0)
 * [[Синхронизация Kodi|Kodi-Sync-RU]]
 * [[Тир-листы|Tier-Lists-RU]]
+* [[Mood-сетка|Mood-Grid-RU]] (в v0.29.0)
 * [[Профили пользователей|User-Profiles-RU]]
 * [[Настройки|Settings-RU]]
 * [[Discord Rich Presence|Discord-Rich-Presence-RU]]
