@@ -24,6 +24,8 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Recommendations** — show or hide the "Similar titles" section on movie and TV show detail pages. When enabled, you'll see recommendations from TMDB at the bottom of each detail screen. Turn off if you prefer a cleaner detail view.
 
+**Hide empty media type filters** (since v0.29.0) — hides media-type chevrons (Games, Movies, TV, Animation, Visual Novels, Manga, Anime, Custom) in the filter bar when there are no items of that type. Applies to the filter bar inside a collection and to the unified all-items view opened from the home tab. Off by default; a currently selected type stays visible even if its count drops to zero so you can still clear the filter.
+
 **Rich collection view** (since v0.28.0) — personalize collections with a cover image and description instead of the default cover mosaic. When enabled, collection cards and the collection screen switch to a hero-banner layout. Cover and description are edited from each collection's long-press / right-click **Rename** dialog (the Rename dialog now also handles description and cover). [[Details →|Collections#personalized-view-since-v0280]]
 
 **Discord Rich Presence** (desktop only) — show the currently viewed collection item in your Discord status. When enabled, opening an item detail card displays the activity in Discord:
