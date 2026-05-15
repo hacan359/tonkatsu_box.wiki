@@ -70,6 +70,28 @@ This controls the language of titles, descriptions, and genres from TMDB.
 
 > 💡 The app comes with a built-in SteamGridDB key. Your own key is optional.
 
+## ScreenScraper — for extended game media (optional)
+
+ScreenScraper provides extra game media that IGDB doesn't have: original box art (front and back), 3D box renders, wheel/marquee artwork, title screens, in-game screenshots, fan art, and mix renders. It covers 52 retro and modern platforms (NES through PS4, Saturn, Dreamcast, arcade, handhelds, etc.).
+
+The app ships with built-in **developer credentials** so the integration works out of the box, but you must add a free **user account** to actually hit the API.
+
+### Step by step
+
+1. Go to [screenscraper.fr](https://www.screenscraper.fr/) and click **Inscription** (top right) to create a free account
+2. Confirm your email
+3. In Tonkatsu Box: **Settings → API Keys → ScreenScraper section**
+4. Enter your **ssid** (your screenscraper.fr username) and **sspassword**
+5. Tap **Check Quota** to verify — you should see your account level, daily quota and per-minute limit
+
+✅ Done! Open any game detail screen on a supported platform — a media gallery appears with extra artwork.
+
+### Notes
+
+- Free members get 20,000 requests/day and one parallel thread — more than enough for normal browsing. Results are cached for 30 days, so re-opening the same game makes no network call.
+- Game not found is also cached so the app doesn't keep retrying.
+- If you see nothing on a game's detail screen, the platform may not be in the [supported list](https://github.com/hacan359/tonkatsu_box/blob/main/lib/shared/constants/screenscraper_systemes.dart), or the game name doesn't match any ScreenScraper entry.
+
 ## No key needed
 
 These sources work without any API key:
@@ -87,5 +109,6 @@ These sources work without any API key:
 | IGDB | Games (250K+ titles) | Yes (free Twitch token) | ~2 min |
 | TMDB | Movies, TV, Anime | Yes (free) or use built-in | ~3 min |
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
+| ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
 | VNDB | Visual novels | No | — |
 | AniList | Manga (since v0.18.0) | No | — |

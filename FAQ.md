@@ -91,6 +91,16 @@ Please [open an issue on GitHub](https://github.com/hacan359/tonkatsu_box/issues
 Join our [Discord server](https://discord.gg/JZVNPF7cS2) for questions and discussions.
 </details>
 
+<details>
+<summary><b>What is the ScreenScraper gallery on game detail screens? (since v0.29.0)</b></summary>
+
+[ScreenScraper](https://www.screenscraper.fr/) is a community database with extra game artwork that IGDB doesn't have — original box art (front/back, 3D), wheel/marquee art, title screens, in-game screenshots, fan art, mix renders. It covers 52 retro and modern platforms.
+
+To enable it, register a free account on [screenscraper.fr](https://www.screenscraper.fr/) and enter your **ssid** and **sspassword** in **Settings → API Keys → ScreenScraper**. The developer credentials are already built into the app. Free members get 20,000 requests/day; results are cached for 30 days. See [[API Keys Setup#screenscraper--for-extended-game-media-optional|API Keys Setup]] for details.
+
+If no gallery appears, the game's platform may not be supported or the title didn't match any ScreenScraper entry.
+</details>
+
 ---
 
 ## 🇷🇺 Русский
@@ -184,4 +194,14 @@ Windows, Linux и Android. macOS и iOS пока не поддерживаютс
 <summary><b>Контакты</b></summary>
 
 [Discord server](https://discord.gg/JZVNPF7cS2)
+</details>
+
+<details>
+<summary><b>Что за галерея ScreenScraper на экране деталей игры? (с v0.29.0)</b></summary>
+
+[ScreenScraper](https://www.screenscraper.fr/) — это коммьюнити-база с дополнительным игровым артом, которого нет в IGDB: оригинальные обложки коробок (лицо/тыл, 3D), wheel/marquee, тайтл-экраны, скриншоты, фан-арт, mix-рендеры. Покрывает 52 ретро- и современные платформы.
+
+Чтобы включить — зарегистрируйтесь бесплатно на [screenscraper.fr](https://www.screenscraper.fr/) и введите **ssid** и **sspassword** в **Настройки → API ключи → ScreenScraper**. Ключи разработчика уже зашиты в приложение. Бесплатным участникам доступно 20 000 запросов в сутки; результаты кешируются на 30 дней. Подробнее: [[Настройка API ключей#screenscraper--расширенные-медиа-для-игр-опционально|Настройка API ключей]].
+
+Если галереи нет, либо платформа игры не поддерживается, либо название не сопоставилось ни с одной записью ScreenScraper.
 </details>

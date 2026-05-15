@@ -73,6 +73,22 @@ Tap the edit icon next to Started or Completed to change the date manually.
 
 When both Started and Completed dates are set, a **Completion time** is displayed (e.g. "Completed in 2 weeks"). (since v0.18.0)
 
+## ScreenScraper gallery (games only, since v0.29.0)
+
+For games on supported platforms (52 systems including NES, SNES, Mega Drive, PlayStation, Saturn, Dreamcast, Game Boy family, DS/3DS, Wii/Wii U, arcade, etc.), a horizontal media gallery appears with images from [ScreenScraper](https://www.screenscraper.fr/).
+
+Available media types depend on what's in the ScreenScraper database for that game:
+
+* **Box** (2D front and back, 3D)
+* **Wheel** — selector artwork
+* **Marquee** — arcade-style banner
+* **Title screen** and **in-game screenshots**
+* **Fan art** and **mix renders**
+
+Tap any thumbnail to open a fullscreen viewer with swipe / arrow-key navigation, pinch-to-zoom, and an Escape-to-close shortcut.
+
+Results are cached for 30 days on disk, so re-opening the same game makes no network call. Requires a free ScreenScraper account — see [[API Keys Setup#screenscraper--for-extended-game-media-optional|API Keys Setup]].
+
 ## RetroAchievements tracker (games only, since v0.25.0)
 
 For games imported from RetroAchievements, a dedicated tracker section appears showing your achievement progress:
