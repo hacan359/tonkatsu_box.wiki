@@ -127,7 +127,7 @@ If enabled in Settings, a recommendations section appears at the bottom with sim
 
 > 💡 Toggle recommendations on/off in **Settings → Recommendations**.
 
-## Rename (since v0.30.0)
+## Rename (since v0.29.0)
 
 You can give an item a custom display name without touching the cached API title. Open the overflow menu (⋮) on the detail screen — or right-click / long-press the item in the grid / list — and pick **Rename**. A dialog opens with the current name pre-filled and the original cached title shown below as a reference.
 
