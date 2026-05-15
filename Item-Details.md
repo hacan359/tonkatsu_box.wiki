@@ -127,6 +127,20 @@ If enabled in Settings, a recommendations section appears at the bottom with sim
 
 > 💡 Toggle recommendations on/off in **Settings → Recommendations**.
 
+## Rename (since v0.30.0)
+
+You can give an item a custom display name without touching the cached API title. Open the overflow menu (⋮) on the detail screen — or right-click / long-press the item in the grid / list — and pick **Rename**. A dialog opens with the current name pre-filled and the original cached title shown below as a reference.
+
+Useful when you want "Final Fantasy VII Remake Intergrade" to show up as "FF7R" in one collection while another collection keeps the full title.
+
+* **Per-collection** — the same game can carry a different rename in a different collection, or no rename at all.
+* **Cache stays canonical** — IGDB / TMDB / AniList / RetroAchievements resyncs and ScreenScraper lookups keep using the original API title, so external matching never breaks.
+* **Reset to original** — press the **Reset to original** button in the dialog to drop the custom name and fall back to the API title.
+* **Custom items** — the Rename action is hidden; custom items already have a full Edit dialog where you change the title directly.
+* **Canvas / Board** — the card title on the collection board and the per-item canvas inherit the rename automatically.
+* **Mood grids** — show the original cached title; cells reference media by external id only, with no link to a specific collection item.
+* **Export / Import** — the rename is included in `.xcollx` only when "Include user data" is enabled.
+
 ## Moving between collections
 
 From the detail screen you can move an item to a different collection or remove it from the current one.
