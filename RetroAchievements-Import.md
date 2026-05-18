@@ -117,7 +117,7 @@ When a game is linked to RA, the detail card shows a **RetroAchievements** secti
 * **Refresh** - manually update data from RA API
 * **Open on RA** - opens the game page on retroachievements.org
 
-Achievement details are loaded on demand when you open the game card (lazy loading from RA API). The data is cached locally so subsequent opens are instant.
+Achievement details are loaded the first time you open the game card. The data is saved locally, so opening the same game again is instant.
 
 ### Date sync on card open
 
@@ -151,6 +151,6 @@ When importing into an existing collection:
 * Verify your credentials first with the **Verify Connection** button - it shows your profile with points and member date
 * If IGDB connection is not set up, a warning appears at the top of the import screen
 * The importer fetches both completion progress and award dates in parallel for faster loading
-* Achievement details per game are loaded lazily - only when you open the game card
+* Achievement details for each game load only when you open that card
 * Tracker data is included in full backups and restored automatically
 * Use the pulsing RA logo to manually link games that weren't matched during import

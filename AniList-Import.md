@@ -6,7 +6,7 @@ Import your AniList anime and manga lists by public username - no API key, no OA
 
 | AniList field | Tonkatsu Box |
 |---------------|--------------|
-| Media id | External id (linked to the AniList cache) |
+| Media id | External id linked to the AniList entry |
 | Media type (`ANIME` / `MANGA`) | `Anime` / `Manga` item |
 | `status` | Item status (see [status mapping](#status-mapping)) |
 | `score` (1-100) | User rating, normalised to 1-10 (score `0` becomes "no rating") |
