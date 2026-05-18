@@ -13,16 +13,16 @@ Games
 <img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/742c7ac2-6340-48e9-b37d-df1544aaa58c" />
 
 
-At the top — a search field and a **source dropdown**. Select a source, type a query, browse results.
+At the top - a search field and a **source dropdown**. Select a source, type a query, browse results.
 
 ## Source grouping
 
 Sources in the dropdown are grouped by provider with section headers and dividers:
 
-* **TMDB** — Movies, TV Shows, Anime
-* **IGDB** — Games
-* **AniList** — Anime, Manga
-* **VNDB** — Visual Novels
+* **TMDB** - Movies, TV Shows, Anime
+* **IGDB** - Games
+* **AniList** - Anime, Manga
+* **VNDB** - Visual Novels
 
 This makes it easy to find the right source when the list grows.
 
@@ -42,41 +42,41 @@ To browse: select a source, leave the search field empty, apply filters and sort
 
 ## Filters
 
-Filters are chip rows above the results. Most are multi-select popovers — tap to open, pick one or several values, apply. A value of "Any" clears the filter. Filters work both during text search and in empty-query browse mode.
+Filters are chip rows above the results. Most are multi-select popovers - tap to open, pick one or several values, apply. A value of "Any" clears the filter. Filters work both during text search and in empty-query browse mode.
 
 ### Movies / TV / Anime (TMDB)
 
-* **Genre** — multi-select (Action + Thriller → titles that match any selected genre)
-* **Year** — individual years from the current year down to **1980**, plus decade buckets for **1970s** and **1960s**. The popover is searchable because the list is long
-* **Min rating** — Any / 6+ / 7+ / 8+ / 9+ (uses TMDB's 1–10 scale, sent as `vote_average.gte`)
-* **Min votes** — Any / 100 / 500 / 1000 / 5000. Pair with Min rating to filter out "10/10 with one vote" noise. Previously this auto-applied only on the "Top rated" sort and was not user-adjustable
-* **Original language** — dropdown of the 10 most common languages (en, ja, ko, zh, fr, es, de, ru, it, pt). Useful for anime (ja), K-drama (ko), C-drama (zh)
+* **Genre** - multi-select (Action + Thriller → titles that match any selected genre)
+* **Year** - individual years from the current year down to **1980**, plus decade buckets for **1970s** and **1960s**. The popover is searchable because the list is long
+* **Min rating** - Any / 6+ / 7+ / 8+ / 9+ (uses TMDB's 1-10 scale, sent as `vote_average.gte`)
+* **Min votes** - Any / 100 / 500 / 1000 / 5000. Pair with Min rating to filter out "10/10 with one vote" noise. Previously this auto-applied only on the "Top rated" sort and was not user-adjustable
+* **Original language** - dropdown of the 10 most common languages (en, ja, ko, zh, fr, es, de, ru, it, pt). Useful for anime (ja), K-drama (ko), C-drama (zh)
 
 ### Games (IGDB)
 
-* **Genre** — multi-select (OR match)
-* **Platform** — multi-select across IGDB's 220 platforms
-* **Year** — same wide list (1980–current + 1970s/1960s)
-* **Min rating** — Any / 6+ / 7+ / 8+ / 9+ on the familiar 1–10 scale (converted to IGDB's native 0–100 under the hood)
-* **Game mode** — Single player / Multiplayer / Co-operative / Split screen / MMO / Battle Royale (multi-select)
+* **Genre** - multi-select (OR match)
+* **Platform** - multi-select across IGDB's 220 platforms
+* **Year** - same wide list (1980-current + 1970s/1960s)
+* **Min rating** - Any / 6+ / 7+ / 8+ / 9+ on the familiar 1-10 scale (converted to IGDB's native 0-100 under the hood)
+* **Game mode** - Single player / Multiplayer / Co-operative / Split screen / MMO / Battle Royale (multi-select)
 
 ### Anime (AniList)
 
-* **Genre** — multi-select
-* **Status** — Releasing / Finished / Not yet released / Cancelled / Hiatus
-* **Format** — TV / Movie / OVA / ONA / Special / TV Short / Music
-* **Year** — filters by the anime's start date, which works reliably for all titles including older and cancelled ones
+* **Genre** - multi-select
+* **Status** - Releasing / Finished / Not yet released / Cancelled / Hiatus
+* **Format** - TV / Movie / OVA / ONA / Special / TV Short / Music
+* **Year** - filters by the anime's start date, which works reliably for all titles including older and cancelled ones
 
 ### Manga (AniList)
 
-* **Genre** — multi-select
-* **Format** — Manga / Novel / One-shot (AniList's own `MediaFormat` enum; manhwa/manhua are tracked separately by country of origin and aren't exposed as format values)
-* **Status** — Publishing / Finished / Not yet published / Cancelled / Hiatus
-* **Year** — filters by publication start date
+* **Genre** - multi-select
+* **Format** - Manga / Novel / One-shot (AniList's own `MediaFormat` enum; manhwa/manhua are tracked separately by country of origin and aren't exposed as format values)
+* **Status** - Publishing / Finished / Not yet published / Cancelled / Hiatus
+* **Year** - filters by publication start date
 
 ### Visual Novels (VNDB)
 
-* **Tags** — VNDB's native tagging (content, style, setting)
+* **Tags** - VNDB's native tagging (content, style, setting)
 
 ## Adding to collection
 
@@ -94,16 +94,16 @@ Filters are chip rows above the results. Most are multi-select popovers — tap 
 
 When the search field is empty, a **Discover** feed shows curated sections based on the selected tab:
 
-* **Movies** — Top Rated Movies, Upcoming Movies
-* **TV Shows** — Popular TV Shows, Top Rated TV Shows
-* **Anime** — Popular Anime
+* **Movies** - Top Rated Movies, Upcoming Movies
+* **TV Shows** - Popular TV Shows, Top Rated TV Shows
+* **Anime** - Popular Anime
 
 Trending is available on all tabs but disabled by default. Customize visible sections via the **Customize** button.
 
 ## Tips
 
 * **No results?** Check that you selected the right source (Games vs Movies) and that the API key is set up
-* **Slow search?** IGDB and VNDB may take 1-2 seconds per query — this is normal
-* **Visual novels don't need a key** — VNDB is free and open, works immediately
-* **TMDB has a built-in key** — movie/TV search works even without your own key, but a personal key is recommended for heavy use
-* **Trending sort** — some sources support a "Trending" sort option to see what's popular right now
+* **Slow search?** IGDB and VNDB may take 1-2 seconds per query - this is normal
+* **Visual novels don't need a key** - VNDB is free and open, works immediately
+* **TMDB has a built-in key** - movie/TV search works even without your own key, but a personal key is recommended for heavy use
+* **Trending sort** - some sources support a "Trending" sort option to see what's popular right now

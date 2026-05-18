@@ -28,9 +28,9 @@ Import your watch history, ratings, and watchlist from [Trakt.tv](https://trakt.
 <!-- ![Trakt import screen](screenshot) -->
 
 3. Configure import options:
-   * **Import watched** — your watch history (movies and shows)
-   * **Import ratings** — your 1-10 ratings
-   * **Import watchlist** — your "want to watch" list
+   * **Import watched** - your watch history (movies and shows)
+   * **Import ratings** - your 1-10 ratings
+   * **Import watchlist** - your "want to watch" list
    * **Create new collection** or add to an existing one
 
 4. Tap **Import**
@@ -51,17 +51,17 @@ The importer automatically detects animated content. Movies and shows tagged wit
 
 ## What if items are not found?
 
-If a movie or show from your Trakt history can't be matched in TMDB, it's saved to your **Wishlist** with the title and media type — so nothing is lost. You can search and add it manually later.
+If a movie or show from your Trakt history can't be matched in TMDB, it's saved to your **Wishlist** with the title and media type - so nothing is lost. You can search and add it manually later.
 
 ## Requirements
 
-* A TMDB API key (or use the built-in key) — needed to fetch movie/show details
+* A TMDB API key (or use the built-in key) - needed to fetch movie/show details
 * The Trakt export ZIP file
 
-> 💡 No Trakt API key is needed — the import works directly from the exported ZIP file.
+> 💡 No Trakt API key is needed - the import works directly from the exported ZIP file.
 
 ## Tips
 
-* Large libraries (1000+ items) may take a few minutes to import — the app needs to fetch details from TMDB for each item
-* You can re-import — duplicates are detected and updated (status, ratings, dates) instead of skipped
-* Episode progress is preserved — if you watched seasons 1-3 of a show, the tracker will reflect that
+* Large libraries (1000+ items) may take a few minutes to import - the app needs to fetch details from TMDB for each item
+* You can re-import - duplicates are detected and updated (status, ratings, dates) instead of skipped
+* Episode progress is preserved - if you watched seasons 1-3 of a show, the tracker will reflect that

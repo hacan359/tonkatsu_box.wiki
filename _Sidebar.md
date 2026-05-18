@@ -16,11 +16,11 @@
 * [[Trakt Import|Trakt-Import]]
 * [[Steam Import|Steam-Import]]
 * [[RetroAchievements Import|RetroAchievements-Import]]
-* [[MyAnimeList Import|MyAnimeList-Import]] (in v0.29.0)
-* [[AniList Import|AniList-Import]] (in v0.29.0)
+* [[MyAnimeList Import|MyAnimeList-Import]]
+* [[AniList Import|AniList-Import]]
 * [[Kodi Sync|Kodi-Sync]]
 * [[Tier Lists|Tier-Lists]]
-* [[Mood Grid|Mood-Grid]] (in v0.29.0)
+* [[Mood Grid|Mood-Grid]]
 * [[User Profiles|User-Profiles]]
 * [[Settings|Settings]]
 * [[Discord Rich Presence|Discord-Rich-Presence]]

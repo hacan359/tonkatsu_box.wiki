@@ -1,6 +1,6 @@
 # Tier Lists
 
-Rank items from your collections into customizable tiers — S, A, B, C, D or any labels you choose. Export as a PNG image to share.
+Rank items from your collections into customizable tiers - S, A, B, C, D or any labels you choose. Export as a PNG image to share.
 
 ## Overview
 
@@ -14,8 +14,8 @@ Tier lists let you visually rank items by dragging them into tiers. Each tier ha
 2. Tap **+ New Tier List**
 3. Enter a name (e.g. "Best RPGs", "2024 Movies Ranked")
 4. Choose the scope:
-   * **All items** — rank any item from any collection
-   * **From collection** — rank items from a specific collection
+   * **All items** - rank any item from any collection
+   * **From collection** - rank items from a specific collection
 5. Tap **Create**
 
 ![create-tier-list](https://github.com/user-attachments/assets/16031817-3843-46ff-afac-cdcddd5ee070)
@@ -40,9 +40,9 @@ Tap the **+** button in the top bar to add a new tier. On desktop you can also p
 
 Tap a tier label to access options:
 
-* **Rename** — change the tier label (e.g. "S" → "Masterpiece")
-* **Change color** — pick from 12 preset colors
-* **Delete tier** — remove the tier (items return to Unranked)
+* **Rename** - change the tier label (e.g. "S" → "Masterpiece")
+* **Change color** - pick from 12 preset colors
+* **Delete tier** - remove the tier (items return to Unranked)
 
 ![edit-tier-list-line](https://github.com/user-attachments/assets/96ff8fb2-2189-4ed2-a2fe-3c0954e81d4c)
 
@@ -65,10 +65,10 @@ Tap the **Export** button (image icon) to save the tier list as a PNG file. The 
 
 * **Rename**: long press (mobile) or right-click (desktop) a tier list card → Rename
 * **Delete**: long press (mobile) or right-click (desktop) a tier list card → Delete
-* **Clear all**: open the tier list → menu (⋮) → Clear all — moves all items back to Unranked
+* **Clear all**: open the tier list → menu (⋮) → Clear all - moves all items back to Unranked
 
 ## Tips
 
-* Tier lists are linked to collections — if you remove an item from a collection, it's also removed from any tier list that references it
+* Tier lists are linked to collections - if you remove an item from a collection, it's also removed from any tier list that references it
 * You can have multiple tier lists per collection
 * The Unranked pool shows only items not yet placed in a tier

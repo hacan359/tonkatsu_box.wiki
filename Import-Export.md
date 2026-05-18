@@ -7,7 +7,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 1. Open a collection
 2. Tap the **menu** (⋮) → **Export**
 3. Choose where to save the `.xcollx` file
-4. Done — the file includes everything: items, covers, ratings, statuses, canvas
+4. Done - the file includes everything: items, covers, ratings, statuses, canvas
 
 <img width="951" height="536" alt="export_col" src="https://github.com/user-attachments/assets/26a57a04-e711-4073-acff-f03af3ab0093" />
 
@@ -17,7 +17,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 * Cover images (embedded in the file)
 * Your ratings and statuses
 * Author comments
-* Canvas layout — items, text notes, connections, positions
+* Canvas layout - items, text notes, connections, positions
 * Canvas images
 * Collection tags and item-tag assignments
 
@@ -45,7 +45,7 @@ Files with personal data have a `user_data: true` flag in the header. On import,
 2. Tap **Import** (or menu → Import)
 3. Select a `.xcollx` file
 4. Choose: create a new collection or add to an existing one
-5. Import runs — items are matched against the database and added
+5. Import runs - items are matched against the database and added
 
 <img width="951" height="536" alt="import_col" src="https://github.com/user-attachments/assets/95865443-d3eb-46eb-bb51-a7d971c7bca5" />
 
@@ -63,7 +63,7 @@ When importing into an **existing collection**, duplicates are updated (author c
 2. Items are added with their statuses and ratings
 3. Cover images are extracted and cached
 4. Canvas layout is restored (if present)
-5. If media data is not embedded — it's fetched from the API
+5. If media data is not embedded - it's fetched from the API
 
 ## Browse Online Collections
 
@@ -75,7 +75,7 @@ Download ready-made collections directly from the app: **Settings > Import > Bro
 
 In addition to file export, you can copy your collection as formatted text to the clipboard:
 
-* **Copy as List**: Quick copy using the default template `{name} ({year})` — one click, no dialog
+* **Copy as List**: Quick copy using the default template `{name} ({year})` - one click, no dialog
 * **Copy as Text…**: Opens a dialog with a customizable template, token chips, sort options, and a live preview
 
 Available tokens: `{name}`, `{year}`, `{rating}`, `{myRating}`, `{platform}`, `{status}`, `{genres}`, `{notes}`, `{type}`, `{#}`
@@ -86,7 +86,7 @@ Your custom template is saved between sessions.
 
 ## File format
 
-`.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format — you can unzip and inspect the contents. See [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
+`.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format - you can unzip and inspect the contents. See [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
 
 ## Full backup & restore
 
@@ -98,25 +98,27 @@ Back up everything in one click: **Settings → Backup → Backup All Data**. Th
 
 To restore: **Settings → Backup → Restore from Backup** → select the `.zip` file. A confirmation dialog shows a manifest preview (collection count, item count, wishlist count) with checkboxes for restoring wishlist and settings. Collections are always created as new (no merge). Wishlist entries are deduplicated by text.
 
-### Protected restore dialog (since v0.30.0)
+### Restore screen and protection from accidental close (since v0.30.0)
 
-Restoring a backup opens a modal dialog *"Restoring backup — do not close the app. This may take several minutes for large backups."* with a per-collection counter. The dialog:
+When you start a restore, the app opens a window over the rest of the interface: *"Restoring from backup, do not close the app. This may take several minutes for large copies."* It shows a counter of restored collections.
 
-* Blocks back-press / system-back while restore is running
-* Vetoes OS-level close requests on desktop (taskbar close, Alt+F4)
-* Shows a final *Finishing up…* stage that waits for the database write to complete before the dialog dismisses
+While restore is running:
 
-The counter only advances after each collection is fully written — the dialog never reports completion while the database is still being updated.
+* The back button does nothing.
+* On desktop, closing the window via the taskbar or Alt+F4 is cancelled.
+* The counter only goes up after a collection is fully saved.
+
+At the very end the screen shows a *Finishing up…* stage. The window closes only after the data is actually written. You don't see "done" while the app is still saving.
 
 ## Tips
 
-* Use **Full Backup** for a complete snapshot — it's faster than exporting collections individually
-* Share `.xcollx` files with friends — they can import them directly
+* Use **Full Backup** for a complete snapshot - it's faster than exporting collections individually
+* Share `.xcollx` files with friends - they can import them directly
 * Pre-made collections work without any API keys
 
 ## See also
 
-* [[Browse Online Collections|Browse-Collections]] — download pre-made collections from the catalog
-* [[Trakt Import|Trakt-Import]] — import movies and TV shows from Trakt.tv
-* [[Steam Import|Steam-Import]] — import your Steam game library
-* [[RetroAchievements Import|RetroAchievements-Import]] — import retro games with achievement progress
+* [[Browse Online Collections|Browse-Collections]] - download pre-made collections from the catalog
+* [[Trakt Import|Trakt-Import]] - import movies and TV shows from Trakt.tv
+* [[Steam Import|Steam-Import]] - import your Steam game library
+* [[RetroAchievements Import|RetroAchievements-Import]] - import retro games with achievement progress

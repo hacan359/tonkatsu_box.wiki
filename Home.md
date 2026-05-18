@@ -18,11 +18,11 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 📺 [[Trakt Import]]
 * 🎮 [[Steam Import]]
 * 🏆 [[RetroAchievements Import]]
-* 🍥 [[MyAnimeList Import]] (in v0.29.0)
-* 🌸 [[AniList Import]] (in v0.29.0)
+* 🍥 [[MyAnimeList Import]]
+* 🌸 [[AniList Import]]
 * 🎬 [[Kodi Sync]]
 * 🏆 [[Tier Lists]]
-* 🖼️ [[Mood Grid]] (in v0.29.0)
+* 🖼️ [[Mood Grid]]
 * 👤 [[User Profiles]]
 * ⚙️ [[Settings]]
 * 🎧 [[Discord Rich Presence]]
@@ -56,7 +56,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 
 ## Community
 
-* 💬 [Discord](https://discord.gg/JZVNPF7cS2) — chat, support, feature requests
+* 💬 [Discord](https://discord.gg/JZVNPF7cS2) - chat, support, feature requests
 
 ## Download
 

@@ -1,6 +1,6 @@
 # Collections
 
-Collections are the core of Tonkatsu Box — lists of items (games, movies, shows, etc.) that you organize, rate, and track.
+Collections are the core of Tonkatsu Box - lists of items (games, movies, shows, etc.) that you organize, rate, and track.
 
 ## Collections screen
 
@@ -13,7 +13,7 @@ The Collections tab shows all your collections as visual cards. Each card shows 
 1. Go to **Collections** tab
 2. Tap **+ New Collection**
 3. Enter a name (e.g. "SNES RPGs", "2025 Watchlist", "Studio Ghibli")
-4. Done — the collection is ready, start adding items
+4. Done - the collection is ready, start adding items
 
 ## Adding items
 
@@ -104,22 +104,22 @@ Tap the sort/filter icons in the collection toolbar:
 
 **Filter by:**
 * Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga)
-* Platform (for games) — multi-select with search
+* Platform (for games) - multi-select with search
 
 **The search field** (top bar) inside a collection and on the All Items screen matches against:
 
 * Title name
 * Tag name
-* **Personal notes and author review** — you can find titles by what you wrote about them
+* **Personal notes and author review** - you can find titles by what you wrote about them
 
 Case-insensitive.
 
 ## Right-click context menu
 
-On desktop, right-clicking items and collections shows a context menu — no need to find the ⋮ button:
+On desktop, right-clicking items and collections shows a context menu - no need to find the ⋮ button:
 
 * **On collection cards** (Home screen): Open, Rename, Delete
-* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove — and a bottom strip with all five statuses. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
+* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove - and a bottom strip with all five statuses. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
 * **On empty area of the Collections screen**: New Collection, Import Collection, Toggle view
 * **On a card in All Items**: Move / Copy / Remove + the same inline status switcher
 
@@ -129,27 +129,27 @@ On mobile, use long-press for the same actions.
 
 ## Bulk actions
 
-Select multiple items and act on them in one go — works in every view (Grid, List, Table, manual-reorder) inside a collection **and** on the All Items home screen.
+Select multiple items and act on them in one go - works in every view (Grid, List, Table, manual-reorder) inside a collection **and** on the All Items home screen.
 
 **Entering selection mode:**
 
-* **Desktop** — hover any card, a check-circle fades in at the top-left corner; click it to select. Once at least one item is selected, the circles stay visible on every card, and plain left-click toggles selection instead of opening the detail screen.
-* **Mobile** — long-press any card to enter selection mode and select it; further taps toggle other items.
+* **Desktop** - hover any card, a check-circle fades in at the top-left corner; click it to select. Once at least one item is selected, the circles stay visible on every card, and plain left-click toggles selection instead of opening the detail screen.
+* **Mobile** - long-press any card to enter selection mode and select it; further taps toggle other items.
 * **Table view** also has a checkbox column. The header checkbox toggles select-all for the currently visible rows (respects table column filters); each row has its own checkbox.
 
 **The bulk action bar** appears above the list as soon as the selection is non-empty. From it you can:
 
 * **Move** selected items to another collection
 * **Copy** selected items to another collection
-* **Change status** for the whole selection (Not Started / Playing / Completed / Dropped / Planned — labels adapt to media type)
+* **Change status** for the whole selection (Not Started / Playing / Completed / Dropped / Planned - labels adapt to media type)
 * **Remove** selected items from the collection (with confirmation showing the count)
-* **Move to top / Move to bottom** — visible only when the collection is set to manual (custom) sort; the selected group keeps its relative order in the new position
+* **Move to top / Move to bottom** - visible only when the collection is set to manual (custom) sort; the selected group keeps its relative order in the new position
 
 Press the **×** button on the left side of the bar to clear selection.
 
-On the All Items home screen the bar operates across collections — each item's source collection is invalidated independently, so stats and counters everywhere stay consistent.
+On the All Items home screen the bar operates across collections - each item's source collection is invalidated independently, so stats and counters everywhere stay consistent.
 
-> **Heads-up about long-press on mobile:** long-press now enters selection mode instead of opening the per-item context menu. Move / Copy / Remove / Change status remain available — select the item with long-press, then use the bulk bar.
+> **Heads-up about long-press on mobile:** long-press now enters selection mode instead of opening the per-item context menu. Move / Copy / Remove / Change status remain available - select the item with long-press, then use the bulk bar.
 
 ## Quick reorder: Move to top / Move to bottom
 
@@ -159,9 +159,9 @@ When the collection is set to manual (custom) sort, the right-click (or long-pre
 
 Copy your collection as a text list to the clipboard for sharing on forums, Reddit, or social media.
 
-**Quick copy**: Menu (⋮) → **Copy as List** — copies all items using the default template `{name} ({year})`.
+**Quick copy**: Menu (⋮) → **Copy as List** - copies all items using the default template `{name} ({year})`.
 
-**Custom template**: Menu (⋮) → **Copy as Text…** — opens a dialog where you can:
+**Custom template**: Menu (⋮) → **Copy as Text…** - opens a dialog where you can:
 
 * Edit the template using tokens: `{name}`, `{year}`, `{rating}`, `{myRating}`, `{platform}`, `{status}`, `{genres}`, `{notes}`, `{type}`, `{#}`
 * Insert tokens by tapping chips below the text field
@@ -169,15 +169,15 @@ Copy your collection as a text list to the clipboard for sharing on forums, Redd
 * See a live preview of the first 5 items
 * Your template is saved for next time
 
-Example template: `{#}. {name} ({year}) — ★{rating} — {platform}`
-Produces: `1. Elden Ring (2022) — ★9.5 — PS5`
+Example template: `{#}. {name} ({year}) - ★{rating} - {platform}`
+Produces: `1. Elden Ring (2022) - ★9.5 - PS5`
 
 Empty tokens are automatically cleaned up with their surrounding separators.
 
 ## Editing a collection
 <img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 
-* **Rename / edit** (the dialog also handles description and cover image): long-press (or right-click) the collection → Rename — opens a dialog where you can change the name, add a description, and pick a cover image (see *Personalized view* below)
+* **Rename / edit** (the dialog also handles description and cover image): long-press (or right-click) the collection → Rename - opens a dialog where you can change the name, add a description, and pick a cover image (see *Personalized view* below)
 * **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
 
 ## Personalized view
@@ -189,7 +189,7 @@ When on:
 * **Collection cards on the Home screen** switch from the 3+3 cover mosaic to a full-bleed hero image, with the name, description, and stats overlaid in the bottom-left corner. Collections without a custom cover use one of a few bundled default banners (assigned automatically).
 * **The collection screen** gets a large hero banner at the top (image on the right, title and description on the left) that scrolls along with the grid.
 
-Pick a cover via long-press / right-click on a collection → **Rename** (the dialog also handles description and cover) → **Choose image**. Recommended dimensions: **2560×1080 (21:9)**. Place the main subject on the **right side** — the left is covered by the title, and the bottom fades into the background. Use **Remove image** to fall back to the bundled default.
+Pick a cover via long-press / right-click on a collection → **Rename** (the dialog also handles description and cover) → **Choose image**. Recommended dimensions: **2560×1080 (21:9)**. Place the main subject on the **right side** - the left is covered by the title, and the bottom fades into the background. Use **Remove image** to fall back to the bundled default.
 
 Covers are stored locally and included in full `.xcollx` exports, so they travel with the collection.
 
@@ -197,11 +197,11 @@ Covers are stored locally and included in full `.xcollx` exports, so they travel
 
 The "All Items" screen on the Home tab has a status filter dropdown chip. Filter your items by:
 
-* **In Progress** (default) — what you're currently playing / watching
-* **Planned** — your backlog
-* **Not Started** — items with no activity yet
-* **Completed** — finished items
-* **Dropped** — items you gave up on
+* **In Progress** (default) - what you're currently playing / watching
+* **Planned** - your backlog
+* **Not Started** - items with no activity yet
+* **Completed** - finished items
+* **Dropped** - items you gave up on
 
 Your selection persists between sessions.
 
@@ -211,7 +211,7 @@ When adding an item to a collection (from Search or item detail), the collection
 
 ## Collection tags
 
-Organize items within a collection into sections using custom tags. Tags act as visual groups — each item belongs to at most one tag (or none).
+Organize items within a collection into sections using custom tags. Tags act as visual groups - each item belongs to at most one tag (or none).
 
 ### Managing tags
 
@@ -223,12 +223,12 @@ Organize items within a collection into sections using custom tags. Tags act as 
 
 There are two ways to assign a tag to an item:
 
-* **From the poster card** — tap the tag badge in the bottom-right corner of any card → select a tag from the popup
-* **From the detail screen** — tap the tag chip in the header (next to the source badge and media type)
+* **From the poster card** - tap the tag badge in the bottom-right corner of any card → select a tag from the popup
+* **From the detail screen** - tap the tag chip in the header (next to the source badge and media type)
 
 ### How it looks
 
-When tags exist, items are automatically grouped into sections with divider headers showing the tag name and item count — similar to how the "All Items" screen groups by collection. Items without a tag appear in a separate section at the bottom.
+When tags exist, items are automatically grouped into sections with divider headers showing the tag name and item count - similar to how the "All Items" screen groups by collection. Items without a tag appear in a separate section at the bottom.
 
 ### Export / Import
 
@@ -240,12 +240,12 @@ You can manually create items that aren't in any database. Open a collection →
 
 Fill in the details:
 * **Title** and optional alternate title
-* **Cover image** — from file or URL (2:3 aspect ratio recommended)
+* **Cover image** - from file or URL (2:3 aspect ratio recommended)
 * **Year**, **genres** (searchable multi-select), **platform**
 * **Description** and **rating**
-* **Display type** — style the item as a game, movie, TV show, etc. (affects colors and icons)
+* **Display type** - style the item as a game, movie, TV show, etc. (affects colors and icons)
 
-Custom items work like any other item — they appear on canvas, in tier lists, and in exports.
+Custom items work like any other item - they appear on canvas, in tier lists, and in exports.
 
 ## Table view column filtering
 

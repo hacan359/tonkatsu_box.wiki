@@ -16,10 +16,10 @@ Import your Steam game library into Tonkatsu Box. Games are matched against the 
 
 ## Requirements
 
-* **IGDB API key** — needed to match Steam games to the IGDB database. [[Set up IGDB|API-Keys-Setup]]
-* **Steam Web API key** — get one for free at [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey)
-* **Steam ID (64-bit)** — find yours at [steamidfinder.com](https://steamidfinder.com)
-* **Public Steam profile** — your game library must be visible
+* **IGDB API key** - needed to match Steam games to the IGDB database. [[Set up IGDB|API-Keys-Setup]]
+* **Steam Web API key** - get one for free at [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey)
+* **Steam ID (64-bit)** - find yours at [steamidfinder.com](https://steamidfinder.com)
+* **Public Steam profile** - your game library must be visible
 
 ## How to import
 ![steam-keys](https://github.com/user-attachments/assets/23feb407-4d89-4455-9429-ff5f793fb56d)
@@ -30,10 +30,10 @@ Import your Steam game library into Tonkatsu Box. Games are matched against the 
 
 ![steam-keys](https://github.com/user-attachments/assets/8478f906-92d7-45f5-8784-a36257ee61da)
 
-4. (Optional) Tick **Remember credentials** to save the API key and Steam ID locally — next time the form opens prefilled. Unchecking and starting an import wipes the saved pair.
+4. (Optional) Tick **Remember credentials** to save the API key and Steam ID locally - next time the form opens prefilled. Unchecking and starting an import wipes the saved pair.
 5. Choose target collection:
-   * **Create new collection** — creates "Steam Library"
-   * **Use existing collection** — select from dropdown
+   * **Create new collection** - creates "Steam Library"
+   * **Use existing collection** - select from dropdown
 6. Tap **Import**
 
 ## Import progress
@@ -54,8 +54,8 @@ For each game in your Steam library:
 
 1. The app searches IGDB by the game's name
 2. It picks the best match: exact name > substring match > first result
-3. If found — the game is added to the collection with PC platform
-4. If not found — the game is saved to your **Wishlist** with a media type hint
+3. If found - the game is added to the collection with PC platform
+4. If not found - the game is saved to your **Wishlist** with a media type hint
 
 ## Duplicate handling
 
@@ -65,7 +65,7 @@ When importing into an existing collection:
   * Playtime comment is refreshed with the latest data
   * Started date is updated from Steam's "last played"
   * Status is upgraded only from Not Started → In Progress (never downgrades Completed or Dropped)
-* Wishlist entries are deduplicated — existing unresolved items with the same name are not duplicated
+* Wishlist entries are deduplicated - existing unresolved items with the same name are not duplicated
 
 ## Rate limiting
 
@@ -73,6 +73,6 @@ IGDB has a limit of 4 requests per second. The importer automatically adds delay
 
 ## Tips
 
-* You can re-import to update playtime data — existing items will be updated, not duplicated
-* Games filtered as DLC/soundtracks/demos won't appear — this is automatic based on the game name
+* You can re-import to update playtime data - existing items will be updated, not duplicated
+* Games filtered as DLC/soundtracks/demos won't appear - this is automatic based on the game name
 * If IGDB connection is not set up, a warning appears at the top of the import screen

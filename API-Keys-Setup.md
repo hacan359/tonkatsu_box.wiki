@@ -2,7 +2,7 @@
 
 Tonkatsu Box uses free APIs to fetch game and movie data. All keys are free and take a few minutes to set up.
 
-## IGDB — for games (recommended)
+## IGDB - for games (recommended)
 
 IGDB is powered by Twitch (Amazon), so you need a Twitch developer account.
 
@@ -33,15 +33,15 @@ IGDB is powered by Twitch (Amazon), so you need a Twitch developer account.
 ### Troubleshooting
 
 * **"Connection error"**: Double-check that you copied both Client ID and Client Secret correctly, without extra spaces
-* **"Not connected"**: Your token may have expired — tap Verify Connection again to refresh it
+* **"Not connected"**: Your token may have expired - tap Verify Connection again to refresh it
 * **Twitch asks for 2FA**: You may need to enable Two-Factor Authentication on your Twitch account before creating developer apps
 
-## TMDB — for movies, TV shows & anime (recommended)
+## TMDB - for movies, TV shows & anime (recommended)
 
 1. Go to [themoviedb.org](https://www.themoviedb.org/) and create a free account
 2. Go to **Settings → API** in your TMDB profile
 3. Click **Request an API Key** → choose **Developer**
-4. Fill in the form (any info works — personal use is fine)
+4. Fill in the form (any info works - personal use is fine)
 5. Copy the **API Key (v3 auth)**
 6. In Tonkatsu Box: **Settings → API Keys → TMDB section** → paste the key
 
@@ -59,7 +59,7 @@ After setting up TMDB, you can choose the language for movie/show descriptions:
 
 This controls the language of titles, descriptions, and genres from TMDB.
 
-## SteamGridDB — for game artwork on boards (optional)
+## SteamGridDB - for game artwork on boards (optional)
 
 1. Go to [steamgriddb.com](https://www.steamgriddb.com/) and create a free account
 2. Go to **Preferences → API**
@@ -70,7 +70,7 @@ This controls the language of titles, descriptions, and genres from TMDB.
 
 > 💡 The app comes with a built-in SteamGridDB key. Your own key is optional.
 
-## ScreenScraper — for extended game media (optional)
+## ScreenScraper - for extended game media (optional)
 
 ScreenScraper provides extra game media that IGDB doesn't have: original box art (front and back), 3D box renders, wheel/marquee artwork, title screens, in-game screenshots, fan art, and mix renders. It covers 52 retro and modern platforms (NES through PS4, Saturn, Dreamcast, arcade, handhelds, etc.).
 
@@ -82,13 +82,13 @@ The app ships with built-in **developer credentials** so the integration works o
 2. Confirm your email
 3. In Tonkatsu Box: **Settings → API Keys → ScreenScraper section**
 4. Enter your **ssid** (your screenscraper.fr username) and **sspassword**
-5. Tap **Check Quota** to verify — you should see your account level, daily quota and per-minute limit
+5. Tap **Check Quota** to verify - you should see your account level, daily quota and per-minute limit
 
-✅ Done! Open any game detail screen on a supported platform — a media gallery appears with extra artwork.
+✅ Done! Open any game detail screen on a supported platform - a media gallery appears with extra artwork.
 
 ### Notes
 
-- Free members get 20,000 requests/day and one parallel thread — more than enough for normal browsing. Results are cached for 30 days, so re-opening the same game makes no network call.
+- Free members get 20,000 requests/day and one parallel thread - more than enough for normal browsing. Results are cached for 30 days, so re-opening the same game makes no network call.
 - Game not found is also cached so the app doesn't keep retrying.
 - If you see nothing on a game's detail screen, the platform may not be in the [supported list](https://github.com/hacan359/tonkatsu_box/blob/main/lib/shared/constants/screenscraper_systemes.dart), or the game name doesn't match any ScreenScraper entry.
 
@@ -98,9 +98,9 @@ These sources work without any API key:
 
 | Source | What it provides |
 |--------|-----------------|
-| **VNDB** | Visual novels — search, browse by tags, ratings |
-| **AniList** | Manga — search, browse by genre/format, reading progress |
-| **Pre-made collections** | .xcollx files with full libraries — fully offline |
+| **VNDB** | Visual novels - search, browse by tags, ratings |
+| **AniList** | Manga - search, browse by genre/format, reading progress |
+| **Pre-made collections** | .xcollx files with full libraries - fully offline |
 
 ## Summary
 
@@ -110,5 +110,5 @@ These sources work without any API key:
 | TMDB | Movies, TV, Anime | Yes (free) or use built-in | ~3 min |
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
-| VNDB | Visual novels | No | — |
-| AniList | Manga | No | — |
+| VNDB | Visual novels | No | - |
+| AniList | Manga | No | - |

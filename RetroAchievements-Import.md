@@ -19,9 +19,9 @@ Import your retro gaming library from [RetroAchievements](https://retroachieveme
 
 ## Requirements
 
-* **IGDB API key** — needed to match RA games to the IGDB database. [[Set up IGDB|API-Keys-Setup]]
-* **RetroAchievements username** — your RA profile name
-* **RetroAchievements Web API key** — get one at [retroachievements.org/controlpanel.php](https://retroachievements.org/controlpanel.php)
+* **IGDB API key** - needed to match RA games to the IGDB database. [[Set up IGDB|API-Keys-Setup]]
+* **RetroAchievements username** - your RA profile name
+* **RetroAchievements Web API key** - get one at [retroachievements.org/controlpanel.php](https://retroachievements.org/controlpanel.php)
 
 ## Setting up RA credentials
 
@@ -37,10 +37,10 @@ Once credentials are saved, the RA badge will appear in the header of every game
 1. In Tonkatsu Box: go to **Settings → Import → RetroAchievements**
 2. Enter credentials (if not already saved)
 3. Configure options:
-   * **Add unmatched games to Wishlist** — saves games that couldn't be found in IGDB
+   * **Add unmatched games to Wishlist** - saves games that couldn't be found in IGDB
 4. Choose target collection:
-   * **Create new collection** — creates "RA Games"
-   * **Use existing collection** — select from dropdown
+   * **Create new collection** - creates "RA Games"
+   * **Use existing collection** - select from dropdown
 5. Tap **Start Import**
 
 ## Import progress
@@ -59,9 +59,9 @@ For each game in your RA library:
 1. **Manual links win first.** If you've already linked the game to RA in its card (achievement section → "Link to RA") in a previous session, the importer reuses that IGDB id and skips the IGDB search entirely. The game won't be re-offered to the wishlist.
 2. Otherwise, the app searches IGDB by the game's title, filtered by the mapped platform (e.g., SNES → IGDB platform 19)
 3. It picks the best match: exact name > substring match > first result
-4. If no results with platform filter — retries without the filter
-5. If found — the game is added to the collection with the correct retro platform
-6. If not found — the game is saved to your **Wishlist** with console name
+4. If no results with platform filter - retries without the filter
+5. If found - the game is added to the collection with the correct retro platform
+6. If not found - the game is saved to your **Wishlist** with console name
 
 ## Platform mapping
 
@@ -71,14 +71,14 @@ NES, SNES, N64, Game Boy, GBA, Game Boy Color, Genesis/Mega Drive, Master System
 
 ## Status sync rules
 
-Status is always synced to match RA data — both during import and when opening a game card:
+Status is always synced to match RA data - both during import and when opening a game card:
 
 | RA condition | Status | Notes |
 |-------------|--------|-------|
 | Award: mastered / beaten / completed | **Completed** | Any beaten/mastered variant |
 | Achievements > 0, last activity > 90 days ago | **Dropped** | Only if current status is NOT Planned or Not Started |
 | Achievements > 0, recent activity | **In Progress** | |
-| 0 achievements | *No change* | RA has no data — existing status preserved |
+| 0 achievements | *No change* | RA has no data - existing status preserved |
 
 ### Dropped protection
 
@@ -88,9 +88,9 @@ If a game's current status is **Planned** or **Not Started**, it will NOT be cha
 
 When RA credentials are configured, a RetroAchievements logo appears in the game card header row (next to the IGDB source badge and platform label):
 
-* **Full-color logo** — the game is linked to RA. Click to open the game's RA page in browser
-* **Pulsing semi-transparent logo** — the game is NOT linked to RA but can be. Click to search and link
-* **No logo** — RA credentials not set, or the game's platform is not supported by RA
+* **Full-color logo** - the game is linked to RA. Click to open the game's RA page in browser
+* **Pulsing semi-transparent logo** - the game is NOT linked to RA but can be. Click to search and link
+* **No logo** - RA credentials not set, or the game's platform is not supported by RA
 
 ## Linking games manually
 
@@ -108,14 +108,14 @@ To **unlink** a game: click the **Unlink** button (chain icon) in the RA achieve
 
 When a game is linked to RA, the detail card shows a **RetroAchievements** section:
 
-* **Stats** — total achievements, earned/total points, hardcore count
-* **Award badge** — Mastered (gold), Beaten (silver), Hardcore (orange circle)
-* **Beaten progress** — progression and win condition achievement bars
-* **Filter chips** — All, Earned, Locked, Missable, Progression, Win Condition
-* **Achievement list** — icons, titles, descriptions, points, earned dates
-* **Expand/Collapse** — button above and below the list for easy navigation
-* **Refresh** — manually update data from RA API
-* **Open on RA** — opens the game page on retroachievements.org
+* **Stats** - total achievements, earned/total points, hardcore count
+* **Award badge** - Mastered (gold), Beaten (silver), Hardcore (orange circle)
+* **Beaten progress** - progression and win condition achievement bars
+* **Filter chips** - All, Earned, Locked, Missable, Progression, Win Condition
+* **Achievement list** - icons, titles, descriptions, points, earned dates
+* **Expand/Collapse** - button above and below the list for easy navigation
+* **Refresh** - manually update data from RA API
+* **Open on RA** - opens the game page on retroachievements.org
 
 Achievement details are loaded on demand when you open the game card (lazy loading from RA API). The data is cached locally so subsequent opens are instant.
 
@@ -123,9 +123,9 @@ Achievement details are loaded on demand when you open the game card (lazy loadi
 
 When you open a game card with RA data, the following dates are automatically synced:
 
-* **Started** — date of the earliest earned achievement
-* **Last Activity** — date of the most recent earned achievement
-* **Completed** — award date (if beaten/mastered)
+* **Started** - date of the earliest earned achievement
+* **Last Activity** - date of the most recent earned achievement
+* **Completed** - award date (if beaten/mastered)
 
 This happens both on first open (lazy load) and when pressing Refresh.
 
@@ -137,7 +137,7 @@ When importing into an existing collection:
   * Status is always synced to match RA data (see Status sync rules above)
   * Activity dates are updated
   * Tracker data (achievements, awards) is updated in the tracker database
-* Wishlist entries are deduplicated — existing unresolved items with the same name are not duplicated
+* Wishlist entries are deduplicated - existing unresolved items with the same name are not duplicated
 
 ## Rate limiting
 
@@ -147,10 +147,10 @@ When importing into an existing collection:
 
 ## Tips
 
-* You can re-import to update achievement data — existing items will be updated, not duplicated
-* Verify your credentials first with the **Verify Connection** button — it shows your profile with points and member date
+* You can re-import to update achievement data - existing items will be updated, not duplicated
+* Verify your credentials first with the **Verify Connection** button - it shows your profile with points and member date
 * If IGDB connection is not set up, a warning appears at the top of the import screen
 * The importer fetches both completion progress and award dates in parallel for faster loading
-* Achievement details per game are loaded lazily — only when you open the game card
+* Achievement details per game are loaded lazily - only when you open the game card
 * Tracker data is included in full backups and restored automatically
 * Use the pulsing RA logo to manually link games that weren't matched during import

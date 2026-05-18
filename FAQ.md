@@ -3,7 +3,7 @@
 <details>
 <summary><b>Do I need an internet connection?</b></summary>
 
-Only for searching and adding new items. Once items are in your collection, everything works offline — covers, metadata, ratings, canvas boards.
+Only for searching and adding new items. Once items are in your collection, everything works offline - covers, metadata, ratings, canvas boards.
 </details>
 
 <details>
@@ -21,7 +21,7 @@ Yes. IGDB (via Twitch), TMDB, and SteamGridDB all offer free API keys. VNDB does
 <details>
 <summary><b>Can I use the app without any API keys?</b></summary>
 
-Yes! You can import pre-made collections (.xcollx files), organize items, rate them, use canvas boards, and export collections — all without API keys. Keys are only needed for searching new items.
+Yes! You can import pre-made collections (.xcollx files), organize items, rate them, use canvas boards, and export collections - all without API keys. Keys are only needed for searching new items.
 
 Download pre-made collections: [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 </details>
@@ -57,7 +57,7 @@ All app data is stored in the Application Support directory:
 
 **Full backup:** copy the entire `tonkatsu_box` folder. This includes the database (`tonkatsu_box.db`) and cached images.
 
-**Database only:** copy just `tonkatsu_box.db` — this contains all your collections, items, ratings, canvas layouts, and settings.
+**Database only:** copy just `tonkatsu_box.db` - this contains all your collections, items, ratings, canvas layouts, and settings.
 
 To restore, replace the folder or database file and restart the app.
 
@@ -73,7 +73,7 @@ Windows, Linux, and Android. macOS and iOS are not currently supported.
 <details>
 <summary><b>Can I share collections with friends?</b></summary>
 
-Yes. Export a collection as a `.xcollx` file and send it. The recipient imports it into their Tonkatsu Box — all items, covers, and canvas layouts transfer.
+Yes. Export a collection as a `.xcollx` file and send it. The recipient imports it into their Tonkatsu Box - all items, covers, and canvas layouts transfer.
 </details>
 
 <details>
@@ -94,7 +94,7 @@ Join our [Discord server](https://discord.gg/JZVNPF7cS2) for questions and discu
 <details>
 <summary><b>What is the ScreenScraper gallery on game detail screens?</b></summary>
 
-[ScreenScraper](https://www.screenscraper.fr/) is a community database with extra game artwork that IGDB doesn't have — original box art (front/back, 3D), wheel/marquee art, title screens, in-game screenshots, fan art, mix renders. It covers 52 retro and modern platforms.
+[ScreenScraper](https://www.screenscraper.fr/) is a community database with extra game artwork that IGDB doesn't have - original box art (front/back, 3D), wheel/marquee art, title screens, in-game screenshots, fan art, mix renders. It covers 52 retro and modern platforms.
 
 To enable it, register a free account on [screenscraper.fr](https://www.screenscraper.fr/) and enter your **ssid** and **sspassword** in **Settings → API Keys → ScreenScraper**. The developer credentials are already built into the app. Free members get 20,000 requests/day; results are cached for 30 days. See [[API Keys Setup#screenscraper--for-extended-game-media-optional|API Keys Setup]] for details.
 
@@ -108,7 +108,7 @@ If no gallery appears, the game's platform may not be supported or the title did
 <details>
 <summary><b>Нужен ли интернет?</b></summary>
 
-Только для поиска и добавления новых элементов. Когда элементы в коллекции — всё работает оффлайн: обложки, метаданные, оценки, доски Canvas.
+Только для поиска и добавления новых элементов. Когда элементы в коллекции - всё работает оффлайн: обложки, метаданные, оценки, доски Canvas.
 </details>
 
 <details>
@@ -126,7 +126,7 @@ If no gallery appears, the game's platform may not be supported or the title did
 <details>
 <summary><b>Можно ли пользоваться без API ключей?</b></summary>
 
-Да! Можно импортировать готовые коллекции (.xcollx файлы), организовывать элементы, оценивать, использовать Canvas и экспортировать — всё без ключей. Ключи нужны только для поиска новых элементов.
+Да! Можно импортировать готовые коллекции (.xcollx файлы), организовывать элементы, оценивать, использовать Canvas и экспортировать - всё без ключей. Ключи нужны только для поиска новых элементов.
 
 Скачать готовые коллекции: [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 </details>
@@ -162,7 +162,7 @@ If no gallery appears, the game's platform may not be supported or the title did
 
 **Полный бэкап:** скопируйте всю папку `tonkatsu_box`. В ней находится база данных (`tonkatsu_box.db`) и кэшированные изображения.
 
-**Только база данных:** скопируйте файл `tonkatsu_box.db` — в нём хранятся все коллекции, элементы, оценки, раскладки Canvas и настройки.
+**Только база данных:** скопируйте файл `tonkatsu_box.db` - в нём хранятся все коллекции, элементы, оценки, раскладки Canvas и настройки.
 
 Для восстановления замените папку или файл базы данных и перезапустите приложение.
 
@@ -178,7 +178,7 @@ Windows, Linux и Android. macOS и iOS пока не поддерживаютс
 <details>
 <summary><b>Можно ли делиться коллекциями с друзьями?</b></summary>
 
-Да. Экспортируйте коллекцию как `.xcollx` файл и отправьте. Получатель импортирует в свой Tonkatsu Box — все элементы, обложки и раскладка Canvas переносятся.
+Да. Экспортируйте коллекцию как `.xcollx` файл и отправьте. Получатель импортирует в свой Tonkatsu Box - все элементы, обложки и раскладка Canvas переносятся.
 </details>
 
 <details>
@@ -199,9 +199,9 @@ Windows, Linux и Android. macOS и iOS пока не поддерживаютс
 <details>
 <summary><b>Что за галерея ScreenScraper на экране деталей игры?</b></summary>
 
-[ScreenScraper](https://www.screenscraper.fr/) — это коммьюнити-база с дополнительным игровым артом, которого нет в IGDB: оригинальные обложки коробок (лицо/тыл, 3D), wheel/marquee, тайтл-экраны, скриншоты, фан-арт, mix-рендеры. Покрывает 52 ретро- и современные платформы.
+[ScreenScraper](https://www.screenscraper.fr/) - это коммьюнити-база с дополнительным игровым артом, которого нет в IGDB: оригинальные обложки коробок (лицо/тыл, 3D), wheel/marquee, тайтл-экраны, скриншоты, фан-арт, mix-рендеры. Покрывает 52 ретро- и современные платформы.
 
-Чтобы включить — зарегистрируйтесь бесплатно на [screenscraper.fr](https://www.screenscraper.fr/) и введите **ssid** и **sspassword** в **Настройки → API ключи → ScreenScraper**. Ключи разработчика уже зашиты в приложение. Бесплатным участникам доступно 20 000 запросов в сутки; результаты кешируются на 30 дней. Подробнее: [[Настройка API ключей#screenscraper--расширенные-медиа-для-игр-опционально|Настройка API ключей]].
+Чтобы включить - зарегистрируйтесь бесплатно на [screenscraper.fr](https://www.screenscraper.fr/) и введите **ssid** и **sspassword** в **Настройки → API ключи → ScreenScraper**. Ключи разработчика уже зашиты в приложение. Бесплатным участникам доступно 20 000 запросов в сутки; результаты кешируются на 30 дней. Подробнее: [[Настройка API ключей#screenscraper--расширенные-медиа-для-игр-опционально|Настройка API ключей]].
 
 Если галереи нет, либо платформа игры не поддерживается, либо название не сопоставилось ни с одной записью ScreenScraper.
 </details>

@@ -1,6 +1,6 @@
 # Wishlist
 
-The Wishlist is a quick-add list for things you want to play, watch, or read — even before adding them to a collection.
+The Wishlist is a quick-add list for things you want to play, watch, or read - even before adding them to a collection.
 
 ## Overview
 
@@ -20,7 +20,7 @@ Unlike collections (which require finding and adding items from a database), the
 
 ## Media type hint
 
-When adding a wishlist item, you can tag it with a media type. This helps you filter and organize later. It's optional — you can leave it unset.
+When adding a wishlist item, you can tag it with a media type. This helps you filter and organize later. It's optional - you can leave it unset.
 
 ## Resolving items
 
@@ -38,21 +38,22 @@ To clean up: tap **Clear Resolved** to remove all resolved items at once.
 
 ## Tags and bulk actions (since v0.30.0)
 
-The wishlist groups entries by an optional **tag**, surfaced in a filter bar at the top of the screen:
+Each entry has an optional **tag**. Two buttons at the top of the list:
 
-* **Tag filter** — left chevron picks "All", "Untagged", or any named tag. Each option shows a per-bucket count (active / total).
-* **Tag actions** — when a specific tag is selected, the same dropdown exposes **Rename tag** and **Delete tag and all entries** (with confirmation).
-* **Bulk actions** — right chevron acts on the currently visible subset (after tag filter and search): **Apply tag**, **Remove tag**, or **Delete** all visible entries. Useful for cleaning up after an import.
+* **Left** picks the current tag: "All", "Untagged", or any named tag. Each option shows how many entries are active and how many total.
+* **Right** acts on what's currently visible (after tag filter and search): apply tag, remove tag, or delete. Handy for cleaning up after a list import.
+
+When a specific tag is selected, its menu also offers Rename and "Delete the tag with all its entries".
 
 ### Auto-tags from imports
 
-Every importer that may dump unmatched titles into the Wishlist — MyAnimeList, Steam, RetroAchievements, Trakt — stamps each new wishlist row with a unique tag of shape `<source>-<timestamp>` (rendered as e.g. *"MyAnimeList — 2026-05-18 14:32"*). Two imports back-to-back never merge into the same bucket, so you can review or wipe each batch independently — one click on "Delete tag and all entries" in the filter menu removes everything that import added.
+When a list import from MyAnimeList, Steam, RetroAchievements, or Trakt can't find some titles, they go to the wishlist with an automatic tag like *"MyAnimeList, 2026-05-18 14:32"*. Each import gets its own tag; two imports never merge into one. Any such tag can be wiped with one tap from its menu.
 
-If an entry already existed in the wishlist with no tag, the next import will retro-stamp its own tag onto it; manually-set tags are never overwritten.
+If an entry was already in the wishlist without a tag, the next import gives it the import's tag. Tags you set by hand are never touched.
 
 ## Search inside notes (since v0.30.0)
 
-The wishlist search matches the **note** field in addition to the title. Find an entry by what you wrote about it — "recommended by", platform name, year — and combine with the visible-bulk-actions trigger above for one-flow find-and-tag or find-and-delete.
+Search also looks inside the note field, not just the title. Handy when you only remember what you wrote in the comment: platform, year, who recommended it.
 
 ## Use cases
 

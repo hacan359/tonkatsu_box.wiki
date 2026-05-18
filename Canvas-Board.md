@@ -6,7 +6,7 @@ Canvas is a free-form visual board where you can arrange items from your collect
 
 <img width="951" height="536" alt="mood_board" src="https://github.com/user-attachments/assets/f2defdf1-f93e-4975-8cca-b12a103e5c61" />
 
-Think of it as a mix between Pinterest and a mind map — but for your media collection.
+Think of it as a mix between Pinterest and a mind map - but for your media collection.
 
 ## Opening Canvas
 
@@ -56,10 +56,10 @@ Great for: franchise timelines, "if you liked X try Y", thematic groupings.
 
 ## Item canvas
 
-Each collection item also has its own personal canvas — a dedicated board just for that item. Open it from the item detail screen. Use it for notes about a specific game/movie, save screenshots, plan your playthrough.
+Each collection item also has its own personal canvas - a dedicated board just for that item. Open it from the item detail screen. Use it for notes about a specific game/movie, save screenshots, plan your playthrough.
 
 ## Tips
 
-* Canvas saves automatically — no need to manually save
-* Items on the canvas stay synced with the collection — if you update a rating or status, the canvas card updates too
-* Canvas works offline — all data is stored locally
+* Canvas saves automatically - no need to manually save
+* Items on the canvas stay synced with the collection - if you update a rating or status, the canvas card updates too
+* Canvas works offline - all data is stored locally

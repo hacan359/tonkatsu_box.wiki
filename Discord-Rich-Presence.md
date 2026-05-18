@@ -6,8 +6,8 @@ Show what you're currently viewing in your Discord status. Desktop only (Windows
 
 Discord Rich Presence works in two modes:
 
-1. **Collection mode** (default) — shows the item you're currently viewing in the app
-2. **RetroAchievements sync** — streams your live RA activity to Discord (game name, in-game status, achievement progress)
+1. **Collection mode** (default) - shows the item you're currently viewing in the app
+2. **RetroAchievements sync** - streams your live RA activity to Discord (game name, in-game status, achievement progress)
 
 ## Collection mode
 
@@ -72,13 +72,13 @@ World: Agrabah | Sora • Donald • Goofy | Dalmatians 48/99 | Normal · 12/67
 
 When the emulator is not running, the Discord status is cleared automatically.
 
-When RA sync is active, opening item cards in the app does **not** override the Discord status — RA always takes priority.
+When RA sync is active, opening item cards in the app does **not** override the Discord status - RA always takes priority.
 
 ### How to enable RA sync
 
 1. Set up your RetroAchievements credentials in **Settings > API Keys**
 2. Enable **Discord Rich Presence** in **Settings > Appearance**
-3. A new toggle **Sync RetroAchievements** appears below — enable it
+3. A new toggle **Sync RetroAchievements** appears below - enable it
 
 The RA sync toggle only appears when Discord Rich Presence is on **and** RA credentials are configured.
 
@@ -94,7 +94,7 @@ The toggle is only visible on desktop platforms. On Android it is hidden.
 
 - **Collection mode**: status appears when you open an item detail card, clears when you leave
 - **RA sync mode**: status updates every 30 seconds via RA API polling
-- If Discord is not running, nothing happens — no errors
+- If Discord is not running, nothing happens - no errors
 - If Discord starts after the app, it reconnects automatically
 - Same item / same RA status won't send duplicate updates
 
@@ -114,8 +114,8 @@ Games without RA link show no small icon.
 
 When Discord Rich Presence is enabled, a small Discord icon appears in the top bar (desktop only), between the search field and the settings gear.
 
-- **Colored** (Discord blurple) — connected to Discord IPC
-- **Gray** — disconnected (Discord may not be running)
+- **Colored** (Discord blurple) - connected to Discord IPC
+- **Gray** - disconnected (Discord may not be running)
 - **Click** to toggle: disconnect from Discord or reconnect
 - **Hover** for a tooltip showing status and whether RA sync is active
 
@@ -124,6 +124,6 @@ This lets you see at a glance if Discord RPC is connected and quickly disconnect
 ## Requirements
 
 - Discord desktop app must be running on the same computer
-- Works via local IPC pipe — no internet needed for the connection itself
-- No Discord account setup required in the app — it uses the locally running Discord client
+- Works via local IPC pipe - no internet needed for the connection itself
+- No Discord account setup required in the app - it uses the locally running Discord client
 - **RA sync mode** additionally requires RetroAchievements credentials configured in Settings

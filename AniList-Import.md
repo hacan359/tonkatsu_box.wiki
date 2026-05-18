@@ -1,6 +1,6 @@
 # AniList Import
 
-Import your AniList anime and manga lists by public username — no API key, no OAuth. (in v0.29.0)
+Import your AniList anime and manga lists by public username - no API key, no OAuth.
 
 ## What gets imported
 
@@ -9,7 +9,7 @@ Import your AniList anime and manga lists by public username — no API key, no 
 | Media id | External id (linked to the AniList cache) |
 | Media type (`ANIME` / `MANGA`) | `Anime` / `Manga` item |
 | `status` | Item status (see [status mapping](#status-mapping)) |
-| `score` (1–100) | User rating, normalised to 1–10 (score `0` becomes "no rating") |
+| `score` (1-100) | User rating, normalised to 1-10 (score `0` becomes "no rating") |
 | `progress` | Current episode (anime) or current chapter (manga) |
 | `progressVolumes` | Current volume (manga) |
 | `repeat` | Rewatch / reread count (added to the user comment) |
@@ -19,7 +19,7 @@ Import your AniList anime and manga lists by public username — no API key, no 
 
 A link back to the AniList page (`https://anilist.co/anime/<id>` or `/manga/<id>`) is added to every imported item's comment.
 
-`isAdult` entries are skipped. Entries from custom lists are skipped because AniList places them in the canonical list as well — they'd be duplicates.
+`isAdult` entries are skipped. Entries from custom lists are skipped because AniList places them in the canonical list as well - they'd be duplicates.
 
 ## Status mapping
 
@@ -34,8 +34,8 @@ A link back to the AniList page (`https://anilist.co/anime/<id>` or `/manga/<id>
 
 ## Requirements
 
-* **No API key, no OAuth** — the importer reads your **public** AniList profile.
-* **Internet connection** — single GraphQL request per list type (one for anime, one for manga).
+* **No API key, no OAuth** - the importer reads your **public** AniList profile.
+* **Internet connection** - single GraphQL request per list type (one for anime, one for manga).
 * The profile must be public; private profiles will fail with a clear error message.
 
 ## How to import
@@ -45,11 +45,11 @@ A link back to the AniList page (`https://anilist.co/anime/<id>` or `/manga/<id>
 3. Choose which lists to pull:
    * **Anime list** and/or **Manga list** (at least one must be selected)
 4. Pick a mode:
-   * **Add new only** — skip items already in the target collection
-   * **Overwrite existing** — update status, progress, rating, dates from AniList
+   * **Add new only** - skip items already in the target collection
+   * **Overwrite existing** - update status, progress, rating, dates from AniList
 5. Choose target collection:
-   * **Create new collection** — names the collection `AniList Import — <username>` by default
-   * **Use existing collection** — pick one from the dropdown
+   * **Create new collection** - names the collection `AniList Import - <username>` by default
+   * **Use existing collection** - pick one from the dropdown
 6. Tap **Start Import**
 
 ## Import progress
@@ -75,11 +75,11 @@ For other statuses, counters and dates are taken as-is.
 
 Re-importing into the same collection in **Overwrite** mode updates existing items rather than duplicating them:
 
-* **Status** — merged via the standard external-status rules (never downgrades Completed or Dropped)
-* **Progress** — `max(local, AniList)` for episodes / chapters / volumes
-* **Rating** — AniList score wins when set
-* **Dates** — earliest *Started*, latest *Completed*
-* **User comment** — rebuilt from fresh AniList data (link, repeat count, notes)
+* **Status** - merged via the standard external-status rules (never downgrades Completed or Dropped)
+* **Progress** - `max(local, AniList)` for episodes / chapters / volumes
+* **Rating** - AniList score wins when set
+* **Dates** - earliest *Started*, latest *Completed*
+* **User comment** - rebuilt from fresh AniList data (link, repeat count, notes)
 
 In **Add new only** mode existing items are skipped.
 
@@ -87,4 +87,4 @@ In **Add new only** mode existing items are skipped.
 
 * The username is stored locally and pre-filled on the next visit. It's never sent anywhere except to AniList.
 * Re-import in **Overwrite** mode to refresh progress and dates after you've watched / read more.
-* If the same media appears in different collections, each collection tracks its own progress — only the collection you selected for the import is updated.
+* If the same media appears in different collections, each collection tracks its own progress - only the collection you selected for the import is updated.

@@ -14,17 +14,17 @@ The first time you open the app, a 6-step wizard will guide you through setup.
 
 <img width="951" height="536" alt="WIZARD" src="https://github.com/user-attachments/assets/829c6557-ffcd-4a23-a68a-1db9801becfb" />
 
-**Step 1 — Welcome**: Overview of the app and its features. Just read and tap **Next**.
+**Step 1 - Welcome**: Overview of the app and its features. Just read and tap **Next**.
 
-**Step 2 — Your Name**: Enter your name — it will appear as the author on collections you create and share.
+**Step 2 - Your Name**: Enter your name - it will appear as the author on collections you create and share.
 
-**Step 3 — Language**: Choose the app interface language (English or Русский). The wizard switches language instantly.
+**Step 3 - Language**: Choose the app interface language (English or Русский). The wizard switches language instantly.
 
-**Step 4 — API Keys**: Enter your IGDB credentials to search games. You can skip this and do it later in Settings. [[Detailed API Keys guide|API Keys Setup]]
+**Step 4 - API Keys**: Enter your IGDB credentials to search games. You can skip this and do it later in Settings. [[Detailed API Keys guide|API Keys Setup]]
 
-**Step 5 — How It Works**: Quick tour of collections, search, and boards.
+**Step 5 - How It Works**: Quick tour of collections, search, and boards.
 
-**Step 6 — Ready!**: Choose to go to Settings or start exploring right away.
+**Step 6 - Ready!**: Choose to go to Settings or start exploring right away.
 
 > 💡 You can replay the Welcome Wizard anytime from **Settings → Welcome Guide**.
 
@@ -64,7 +64,7 @@ You can use most of the app without setting up any API keys:
 * ✅ Canvas boards
 * ✅ Wishlist
 * ✅ Export and share collections
-* ✅ Search visual novels (VNDB — no key needed)
+* ✅ Search visual novels (VNDB - no key needed)
 
 API keys unlock **search** for games (IGDB) and movies/TV shows (TMDB). [[Set up API keys|API Keys Setup]]
 
@@ -75,7 +75,7 @@ Don't want to set up API keys? Download ready-made collections with thousands of
 1. Go to [tonkatsu-collections](https://github.com/hacan359/tonkatsu-collections)
 2. Download any `.xcollx` file (e.g. `snes-full-library.xcollx`)
 3. In the app: **Collections** → **Import** → select the file
-4. Done — browse the full library with covers
+4. Done - browse the full library with covers
 
 Available: 23 retro platforms, 25,000+ games. Plus movie and anime collections.
 
@@ -124,6 +124,6 @@ Focus automatically moves to the first content item when switching tabs. Focusab
 ## What's next?
 
 * [[Set up API keys|API Keys Setup]] for full search access
-* [[Learn about Collections|Collections]] — create, organize, sort
+* [[Learn about Collections|Collections]] - create, organize, sort
 * [[Import from Trakt.tv|Trakt Import]] if you have watch history
 * [[Explore Canvas boards|Canvas Board]] for visual organization
