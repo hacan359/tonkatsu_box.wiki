@@ -17,7 +17,7 @@ At the top - a search field and a **source dropdown**. Select a source, type a q
 
 ## Source grouping
 
-Sources in the dropdown are grouped by provider with section headers and dividers:
+Sources in the dropdown are grouped with section headers and dividers:
 
 * **TMDB** - Movies, TV Shows, Anime
 * **IGDB** - Games

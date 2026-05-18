@@ -56,7 +56,7 @@ Two comment fields:
 * **Author comment** - your notes visible when sharing the collection (e.g. "Must play!", "Best RPG of 2024")
 * **Personal comment** - private notes only for you (e.g. "Stuck on chapter 5", "Need to rewatch")
 
-Both comment fields auto-save with a 1-second debounce - no need to press a save button.
+Both comment fields auto-save after a 1-second pause - no need to press a save button.
 
 **Tap-to-edit anywhere in the block** - no longer need to find the ✏️ icon: a single click anywhere on the notes or review block puts the field into editing mode. Markdown links inside rendered text still work (tapping a link opens it instead of starting an edit). For read-only collections, tapping the author review is a no-op.
 
