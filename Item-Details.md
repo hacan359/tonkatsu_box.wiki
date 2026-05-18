@@ -19,10 +19,10 @@ At the top — the cover image, title, and key information:
 * For games: **platforms**
 * For TV shows: **seasons and episodes count**
 * For movies: **runtime**
-* For manga: **chapters and volumes** (since v0.18.0)
-* For visual novels: **length, developers, platforms** (since v0.16.0)
+* For manga: **chapters and volumes**
+* For visual novels: **length, developers, platforms**
 
-## Time Spent (since v0.26.0)
+## Time Spent
 
 In the header row, next to the source badge and media type, a small timer icon shows total time you've spent on the item (e.g. `⏱ 2h 30m`). If no time is logged, it shows `⏱ —`.
 
@@ -30,7 +30,7 @@ Tap the timer to open a dialog where you enter hours and minutes. The value repl
 
 Time Spent is included in `.xcollx` exports when "Include user data" is enabled.
 
-## Tag (since v0.24.0)
+## Tag
 
 If the collection has tags, a tag chip appears in the header next to the source badge and media type. Tap it to assign or change the tag. See [[Collections|Collections]] for more about tags.
 
@@ -56,9 +56,9 @@ Two comment fields:
 * **Author comment** — your notes visible when sharing the collection (e.g. "Must play!", "Best RPG of 2024")
 * **Personal comment** — private notes only for you (e.g. "Stuck on chapter 5", "Need to rewatch")
 
-Both comment fields auto-save with a 1-second debounce — no need to press a save button. (since v0.26.0)
+Both comment fields auto-save with a 1-second debounce — no need to press a save button.
 
-**Tap-to-edit anywhere in the block (since v0.28.0)** — no longer need to find the ✏️ icon: a single click anywhere on the notes or review block puts the field into editing mode. Markdown links inside rendered text still work (tapping a link opens it instead of starting an edit). For read-only collections, tapping the author review is a no-op.
+**Tap-to-edit anywhere in the block** — no longer need to find the ✏️ icon: a single click anywhere on the notes or review block puts the field into editing mode. Markdown links inside rendered text still work (tapping a link opens it instead of starting an edit). For read-only collections, tapping the author review is a no-op.
 
 ## Activity dates
 
@@ -71,9 +71,9 @@ Both comment fields auto-save with a 1-second debounce — no need to press a sa
 
 Tap the edit icon next to Started or Completed to change the date manually.
 
-When both Started and Completed dates are set, a **Completion time** is displayed (e.g. "Completed in 2 weeks"). (since v0.18.0)
+When both Started and Completed dates are set, a **Completion time** is displayed (e.g. "Completed in 2 weeks").
 
-## ScreenScraper gallery (games only, since v0.29.0)
+## ScreenScraper gallery (games only)
 
 For games on supported platforms (52 systems including NES, SNES, Mega Drive, PlayStation, Saturn, Dreamcast, Game Boy family, DS/3DS, Wii/Wii U, arcade, etc.), a horizontal media gallery appears with images from [ScreenScraper](https://www.screenscraper.fr/).
 
@@ -89,7 +89,7 @@ Tap any thumbnail to open a fullscreen viewer with swipe / arrow-key navigation,
 
 Results are cached for 30 days on disk, so re-opening the same game makes no network call. Requires a free ScreenScraper account — see [[API Keys Setup#screenscraper--for-extended-game-media-optional|API Keys Setup]].
 
-## RetroAchievements tracker (games only, since v0.25.0)
+## RetroAchievements tracker (games only)
 
 For games imported from RetroAchievements, a dedicated tracker section appears showing your achievement progress:
 
@@ -117,7 +117,7 @@ For TV shows and anime series, an episode tracker appears:
 * Mark entire seasons as watched
 * Progress bar shows how much you've seen
 
-For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes. (since v0.26.0)
+For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes.
 
 [[More about episode tracking →|Collections]]
 
@@ -127,7 +127,7 @@ If enabled in Settings, a recommendations section appears at the bottom with sim
 
 > 💡 Toggle recommendations on/off in **Settings → Recommendations**.
 
-## Rename (since v0.29.0)
+## Rename
 
 You can give an item a custom display name without touching the cached API title. Open the overflow menu (⋮) on the detail screen and pick **Rename**. A dialog opens with the current name pre-filled and the original cached title shown below as a reference.
 
@@ -140,6 +140,21 @@ Useful when you want "Final Fantasy VII Remake Intergrade" to show up as "FF7R" 
 * **Canvas / Board** — the card title on the collection board and the per-item canvas inherit the rename automatically.
 * **Mood grids** — show the original cached title; cells reference media by external id only, with no link to a specific collection item.
 * **Export / Import** — the rename is included in `.xcollx` only when "Include user data" is enabled.
+
+## Refresh from source (since v0.30.0)
+
+Open the overflow menu (⋮) on the detail screen and pick **Refresh from source** to re-fetch the metadata and cover from the original API — IGDB for games, TMDB for movies / TV / animation, AniList for anime and manga, VNDB for visual novels. Useful when:
+
+* a cached cover got corrupted during a sync and now shows broken
+* the source updated metadata (description, release date, ratings)
+* a backup restore left stale rows you'd like to refresh
+
+The refresh deletes the cached cover image so it re-downloads with the new URL, upserts the fresh row into the cache table, and refreshes the open detail and collection lists immediately.
+
+* **Snackbar feedback** — *Item updated from source* on success; *Source no longer has this item* if the API returned nothing (e.g. an entry was removed from IGDB).
+* **Custom items** — the entry is hidden; custom items have no external source.
+* **API keys** — if a key isn't set yet (IGDB or TMDB), the refresh fails with a generic error; configure credentials in **Settings → API Keys** first.
+* **Re-fetches what was synced** — re-fetches the same item you have, doesn't pull in new related media or change collection structure.
 
 ## Moving between collections
 

@@ -47,7 +47,13 @@ During import you'll see:
 * Current stage: *Reading files → Resolving anime on AniList → Resolving manga on AniList → Importing entries*
 * Progress bar with current / total count
 * Name of the entry being processed
-* Live counters: imported, added to wishlist, updated
+* Live counters: imported, added to wishlist, updated, and (since v0.30.0) **skipped — AniList unreachable**
+
+### Rate-limit handling (since v0.30.0)
+
+AniList enforces a per-minute request budget (90 / min normally, 30 / min while degraded). When the importer hits 429 Too Many Requests, the affected batch waits the interval AniList asks for and retries up to three times; the progress screen shows a stage like *"AniList rate-limit reached — retrying in 47s (attempt 1/3)"* and the cumulative collection counter stays in place during the wait.
+
+Ids that still fail after all retries land in the **skipped — AniList unreachable** bucket. Skipped entries are *not* placed in the Wishlist — they're left out of the collection entirely so a future re-import (when AniList is reachable) can pick them up cleanly.
 
 ## How matching works
 
@@ -60,15 +66,19 @@ For entries with status **Completed**, episode/chapter/volume counters are fille
 
 ## Duplicate handling
 
-Re-importing into the same collection updates existing items rather than duplicating them:
+Re-importing into the same collection has two modes, controlled by the **Overwrite existing entries** toggle on the import screen (off by default since v0.30.0).
 
-* **Status** — merged via the standard external-status rules (never downgrades Completed or Dropped)
+**Off (default)** — matched entries are left fully intact: your status, rating, progress, dates, and personal comment all survive. Only **new** entries from the export are added. Useful when you keep editing values manually inside Tonkatsu Box and don't want a re-import to roll them back to the MAL state.
+
+**On** — matched entries are merged with the MAL data via the standard rules:
+
+* **Status** — merged via the external-status rules (never downgrades Completed or Dropped)
 * **Progress** — `max(local, MAL)` for episodes/chapters/volumes
 * **Rating** — MAL score wins if it's set
 * **Dates** — earliest *Started*, latest *Completed*
 * **User comment** — rebuilt from fresh MAL data (MAL link, tags, rewatch count, your comment)
 
-Wishlist entries are deduplicated by title — the existing unresolved entry is updated instead of being created twice.
+Wishlist entries (since v0.30.0) carry a `MyAnimeList-<timestamp>` auto-tag per import run; the existing untagged unresolved entry is updated and gets the import's tag, while items already tagged manually are left untouched. Two imports back-to-back never merge into the same bucket — see the [Wishlist](Wishlist) page for filtering and bulk-removing a single import.
 
 ## Tips
 

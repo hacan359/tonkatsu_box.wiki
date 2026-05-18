@@ -43,11 +43,11 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 📺 [[Импорт из Trakt|Trakt-Import-RU]]
 * 🎮 [[Импорт из Steam|Steam-Import-RU]]
 * 🏆 [[Импорт из RetroAchievements|RetroAchievements-Import-RU]]
-* 🍥 [[Импорт из MyAnimeList|MyAnimeList-Import-RU]] (в v0.29.0)
-* 🌸 [[Импорт из AniList|AniList-Import-RU]] (в v0.29.0)
+* 🍥 [[Импорт из MyAnimeList|MyAnimeList-Import-RU]]
+* 🌸 [[Импорт из AniList|AniList-Import-RU]]
 * 🎬 [[Синхронизация Kodi|Kodi-Sync-RU]]
 * 🏆 [[Тир-листы|Tier-Lists-RU]]
-* 🖼️ [[Mood-сетка|Mood-Grid-RU]] (в v0.29.0)
+* 🖼️ [[Mood-сетка|Mood-Grid-RU]]
 * 👤 [[Профили пользователей|User-Profiles-RU]]
 * ⚙️ [[Настройки|Settings-RU]]
 * 🎧 [[Discord Rich Presence|Discord-Rich-Presence-RU]]

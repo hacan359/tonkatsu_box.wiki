@@ -36,8 +36,26 @@ You can unresolve items if you change your mind.
 
 To clean up: tap **Clear Resolved** to remove all resolved items at once.
 
+## Tags and bulk actions (since v0.30.0)
+
+The wishlist groups entries by an optional **tag**, surfaced in a filter bar at the top of the screen:
+
+* **Tag filter** — left chevron picks "All", "Untagged", or any named tag. Each option shows a per-bucket count (active / total).
+* **Tag actions** — when a specific tag is selected, the same dropdown exposes **Rename tag** and **Delete tag and all entries** (with confirmation).
+* **Bulk actions** — right chevron acts on the currently visible subset (after tag filter and search): **Apply tag**, **Remove tag**, or **Delete** all visible entries. Useful for cleaning up after an import.
+
+### Auto-tags from imports
+
+Every importer that may dump unmatched titles into the Wishlist — MyAnimeList, Steam, RetroAchievements, Trakt — stamps each new wishlist row with a unique tag of shape `<source>-<timestamp>` (rendered as e.g. *"MyAnimeList — 2026-05-18 14:32"*). Two imports back-to-back never merge into the same bucket, so you can review or wipe each batch independently — one click on "Delete tag and all entries" in the filter menu removes everything that import added.
+
+If an entry already existed in the wishlist with no tag, the next import will retro-stamp its own tag onto it; manually-set tags are never overwritten.
+
+## Search inside notes (since v0.30.0)
+
+The wishlist search matches the **note** field in addition to the title. Find an entry by what you wrote about it — "recommended by", platform name, year — and combine with the visible-bulk-actions trigger above for one-flow find-and-tag or find-and-delete.
+
 ## Use cases
 
 * **Quick capture**: heard about a game in a podcast? Add it to Wishlist in 2 seconds, search for it later
-* **Import fallback**: when importing from Trakt or Steam, items that can't be matched automatically are saved to your Wishlist so nothing is lost
+* **Import fallback**: when importing from Trakt or Steam, items that can't be matched automatically are saved to your Wishlist so nothing is lost (and each batch is tagged so you can review or remove it as a group)
 * **Shopping list**: tag items as "Game" and use the wishlist as a buying guide during sales

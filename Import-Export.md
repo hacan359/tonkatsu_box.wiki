@@ -19,9 +19,9 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 * Author comments
 * Canvas layout — items, text notes, connections, positions
 * Canvas images
-* Collection tags and item-tag assignments (since v0.24.0)
+* Collection tags and item-tag assignments
 
-### Include personal data (since v0.24.0)
+### Include personal data
 
 When exporting, an optional **"Include personal data"** checkbox is available. When enabled, the export also includes:
 
@@ -51,11 +51,11 @@ Files with personal data have a `user_data: true` flag in the header. On import,
 
 ### Import modes
 
-**Full export** (`.xcollx`): All items, covers, metadata, canvas layout, and tier lists. Works offline on import. (since v0.14.0)
+**Full export** (`.xcollx`): All items, covers, metadata, canvas layout, and tier lists. Works offline on import.
 
-**Light export** (`.xcoll`): Items and metadata only, smaller file size. Requires API keys on import to fetch covers and details. (since v0.14.0)
+**Light export** (`.xcoll`): Items and metadata only, smaller file size. Requires API keys on import to fetch covers and details.
 
-When importing into an **existing collection**, duplicates are updated (author comment, rating) instead of skipped. Tier lists and tags from the file are imported normally. Canvas layout is skipped to avoid duplication (canvas items have no unique constraint). (since v0.21.0, tier list/tag import since v0.25.0)
+When importing into an **existing collection**, duplicates are updated (author comment, rating) instead of skipped. Tier lists and tags from the file are imported normally. Canvas layout is skipped to avoid duplication (canvas items have no unique constraint).
 
 ### What happens during import
 
@@ -65,13 +65,13 @@ When importing into an **existing collection**, duplicates are updated (author c
 4. Canvas layout is restored (if present)
 5. If media data is not embedded — it's fetched from the API
 
-## Browse Online Collections (since v0.25.0)
+## Browse Online Collections
 
 Download ready-made collections directly from the app: **Settings > Import > Browse Online Collections**. The catalog includes 45+ collections across 32 platforms, plus movies and anime.
 
 [[Full details|Browse-Collections]]
 
-## Copy as Text (since v0.23.0)
+## Copy as Text
 
 In addition to file export, you can copy your collection as formatted text to the clipboard:
 
@@ -88,7 +88,7 @@ Your custom template is saved between sessions.
 
 `.xcollx` is a ZIP archive containing JSON data and embedded images. It's an open format — you can unzip and inspect the contents. See [RCOLL_FORMAT.md](https://github.com/hacan359/tonkatsu_box/blob/main/docs/RCOLL_FORMAT.md) for the full specification.
 
-## Full backup & restore (since v0.24.0)
+## Full backup & restore
 
 Back up everything in one click: **Settings → Backup → Backup All Data**. The backup `.zip` includes:
 
@@ -97,6 +97,16 @@ Back up everything in one click: **Settings → Backup → Backup All Data**. Th
 * App settings
 
 To restore: **Settings → Backup → Restore from Backup** → select the `.zip` file. A confirmation dialog shows a manifest preview (collection count, item count, wishlist count) with checkboxes for restoring wishlist and settings. Collections are always created as new (no merge). Wishlist entries are deduplicated by text.
+
+### Protected restore dialog (since v0.30.0)
+
+Restoring a backup opens a modal dialog *"Restoring backup — do not close the app. This may take several minutes for large backups."* with a per-collection counter. The dialog:
+
+* Blocks back-press / system-back while restore is running
+* Vetoes OS-level close requests on desktop (taskbar close, Alt+F4)
+* Shows a final *Finishing up…* stage that waits for the database write to complete before the dialog dismisses
+
+The counter only advances after each collection is fully written — the dialog never reports completion while the database is still being updated.
 
 ## Tips
 

@@ -99,7 +99,7 @@ These sources work without any API key:
 | Source | What it provides |
 |--------|-----------------|
 | **VNDB** | Visual novels — search, browse by tags, ratings |
-| **AniList** | Manga — search, browse by genre/format, reading progress (since v0.18.0) |
+| **AniList** | Manga — search, browse by genre/format, reading progress |
 | **Pre-made collections** | .xcollx files with full libraries — fully offline |
 
 ## Summary
@@ -111,4 +111,4 @@ These sources work without any API key:
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
 | VNDB | Visual novels | No | — |
-| AniList | Manga (since v0.18.0) | No | — |
+| AniList | Manga | No | — |

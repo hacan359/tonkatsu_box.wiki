@@ -26,7 +26,7 @@ The Collections tab shows all your collections as visual cards. Each card shows 
 
 <!-- ![Adding from search](screenshot) -->
 
-### Same game on multiple platforms (since v0.24.0)
+### Same game on multiple platforms
 
 You can add the same game to a collection multiple times with different platforms. For example, add *Final Fantasy VI* for both SNES and GBA.
 
@@ -104,30 +104,30 @@ Tap the sort/filter icons in the collection toolbar:
 
 **Filter by:**
 * Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga)
-* Platform (for games) — multi-select with search (since v0.20.0)
+* Platform (for games) — multi-select with search
 
 **The search field** (top bar) inside a collection and on the All Items screen matches against:
 
 * Title name
 * Tag name
-* **Personal notes and author review (since v0.28.0)** — you can find titles by what you wrote about them
+* **Personal notes and author review** — you can find titles by what you wrote about them
 
 Case-insensitive.
 
-## Right-click context menu (since v0.23.0)
+## Right-click context menu
 
 On desktop, right-clicking items and collections shows a context menu — no need to find the ⋮ button:
 
 * **On collection cards** (Home screen): Open, Rename, Delete
-* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove — and since v0.28.0 a bottom strip with all five statuses. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
-* **On empty area of the Collections screen** (since v0.28.0): New Collection, Import Collection, Toggle view
-* **On a card in All Items** (since v0.28.0): Move / Copy / Remove + the same inline status switcher
+* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove — and a bottom strip with all five statuses. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
+* **On empty area of the Collections screen**: New Collection, Import Collection, Toggle view
+* **On a card in All Items**: Move / Copy / Remove + the same inline status switcher
 
 On mobile, use long-press for the same actions.
 
-> **Terminology (since v0.28.0):** the Russian wording «элемент» was replaced with «тайтл» in stats, tooltips, and dialogs (EN remains "item"). On the canvas «элемент» is kept because there it refers to board primitives (text/sticker/image), not collection items.
+> **Terminology:** the Russian wording «элемент» was replaced with «тайтл» in stats, tooltips, and dialogs (EN remains "item"). On the canvas «элемент» is kept because there it refers to board primitives (text/sticker/image), not collection items.
 
-## Bulk actions (since v0.29.0)
+## Bulk actions
 
 Select multiple items and act on them in one go — works in every view (Grid, List, Table, manual-reorder) inside a collection **and** on the All Items home screen.
 
@@ -149,13 +149,13 @@ Press the **×** button on the left side of the bar to clear selection.
 
 On the All Items home screen the bar operates across collections — each item's source collection is invalidated independently, so stats and counters everywhere stay consistent.
 
-> **Heads-up about long-press on mobile (since v0.29.0):** long-press now enters selection mode instead of opening the per-item context menu. Move / Copy / Remove / Change status remain available — select the item with long-press, then use the bulk bar.
+> **Heads-up about long-press on mobile:** long-press now enters selection mode instead of opening the per-item context menu. Move / Copy / Remove / Change status remain available — select the item with long-press, then use the bulk bar.
 
-## Quick reorder: Move to top / Move to bottom (since v0.29.0)
+## Quick reorder: Move to top / Move to bottom
 
 When the collection is set to manual (custom) sort, the right-click (or long-press) menu of a single row now also has **Move to top** and **Move to bottom**. One click jumps the item to the beginning or end of the list without dragging through the whole collection. The entries are hidden in other sort modes, where they would have no visible effect.
 
-## Copy as Text (since v0.23.0)
+## Copy as Text
 
 Copy your collection as a text list to the clipboard for sharing on forums, Reddit, or social media.
 
@@ -177,10 +177,10 @@ Empty tokens are automatically cleaned up with their surrounding separators.
 ## Editing a collection
 <img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 
-* **Rename / edit** (since v0.28.0 the dialog also handles description and cover image): long-press (or right-click) the collection → Rename — opens a dialog where you can change the name, add a description, and pick a cover image (see *Personalized view* below)
+* **Rename / edit** (the dialog also handles description and cover image): long-press (or right-click) the collection → Rename — opens a dialog where you can change the name, add a description, and pick a cover image (see *Personalized view* below)
 * **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
 
-## Personalized view (since v0.28.0)
+## Personalized view
 
 Give each collection its own cover image and one-line description. Toggle **Settings → Appearance → Rich collection view** to enable.
 
@@ -193,7 +193,7 @@ Pick a cover via long-press / right-click on a collection → **Rename** (the di
 
 Covers are stored locally and included in full `.xcollx` exports, so they travel with the collection.
 
-## Status filter on All Items (since v0.23.0)
+## Status filter on All Items
 
 The "All Items" screen on the Home tab has a status filter dropdown chip. Filter your items by:
 
@@ -205,11 +205,11 @@ The "All Items" screen on the Home tab has a status filter dropdown chip. Filter
 
 Your selection persists between sessions.
 
-## Sort in collection picker (since v0.23.0)
+## Sort in collection picker
 
 When adding an item to a collection (from Search or item detail), the collection picker dialog has a sort toggle in the header. Cycle through: **A-Z**, **Z-A**, **date ascending**, **date descending**. The initial sort follows your home screen sort setting.
 
-## Collection tags (since v0.24.0)
+## Collection tags
 
 Organize items within a collection into sections using custom tags. Tags act as visual groups — each item belongs to at most one tag (or none).
 
@@ -234,7 +234,7 @@ When tags exist, items are automatically grouped into sections with divider head
 
 Tags are included in full exports (`.xcollx`). On import, tags are recreated and items are reassigned by tag name.
 
-## Custom items (since v0.24.0)
+## Custom items
 
 You can manually create items that aren't in any database. Open a collection → menu (⋮) → **Add Custom Item**.
 
@@ -247,7 +247,7 @@ Fill in the details:
 
 Custom items work like any other item — they appear on canvas, in tier lists, and in exports.
 
-## Table view column filtering (since v0.24.0)
+## Table view column filtering
 
 In table view, clicking the **Status**, **Type**, or **Rating** column header cycles through values that exist in your collection instead of just toggling sort direction. Only values present in the current collection are shown. The filter resets automatically when items change.
 

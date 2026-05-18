@@ -1,6 +1,6 @@
 # Steam Import
 
-Import your Steam game library into Tonkatsu Box. Games are matched against the IGDB database, with playtime and status tracking. (since v0.21.0)
+Import your Steam game library into Tonkatsu Box. Games are matched against the IGDB database, with playtime and status tracking.
 
 ## What gets imported
 

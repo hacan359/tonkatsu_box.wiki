@@ -1,6 +1,6 @@
 # Tier Lists
 
-Rank items from your collections into customizable tiers — S, A, B, C, D or any labels you choose. Export as a PNG image to share. (since v0.20.0)
+Rank items from your collections into customizable tiers — S, A, B, C, D or any labels you choose. Export as a PNG image to share.
 
 ## Overview
 

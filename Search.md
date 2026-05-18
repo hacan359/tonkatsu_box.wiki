@@ -15,7 +15,7 @@ Games
 
 At the top — a search field and a **source dropdown**. Select a source, type a query, browse results.
 
-## Source grouping (since v0.23.0)
+## Source grouping
 
 Sources in the dropdown are grouped by provider with section headers and dividers:
 
@@ -90,7 +90,7 @@ Filters are chip rows above the results. Most are multi-select popovers — tap 
 
 <img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/ef0ebac3-f579-4d6e-84bf-aa628ddbbbf8" />
 
-## Discover feed (since v0.22.0)
+## Discover feed
 
 When the search field is empty, a **Discover** feed shows curated sections based on the selected tab:
 
@@ -98,7 +98,7 @@ When the search field is empty, a **Discover** feed shows curated sections based
 * **TV Shows** — Popular TV Shows, Top Rated TV Shows
 * **Anime** — Popular Anime
 
-Trending is available on all tabs but disabled by default. Customize visible sections via the **Customize** button. (per-tab filtering since v0.22.0)
+Trending is available on all tabs but disabled by default. Customize visible sections via the **Customize** button.
 
 ## Tips
 

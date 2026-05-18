@@ -92,7 +92,7 @@ Join our [Discord server](https://discord.gg/JZVNPF7cS2) for questions and discu
 </details>
 
 <details>
-<summary><b>What is the ScreenScraper gallery on game detail screens? (since v0.29.0)</b></summary>
+<summary><b>What is the ScreenScraper gallery on game detail screens?</b></summary>
 
 [ScreenScraper](https://www.screenscraper.fr/) is a community database with extra game artwork that IGDB doesn't have — original box art (front/back, 3D), wheel/marquee art, title screens, in-game screenshots, fan art, mix renders. It covers 52 retro and modern platforms.
 
@@ -197,7 +197,7 @@ Windows, Linux и Android. macOS и iOS пока не поддерживаютс
 </details>
 
 <details>
-<summary><b>Что за галерея ScreenScraper на экране деталей игры? (с v0.29.0)</b></summary>
+<summary><b>Что за галерея ScreenScraper на экране деталей игры?</b></summary>
 
 [ScreenScraper](https://www.screenscraper.fr/) — это коммьюнити-база с дополнительным игровым артом, которого нет в IGDB: оригинальные обложки коробок (лицо/тыл, 3D), wheel/marquee, тайтл-экраны, скриншоты, фан-арт, mix-рендеры. Покрывает 52 ретро- и современные платформы.
 

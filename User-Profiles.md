@@ -1,6 +1,6 @@
 # User Profiles
 
-Multiple users can share one device — each profile has its own collections, settings, and image cache. (since v0.23.0)
+Multiple users can share one device — each profile has its own collections, settings, and image cache.
 
 ## Overview
 

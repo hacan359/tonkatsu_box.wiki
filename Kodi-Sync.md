@@ -1,6 +1,6 @@
 # Kodi Sync
 
-Sync your Kodi movie library into Tonkatsu Box over your local network. Movies are matched against TMDB, with watch status, ratings, and metadata tracking. (0.26.0)
+Sync your Kodi movie library into Tonkatsu Box over your local network. Movies are matched against TMDB, with watch status, ratings, and metadata tracking.
 
 ## What gets synced
 

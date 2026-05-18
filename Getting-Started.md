@@ -79,7 +79,7 @@ Don't want to set up API keys? Download ready-made collections with thousands of
 
 Available: 23 retro platforms, 25,000+ games. Plus movie and anime collections.
 
-## Keyboard shortcuts (desktop, since v0.23.0)
+## Keyboard shortcuts (desktop)
 
 On desktop (Windows, Linux) you can navigate the app entirely with keyboard:
 
@@ -104,7 +104,7 @@ On desktop (Windows, Linux) you can navigate the app entirely with keyboard:
 
 > 💡 Press **F1** on any screen to see a cheat sheet of all available shortcuts.
 
-## Gamepad support (since v0.23.0)
+## Gamepad support
 
 Tonkatsu Box supports gamepad navigation on Windows, Linux, and Android (great for handhelds like Odin 2 or Steam Deck).
 
