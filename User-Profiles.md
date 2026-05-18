@@ -8,8 +8,8 @@ Profiles let family members or friends use the same app installation without mix
 
 | Per profile | Shared |
 |------------|--------|
-| SQLite database (collections, items, canvas, tier lists) | App installation |
-| Image cache (covers, posters) | API keys |
+| Collections, items, canvas, tier lists | App installation |
+| Saved covers and posters | API keys |
 | Collection statistics | App language |
 
 ## Profile picker at startup
@@ -37,8 +37,8 @@ Tap the **+** card to create a new profile. Enter a name and pick a color.
 2. Tap any other profile in the list
 3. Confirm the restart
 
-On **desktop** (Windows/Linux) - the app restarts as a new process.
-On **Android** - the app reinitializes in place (no manual restart needed).
+On **desktop** (Windows/Linux), the app restarts.
+On **Android**, the app reloads in place; no manual restart needed.
 
 ## Editing a profile
 
@@ -58,27 +58,20 @@ On **Android** - the app reinitializes in place (no manual restart needed).
 ## Profile indicator
 
 A small colored circle with the first letter of your profile name appears in the navigation bar:
-* **Desktop** - below the app logo in the NavigationRail
-* **Mobile** - not shown (use Settings to check which profile is active)
+* **Desktop**, below the app logo in the side panel.
+* **Mobile**, not shown; check the active profile in Settings.
 
-## Migration from older versions
+## Update from an older version
 
-When you update from a version without profiles (before v0.23.0), your existing data is automatically migrated:
+When you update from a version without profiles, your existing data is moved automatically:
 
-1. A **default profile** is created using your author name from Settings
-2. Your existing database and image cache are moved into the default profile's folder
-3. No data is lost - everything works exactly as before
-
-## How it works (technical)
-
-* Profiles are stored in `profiles.json` in the app data directory
-* Each profile has its own subfolder under `profiles/{id}/`
-* The database file (`tonkatsu_box.db`) and image cache (`image_cache/`) live inside each profile's folder
-* Profile switching on Android uses `AppRestartScope` - a widget that recreates the entire `ProviderScope` with a fresh key, ensuring all providers (database, collections, tier lists) start clean
+1. A default profile is created using your author name from Settings.
+2. Your collections, items, and saved covers go into that default profile.
+3. Nothing is lost; everything keeps working as before.
 
 ## Tips
 
 * You can see how many collections and items each profile has on the Profiles screen
 * The profile picker only appears when there are 2+ profiles
-* If you want the picker back after disabling it, go to Settings → Profiles - it's handled from there
-* Profile colors are purely cosmetic - they appear on the avatar circle and the picker cards
+* To bring the picker back after you turned it off, go to Settings → Profiles.
+* Profile colors are cosmetic; they only appear on the avatar circle and the picker cards.
