@@ -4,17 +4,13 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 ## App profiles
 
-> Since v0.28.0 this block was renamed from «Profiles» to **«App profiles»** to distinguish it from the "Collection author" block below.
-
-**Current profile** - shows the name of the active profile. Tap to open the Profiles management screen where you can create, edit, delete, and switch between profiles. Each profile has its own isolated database and image cache.
+**Current profile** - shows the name of the active profile. Tap to open the Profiles screen where you can create, edit, delete, and switch profiles. Each profile keeps its own collections and saved covers.
 
 [[Learn more about User Profiles →|User-Profiles]]
 
 ## Collection author
 
-> Since v0.28.0 this block was renamed from «Profile» to **«Collection author»** for clarity.
-
-**Author name** - the name that appears as the author on collections you create and export. Other users will see this name when they import your collection.
+**Author name** - the name shown as the author on collections you create and export. Other users see this name when they import your collection.
 
 ## Appearance
 
@@ -45,16 +41,16 @@ The RA icon appears on games linked to RetroAchievements, showing achievement co
 
 ## Storage
 
-**Image Cache** - manage offline storage for cover images.
-* Toggle offline mode on/off
-* Choose cache folder (desktop only)
-* View cache size and image count
-* Clear cache
+**Saved covers** - manage offline storage for cover images.
+* Turn offline mode on or off.
+* Choose where covers are stored (desktop only).
+* See how much space they take and how many images you have.
+* Clear all saved covers.
 
-**Database** - manage the local SQLite database.
-* Export configuration - save all settings as a backup file
-* Import configuration - restore settings from a backup
-* Reset database - delete all data and start fresh (⚠️ irreversible)
+**App data** - manage the local data file.
+* Export configuration: save all settings as a backup file.
+* Import configuration: restore settings from a backup.
+* Reset data: delete all data and start fresh. ⚠️ This cannot be undone.
 
 ## Backup
 
@@ -72,13 +68,9 @@ The RA icon appears on games linked to RetroAchievements, showing achievement co
 
 **RetroAchievements** - import your retro game library with achievement progress, platform mapping, and IGDB matching. Requires IGDB API key and RetroAchievements username + API key. [[Learn more|RetroAchievements-Import]]
 
-> **Since v0.28.0** the Trakt, Steam, RetroAchievements, and Kodi tiles show their respective brand logos in the leading square instead of generic Material icons, so each integration is recognizable at a glance.
-
 ## Integrations
 
-**Kodi Sync** - two-way sync with Kodi media library. Imports watched status, ratings, and progress for movies, TV shows, and anime from your Kodi instance. Requires Kodi JSON-RPC endpoint (host, port, credentials). [[Learn more|Kodi-Sync]]
-
-> **Since v0.28.0** the whole Kodi screen is fully localized (Russian): «Подключение / Синхронизация / Отладка», Host/Port/Username/Password fields, all hints and statuses. Technical Raw JSON-RPC labels (Kodi API method names) stay in English because they match Kodi's API.
+**Kodi Sync** - sync with your Kodi media library. Reads watched status, ratings, and progress for movies, TV shows, and anime. You'll need the host, port, and login of your Kodi instance. [[Learn more|Kodi-Sync]]
 
 ## About
 
