@@ -41,7 +41,7 @@ Export your collections as `.xcollx` files (Collections → Export) and import t
 <details>
 <summary><b>Is my data safe?</b></summary>
 
-All data is stored locally in a SQLite database on your device. The app does not send your data anywhere. Export regularly as backup.
+All data is stored locally on your device. The app does not send your data anywhere. Export regularly as a backup.
 </details>
 
 <details>
@@ -55,13 +55,13 @@ All app data is stored in the Application Support directory:
 | Linux | `~/.local/share/tonkatsu_box/` |
 | Android | `/data/data/com.hacan359.tonkatsu_box/files/tonkatsu_box/` |
 
-**Full backup:** copy the entire `tonkatsu_box` folder. This includes the database (`tonkatsu_box.db`) and cached images.
+**Full copy:** copy the entire `tonkatsu_box` folder. This includes the data file (`tonkatsu_box.db`) and saved images.
 
-**Database only:** copy just `tonkatsu_box.db` - this contains all your collections, items, ratings, canvas layouts, and settings.
+**Data only:** copy just `tonkatsu_box.db`. It holds all your collections, items, ratings, canvas layouts, and settings.
 
-To restore, replace the folder or database file and restart the app.
+To restore, replace the folder or the data file and restart the app.
 
-> **Note:** API keys are stored separately in system settings (SharedPreferences / Windows Registry), not in this folder. They will need to be re-entered after a clean install.
+> **Note:** API keys are stored separately in system settings, not in this folder. After a clean install you'll need to enter them again.
 </details>
 
 <details>
@@ -146,7 +146,7 @@ If no gallery appears, the game's platform may not be supported or the title did
 <details>
 <summary><b>Мои данные в безопасности?</b></summary>
 
-Все данные хранятся локально в SQLite на вашем устройстве. Приложение не отправляет данные куда-либо. Регулярно экспортируйте как резервную копию.
+Все данные хранятся локально на вашем устройстве. Приложение не отправляет данные куда-либо. Регулярно делайте резервную копию через экспорт.
 </details>
 
 <details>
@@ -160,13 +160,13 @@ If no gallery appears, the game's platform may not be supported or the title did
 | Linux | `~/.local/share/tonkatsu_box/` |
 | Android | `/data/data/com.hacan359.tonkatsu_box/files/tonkatsu_box/` |
 
-**Полный бэкап:** скопируйте всю папку `tonkatsu_box`. В ней находится база данных (`tonkatsu_box.db`) и кэшированные изображения.
+**Полная копия:** скопируйте всю папку `tonkatsu_box`. В ней лежит файл данных (`tonkatsu_box.db`) и сохранённые обложки.
 
-**Только база данных:** скопируйте файл `tonkatsu_box.db` - в нём хранятся все коллекции, элементы, оценки, раскладки Canvas и настройки.
+**Только данные:** скопируйте файл `tonkatsu_box.db`. В нём все коллекции, тайтлы, оценки, раскладки Canvas и настройки.
 
-Для восстановления замените папку или файл базы данных и перезапустите приложение.
+Чтобы восстановить, замените папку или файл и перезапустите приложение.
 
-> **Примечание:** API ключи хранятся отдельно в системных настройках (SharedPreferences / реестр Windows), а не в этой папке. После чистой установки их нужно будет ввести заново.
+> **Примечание:** API ключи хранятся отдельно в системных настройках, не в этой папке. После чистой установки их нужно ввести заново.
 </details>
 
 <details>
