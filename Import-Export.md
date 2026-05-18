@@ -61,7 +61,7 @@ When importing into an **existing collection**, duplicates are updated (author c
 
 1. Collection is created (or selected)
 2. Items are added with their statuses and ratings
-3. Cover images are extracted and cached
+3. Cover images are extracted and saved locally
 4. Canvas layout is restored (if present)
 5. If media data is not embedded - it's fetched from the API
 

@@ -84,7 +84,7 @@ Filters are chip rows above the results. Most are multi-select popovers - tap to
 2. A detail sheet opens with description, rating, genres, and year
 3. Tap **Add to Collection**
 4. Select a collection (or create a new one)
-5. The item is added and cached locally
+5. The item is added and saved locally
 
 <img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/c8300d79-c157-4493-b51f-8fe57d4b069c" />
 

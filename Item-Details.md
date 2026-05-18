@@ -87,7 +87,7 @@ Available media types depend on what's in the ScreenScraper database for that ga
 
 Tap any thumbnail to open a fullscreen viewer with swipe / arrow-key navigation, pinch-to-zoom, and an Escape-to-close shortcut.
 
-Results are cached for 30 days on disk, so re-opening the same game makes no network call. Requires a free ScreenScraper account - see [[API Keys Setup#screenscraper--for-extended-game-media-optional|API Keys Setup]].
+Results are saved on disk for 30 days, so opening the same game again doesn't hit the network. Requires a free ScreenScraper account - see [[API Keys Setup#screenscraper--for-extended-game-media-optional|API Keys Setup]].
 
 ## RetroAchievements tracker (games only)
 
@@ -100,7 +100,7 @@ For games imported from RetroAchievements, a dedicated tracker section appears s
 * **Up Next** - next 3 locked achievements (sorted by display order), with "MISSABLE" warnings where applicable
 * **View All** - expand to see the full achievement list
 
-Achievement details load automatically (lazy loading) the first time you open a game card, and are cached for fast subsequent access. Use the **Refresh** button to fetch the latest data from RetroAchievements.
+Achievement details load the first time you open a game card and are saved locally for faster reopening. Use the **Refresh** button to pull the latest data from RetroAchievements.
 
 On wide screens (600px+), the tracker section and comments are shown side by side for better use of space.
 
@@ -129,7 +129,7 @@ If enabled in Settings, a recommendations section appears at the bottom with sim
 
 ## Rename
 
-You can give an item a custom display name without touching the cached API title. Open the overflow menu (⋮) on the detail screen and pick **Rename**. A dialog opens with the current name pre-filled and the original cached title shown below as a reference.
+You can give an item a custom display name without touching the original title from the database. Open the overflow menu (⋮) on the detail screen and pick **Rename**. A dialog opens with the current name pre-filled and the original title shown below as a reference.
 
 Useful when you want "Final Fantasy VII Remake Intergrade" to show up as "FF7R" in one collection while another collection keeps the full title.
 
@@ -138,7 +138,7 @@ Useful when you want "Final Fantasy VII Remake Intergrade" to show up as "FF7R" 
 * **Reset to original** - press the **Reset to original** button in the dialog to drop the custom name and fall back to the API title.
 * **Custom items** - the Rename action is hidden; custom items already have a full Edit dialog where you change the title directly.
 * **Canvas / Board** - the card title on the collection board and the per-item canvas inherit the rename automatically.
-* **Mood grids** - show the original cached title; cells reference media by external id only, with no link to a specific collection item.
+* **Mood grids** - show the original title from the database, since cells point to a title directly and not to a particular collection entry.
 * **Export / Import** - the rename is included in `.xcollx` only when "Include user data" is enabled.
 
 ## Refresh from source (since v0.30.0)

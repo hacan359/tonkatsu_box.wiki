@@ -127,7 +127,7 @@ When you open a game card with RA data, the following dates are automatically sy
 * **Last Activity** - date of the most recent earned achievement
 * **Completed** - award date (if beaten/mastered)
 
-This happens both on first open (lazy load) and when pressing Refresh.
+This happens both on the first open and when you press Refresh.
 
 ## Duplicate handling
 

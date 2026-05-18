@@ -1,6 +1,6 @@
 # User Profiles
 
-Multiple users can share one device - each profile has its own collections, settings, and image cache.
+Multiple users can share one device - each profile has its own collections, settings, and saved covers.
 
 ## Overview
 
@@ -53,7 +53,7 @@ On **Android**, the app reloads in place; no manual restart needed.
 2. Tap **Delete profile** (only available when you have 2+ profiles)
 3. Confirm deletion
 
-> ⚠️ Deleting a profile removes all its data - collections, items, and cached images. This cannot be undone.
+> ⚠️ Deleting a profile removes all its data: collections, items, and saved covers. This cannot be undone.
 
 ## Profile indicator
 
