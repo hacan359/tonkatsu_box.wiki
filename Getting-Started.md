@@ -66,7 +66,7 @@ You can use most of the app without setting up any API keys:
 * ✅ Export and share collections
 * ✅ Search visual novels (VNDB - no key needed)
 
-API keys unlock **search** for games (IGDB) and movies/TV shows (TMDB). [[Set up API keys|API Keys Setup]]
+API keys are needed to **search** for games (IGDB) and movies or TV shows (TMDB). [[Set up API keys|API Keys Setup]]
 
 ## Quick start with pre-made collections
 

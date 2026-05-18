@@ -1,8 +1,6 @@
 # Browse Online Collections
 
-Browse and download pre-made collections directly from the app. No need to search for files manually - everything is available in one screen.
-
-> Requires Tonkatsu Box v0.25+
+Browse and download pre-made collections directly from the app. No need to search for files manually; everything is available in one screen.
 
 ## How to use
 
