@@ -33,31 +33,28 @@ The picker supports searching by name and filtering by a specific collection - *
 
 ## Resizing on the fly
 
-A compact stepper toolbar above the grid shows the current size and lets you adjust rows and columns one step at a time. Growing adds empty cells in the new positions. Shrinking shows a confirmation - cells outside the new bounds are deleted.
+A small toolbar above the grid shows the current size and lets you change the number of rows and columns one step at a time. Adding rows or columns creates empty cells. Removing them asks for confirmation; cells outside the new bounds are deleted.
 
-Cell content is preserved at its `(row, col)` coordinates across resizes, even when the column count changes.
+Existing cells keep their position when the grid grows.
 
 ## Export as image
 
-The **Export as image** FAB action renders the grid off-screen as PNG with a `made by Tonkatsu Box` watermark and saves through your system's file picker:
+The **Export as image** button saves the grid as a PNG with a `made by Tonkatsu Box` watermark. The system Save dialog opens so you can pick where to put it.
 
-* **Desktop** - native Save dialog. If you remove `.png` from the file name, the extension is appended automatically.
-* **Android / iOS** - system Storage Access Framework picker; pick any folder, including Files / Drive / Photos shortcuts.
+* **Desktop**: the standard Save dialog. If you remove `.png` from the file name, the extension is added automatically.
+* **Android / iOS**: the system file picker; you can pick any folder, including Files, Drive or Photos.
 
-## Cell rendering when an item is missing
+## When an item is missing
 
-Cells hold a denormalised reference `(mediaType, externalId, platformId)` - there's no foreign key to a collection item. Consequences:
-
-* If you remove the item from every collection, the cell **still renders**, drawing the cover and title from the local cache.
-* If you wipe the database cache too, the cell shows a placeholder with the media-type icon and the label until you next look the item up - the cache repopulates and the cover comes back.
+A cell remembers what title is in it independently of your collections. If you remove that title from every collection, the cell still shows its cover and name. If even the saved cover is gone, you'll see a placeholder with the media type icon and the label until you look up that title again.
 
 ## Backups
 
-Full app backups (Settings → Database → Backup) now include `mood_grids.json` alongside collections, wishlist, and tracker data. The backup format version was bumped to **v2**, but v1 archives still restore - they simply have no mood grids.
+Mood grids are included in full app backups (Settings → Database → Backup) alongside collections, wishlist, and tracker data. Older backups without mood grids still restore; they just won't add any grids.
 
 ## Tips
 
 * The Mood Grid card on the Tier Lists listing carries a `Mood Grid` badge and shows the current size.
 * The same media can be placed in multiple cells - no uniqueness constraint.
 * Long-press / right-click any Mood Grid card in the listing to **Rename** or **Delete** it.
-* PNG export works at 2× pixel ratio - covers stay crisp when shared.
+* PNG export uses a high-resolution render so covers stay sharp when shared.
