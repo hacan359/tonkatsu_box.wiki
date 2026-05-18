@@ -88,8 +88,8 @@ The app ships with built-in **developer credentials** so the integration works o
 
 ### Notes
 
-- Free members get 20,000 requests/day and one parallel thread - more than enough for normal browsing. Results are cached for 30 days, so re-opening the same game makes no network call.
-- Game not found is also cached so the app doesn't keep retrying.
+- Free members get 20,000 requests per day, more than enough for normal browsing. Results are saved on disk for 30 days, so opening the same game again does not hit the network.
+- If a game is not found, that result is also saved so the app does not keep retrying.
 - If you see nothing on a game's detail screen, the platform may not be in the [supported list](https://github.com/hacan359/tonkatsu_box/blob/main/lib/shared/constants/screenscraper_systemes.dart), or the game name doesn't match any ScreenScraper entry.
 
 ## No key needed
