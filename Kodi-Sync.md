@@ -18,7 +18,7 @@ Sync your Kodi movie library into Tonkatsu Box over your local network. Movies a
 
 ## Requirements
 
-* **Kodi with HTTP JSON-RPC enabled** - must be on the same local network
+* **Kodi with remote control enabled over the network**. Both devices must be on the same Wi-Fi or LAN.
 * **TMDB API key** - needed to match movies. [[Set up TMDB|API-Keys-Setup]]
 
 ## How to set up Kodi
@@ -58,20 +58,20 @@ You need the local IP of the device running Kodi. Both devices (Kodi and Tonkats
    * **Create new collection** - creates a new collection for Kodi movies
    * **Use existing collection** - select from dropdown
 7. Configure sync options:
-   * **Sync interval** - how often to poll Kodi for changes
+   * **Sync interval**, how often the app checks Kodi for changes
    * **Sub-collections** - toggle to create sub-collections from Kodi movie sets
    * **Import ratings** - toggle to sync Kodi ratings (1-10 scale)
 8. Enable the **sync toggle** to start syncing
 
 ## How syncing works
 
-Kodi Sync runs as a background service that periodically polls the Kodi VideoLibrary via JSON-RPC:
+Tonkatsu Box checks your Kodi library at the chosen interval:
 
-1. The service fetches all movies from Kodi's VideoLibrary
-2. Each movie is matched to TMDB using the TMDB ID embedded in Kodi's metadata
-3. If no TMDB ID is found, the app falls back to matching by IMDB ID
-4. Matched movies are added to the target collection
-5. Watch status, ratings, last played dates, and comments are synced
+1. Reads the movie list from Kodi.
+2. Matches each movie to TMDB by the TMDB ID stored in Kodi.
+3. Falls back to IMDB ID if there's no TMDB ID.
+4. Adds matched movies to the chosen collection.
+5. Updates watch status, ratings, last played dates, and comments.
 
 ## First sync vs. subsequent syncs
 

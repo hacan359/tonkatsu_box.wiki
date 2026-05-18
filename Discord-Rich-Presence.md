@@ -6,8 +6,8 @@ Show what you're currently viewing in your Discord status. Desktop only (Windows
 
 Discord Rich Presence works in two modes:
 
-1. **Collection mode** (default) - shows the item you're currently viewing in the app
-2. **RetroAchievements sync** - streams your live RA activity to Discord (game name, in-game status, achievement progress)
+1. **Collection mode** (default). Shows the item you're currently viewing in the app.
+2. **RetroAchievements sync**. Streams your RA activity to Discord: game name, in-game status, achievement progress.
 
 ## Collection mode
 
@@ -58,7 +58,7 @@ Visual Novel (2009)
 
 ## RetroAchievements sync mode
 
-When enabled, the app polls your RetroAchievements profile every 30 seconds and shows your live emulator activity in Discord:
+When enabled, the app checks your RetroAchievements profile every 30 seconds and shows your emulator activity in Discord:
 
 ```
 Kingdom Hearts (PlayStation 2)
@@ -72,15 +72,15 @@ World: Agrabah | Sora • Donald • Goofy | Dalmatians 48/99 | Normal · 12/67
 
 When the emulator is not running, the Discord status is cleared automatically.
 
-When RA sync is active, opening item cards in the app does **not** override the Discord status - RA always takes priority.
+When RA sync is active, opening item cards in the app does **not** override the Discord status. RA always takes priority.
 
 ### How to enable RA sync
 
-1. Set up your RetroAchievements credentials in **Settings > API Keys**
+1. Add your RetroAchievements credentials in **Settings > API Keys**
 2. Enable **Discord Rich Presence** in **Settings > Appearance**
-3. A new toggle **Sync RetroAchievements** appears below - enable it
+3. A new toggle **Sync RetroAchievements** appears below. Turn it on.
 
-The RA sync toggle only appears when Discord Rich Presence is on **and** RA credentials are configured.
+The toggle only appears when Discord Rich Presence is on and RA credentials are set.
 
 ## How to enable
 
@@ -93,7 +93,7 @@ The toggle is only visible on desktop platforms. On Android it is hidden.
 ## How it works
 
 - **Collection mode**: status appears when you open an item detail card, clears when you leave
-- **RA sync mode**: status updates every 30 seconds via RA API polling
+- **RA sync mode**: status updates every 30 seconds by checking your RA profile
 - If Discord is not running, nothing happens - no errors
 - If Discord starts after the app, it reconnects automatically
 - Same item / same RA status won't send duplicate updates
@@ -114,16 +114,16 @@ Games without RA link show no small icon.
 
 When Discord Rich Presence is enabled, a small Discord icon appears in the top bar (desktop only), between the search field and the settings gear.
 
-- **Colored** (Discord blurple) - connected to Discord IPC
-- **Gray** - disconnected (Discord may not be running)
-- **Click** to toggle: disconnect from Discord or reconnect
-- **Hover** for a tooltip showing status and whether RA sync is active
+- **Colored** (Discord blurple). Connected.
+- **Gray**. Not connected, Discord may not be running.
+- **Click** disconnects or reconnects.
+- **Hover** shows a tooltip with the current state and whether RA sync is on.
 
-This lets you see at a glance if Discord RPC is connected and quickly disconnect/reconnect without opening Settings.
+Handy for seeing at a glance if Discord is connected and switching it on or off without opening Settings.
 
 ## Requirements
 
-- Discord desktop app must be running on the same computer
-- Works via local IPC pipe - no internet needed for the connection itself
-- No Discord account setup required in the app - it uses the locally running Discord client
-- **RA sync mode** additionally requires RetroAchievements credentials configured in Settings
+- Discord must be running on the same computer.
+- The app connects to Discord locally; no internet needed for that.
+- You don't sign into Discord inside the app; it uses the already-running client.
+- RA sync mode also needs RetroAchievements credentials saved in Settings.
