@@ -14,7 +14,7 @@ At the top - the cover image, title, and key information:
 
 * **Rating** - API score (from IGDB/TMDB) and your personal rating (1-10)
 * **Year** - release year
-* **Genres** - from the database
+* **Genres** - from the database (anime and manga show tags here instead)
 * **Description** - summary/overview
 * For games: **platforms**
 * For TV shows: **seasons and episodes count**
@@ -33,6 +33,10 @@ Time Spent is included in `.xcollx` exports when "Include user data" is enabled.
 ## Tag
 
 If the collection has tags, a tag chip appears in the header next to the source badge and media type. Tap it to assign or change the tag. See [[Collections|Collections]] for more about tags.
+
+## Releases bell
+
+A bell icon sits in the top bar. For a TV show or anime it follows the show, so new episodes appear on the Releases calendar. For anything else it opens a dialog to add your own date with an optional weekly or monthly repeat. See [[Releases & Calendar|Releases-Calendar]] for the full picture.
 
 ## Status
 

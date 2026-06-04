@@ -1,6 +1,6 @@
 # Search
 
-The Search screen lets you find games, movies, TV shows, anime, and visual novels across multiple databases.
+The Search screen lets you find games, movies, TV shows, anime, visual novels, and manga across multiple databases.
 
 ## Overview
 
@@ -22,6 +22,7 @@ Sources in the dropdown are grouped with section headers and dividers:
 * **TMDB** - Movies, TV Shows, Anime
 * **IGDB** - Games
 * **AniList** - Anime, Manga
+* **MangaBaka** - Manga, manhwa, manhua, light novels
 * **VNDB** - Visual Novels
 
 This makes it easy to find the right source when the list grows.
@@ -35,7 +36,8 @@ This makes it easy to find the right source when the list grows.
 | Anime | Animated movies & series from TMDB | TMDB key (or built-in) |
 | Games | Games from IGDB (250K+ titles, 220 platforms) | IGDB key |
 | Anime | Japanese anime from AniList (episodes, studios, seasons, format) | No |
-| Manga | Manga from AniList | No |
+| Manga (AniList) | Manga from AniList | No |
+| Manga (MangaBaka) | Manga, manhwa, manhua, and light novels from MangaBaka | No |
 | Visual Novels | Visual novels from VNDB | No |
 
 To browse: select a source, leave the search field empty, apply filters and sort.
@@ -73,6 +75,16 @@ Filters are chip rows above the results. Most are multi-select popovers - tap to
 * **Format** - Manga / Novel / One-shot (AniList's own `MediaFormat` enum; manhwa/manhua are tracked separately by country of origin and aren't exposed as format values)
 * **Status** - Publishing / Finished / Not yet published / Cancelled / Hiatus
 * **Year** - filters by publication start date
+
+### Manga (MangaBaka)
+
+MangaBaka is an open catalog of manga, manhwa, manhua, and light novels. No anime here. All its filters are single-pick dropdowns:
+
+* **Type** - manga, manhwa, manhua, light novel, and so on
+* **Genre** - picked from a fixed list
+* **Tag** - the full tag list (around 2,700 entries) loads the first time you open the picker. There's a Refresh button right inside it if you want the latest catalog
+* **Status** - the title's release status
+* **Content rating** - Safe / Suggestive / Explicit
 
 ### Visual Novels (VNDB)
 

@@ -2,11 +2,19 @@
 
 ## Установка
 
-1. Скачайте последнюю версию для вашей платформы: [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
-   * **Windows**: установщик `.msix` или портативный `.zip`
-   * **Linux**: `.AppImage` или `.deb`
+1. Скачайте последнюю сборку для вашей платформы: [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
+   * **Windows**: портативный `.zip`. Распакуйте в любую папку и запустите `.exe`, установщик не нужен
+   * **Linux**: `.tar.gz` (экспериментально). Распакуйте и запустите файл
    * **Android**: `.apk`
 2. Установите и запустите приложение
+
+### Android: три способа установки
+
+Сборки для Windows и Linux просто скачиваются. На Android есть выбор:
+
+* **APK напрямую** - скачайте `.apk` из Releases и откройте. В первый раз Android попросит разрешить установку из браузера или файлового менеджера. Разрешите один раз.
+* **RuStore** - установите из [RuStore](https://www.rustore.ru/catalog/app/com.hacan359.tonkatsubox). Обновления приходят через магазин, как у любого другого приложения.
+* **Obtainium** - если хотите обновления прямо с GitHub без магазина, используйте [Obtainium](https://github.com/ImranR98/Obtainium). Нажмите **Add App**, вставьте `https://github.com/hacan359/tonkatsu_box` в поле источника и нажмите **Add**. Obtainium следит за Releases и ставит каждую новую версию сам. Android всё равно покажет окно установки для подтверждения, так что полностью тихого обновления без root нет.
 
 ## Мастер настройки
 

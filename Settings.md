@@ -24,18 +24,9 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Rich collection view** - personalize collections with a cover image and description instead of the default cover mosaic. When enabled, collection cards and the collection screen switch to a hero-banner layout. Cover and description are edited from each collection's long-press / right-click **Rename** dialog (the Rename dialog now also handles description and cover). [[Details →|Collections#personalized-view-since-v0280]]
 
-**Discord Rich Presence** (desktop only) - show the currently viewed collection item in your Discord status. When enabled, opening an item detail card displays the activity in Discord:
-
-* **Games**: "Playing Final Fantasy VII" - platform, year, and RetroAchievements progress (if linked)
-* **Anime/TV**: "Watching Attack on Titan" - episode progress
-* **Movies**: "Watching Inception" - runtime, year
-* **Manga/VN**: "Reading One Piece" - chapter progress
-
-The RA icon appears on games linked to RetroAchievements, showing achievement count and award status (Beaten/Mastered). Status clears when you leave the detail screen. Requires Discord desktop app to be running.
-
 ## Data Sources
 
-**API Keys** - configure connections to external databases (IGDB, TMDB, SteamGridDB). Shows how many keys are active. Tap to open the full credentials screen.
+**API Keys** - configure connections to external databases (IGDB, TMDB, SteamGridDB, ScreenScraper). Shows how many keys are active. Tap to open the full credentials screen.
 
 [[Detailed API Keys guide|API Keys Setup]]
 
@@ -70,7 +61,16 @@ The RA icon appears on games linked to RetroAchievements, showing achievement co
 
 ## Integrations
 
-**Kodi Sync** - sync with your Kodi media library. Reads watched status, ratings, and progress for movies, TV shows, and anime. You'll need the host, port, and login of your Kodi instance. [[Learn more|Kodi-Sync]]
+**Kodi Sync** - sync with your Kodi media library. Reads watched status and ratings for your movies and mirrors them onto matching items in your collections. You'll need the host, port, and login of your Kodi instance. [[Learn more|Kodi-Sync]]
+
+**Discord Rich Presence** (desktop only) - show the currently viewed collection item in your Discord status. When enabled, opening an item detail card displays the activity in Discord:
+
+* **Games**: "Playing Final Fantasy VII" - platform, year, and RetroAchievements progress (if linked)
+* **Anime/TV**: "Watching Attack on Titan" - episode progress
+* **Movies**: "Watching Inception" - runtime, year
+* **Manga/VN**: "Reading One Piece" - chapter progress
+
+The RA icon appears on games linked to RetroAchievements, showing achievement count and award status (Beaten/Mastered). Status clears when you leave the detail screen. Requires Discord desktop app to be running.
 
 ## About
 

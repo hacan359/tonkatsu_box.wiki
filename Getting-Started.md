@@ -2,11 +2,19 @@
 
 ## Installation
 
-1. Download the latest release for your platform from [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
-   * **Windows**: `.msix` installer or portable `.zip`
-   * **Linux**: `.AppImage` or `.deb`
+1. Grab the latest build for your platform from [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
+   * **Windows**: portable `.zip`. Unpack it anywhere and run the `.exe`, no installer needed
+   * **Linux**: `.tar.gz` (experimental). Unpack and run the binary
    * **Android**: `.apk`
 2. Install and launch the app
+
+### Android: three ways to install
+
+The Windows and Linux builds are simple downloads. On Android you have a choice:
+
+* **Direct APK** - download the `.apk` from Releases and open it. The first time, Android asks you to allow installs from your browser or file manager. Allow it once.
+* **RuStore** - install from [RuStore](https://www.rustore.ru/catalog/app/com.hacan359.tonkatsubox). Updates arrive through the store, same as any other app.
+* **Obtainium** - if you want updates straight from GitHub without a store, use [Obtainium](https://github.com/ImranR98/Obtainium). Tap **Add App**, paste `https://github.com/hacan359/tonkatsu_box` into the source field, and tap **Add**. Obtainium watches Releases and installs each new version for you. Android still shows its install prompt to confirm, so there's no fully silent update without root.
 
 ## Welcome Wizard
 

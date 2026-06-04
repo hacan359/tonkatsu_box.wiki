@@ -92,9 +92,15 @@ Your custom template is saved between sessions.
 
 Back up everything in one click: **Settings → Backup → Backup All Data**. The backup `.zip` includes:
 
-* All collections (full export with user data, canvas, images, tier lists)
+* All collections, with your ratings, statuses, notes, canvas boards, and saved covers
+* Tier lists and mood grids
 * Wishlist items
+* Episode watch progress for TV shows and anime
+* Your releases follow list and calendar entries
+* RetroAchievements and Steam tracker progress
 * App settings
+
+Older backups made before some of these were added still restore fine; they simply won't bring in the parts they never had.
 
 To restore: **Settings → Backup → Restore from Backup** → select the `.zip` file. A confirmation dialog shows a manifest preview (collection count, item count, wishlist count) with checkboxes for restoring wishlist and settings. Collections are always created as new (no merge). Wishlist entries are deduplicated by text.
 

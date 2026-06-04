@@ -142,8 +142,11 @@ Select multiple items and act on them in one go - works in every view (Grid, Lis
 * **Move** selected items to another collection
 * **Copy** selected items to another collection
 * **Change status** for the whole selection (Not Started / Playing / Completed / Dropped / Planned - labels adapt to media type)
+* **Export as PNG** - render the selected covers into one poster image to save or share
 * **Remove** selected items from the collection (with confirmation showing the count)
 * **Move to top / Move to bottom** - visible only when the collection is set to manual (custom) sort; the selected group keeps its relative order in the new position
+
+When more items are visible than you've selected, a **Select all visible** link appears next to the count, picking every item the current filters show.
 
 Press the **×** button on the left side of the bar to clear selection.
 

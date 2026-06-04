@@ -17,7 +17,7 @@ A Mood Grid is the second board type inside the **Tier Lists** section, alongsid
 3. Pick a name (default: `About Me: Tonkatsu Box`).
 4. Choose a preset:
    * **About Me: Tonkatsu Box** - 1×5 board with five labels: *Favorite Game*, *Favorite Movie*, *Favorite TV Show*, *Favorite Anime*, *Favorite Manga*.
-   * **Blank** - empty grid; pick **Rows** and **Columns** with the steppers.
+   * **Blank** - empty grid; pick **Rows** and **Columns** with the steppers (1 to 10 each).
 5. Tap **Create**. The detail screen opens and you can start filling cells.
 
 ## Filling cells
@@ -36,6 +36,19 @@ The picker supports searching by name and filtering by a specific collection - *
 A small toolbar above the grid shows the current size and lets you change the number of rows and columns one step at a time. Adding rows or columns creates empty cells. Removing them asks for confirmation; cells outside the new bounds are deleted.
 
 Existing cells keep their position when the grid grows.
+
+## Row captions
+
+You can show a caption next to every item, in a column to the right of the grid. Open the caption template editor, write a line once, and it applies to every cell. Build the line from tokens that the app fills in per item:
+
+* `{{name}}` - the title
+* `{{year}}` - release year
+* `{{genre}}` - genre
+* `{{rating}}` - your rating
+
+The editor has a chip for each token so you can insert them without typing the braces. The default template is `{{name}}`. Leave the field empty to hide the caption column. Captions show both on screen and in the exported image.
+
+> Set the template to `{{name}} ({{year}})` for a clean "title and year" label down the side, or `{{name}} - {{rating}}` to put your score next to each pick.
 
 ## Export as image
 

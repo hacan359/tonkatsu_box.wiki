@@ -99,8 +99,11 @@ These sources work without any API key:
 | Source | What it provides |
 |--------|-----------------|
 | **VNDB** | Visual novels - search, browse by tags, ratings |
-| **AniList** | Manga - search, browse by genre/format, reading progress |
+| **AniList** | Anime and manga - search, browse by genre/format, progress |
+| **MangaBaka** | Manga, manhwa, manhua, light novels - search and browse |
 | **Pre-made collections** | .xcollx files with full libraries - fully offline |
+
+> The **Steam** and **RetroAchievements** importers also need keys, but you enter those on their own import screens, not here. See [[Steam Import]] and [[RetroAchievements Import]].
 
 ## Summary
 

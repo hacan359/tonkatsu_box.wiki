@@ -1,6 +1,6 @@
 # Tier Lists
 
-Rank items from your collections into customizable tiers - S, A, B, C, D or any labels you choose. Export as a PNG image to share.
+Rank items from your collections into customizable tiers - S, A, B, C or any labels you choose. Export as a PNG image to share.
 
 ## Overview
 
@@ -24,7 +24,7 @@ You can also create a tier list directly from a collection: open the collection 
 
 ## How tiers work
 
-Each tier list starts with default tiers: **S, A, B, C, D**. All items begin in the **Unranked** pool at the bottom.
+Each tier list starts with default tiers: **S, A, B, C**. All items begin in the **Unranked** pool at the bottom.
 
 * **Drag an item** from Unranked into a tier to rank it
 * **Drag between tiers** to move items up or down
@@ -41,7 +41,7 @@ Tap the **+** button in the top bar to add a new tier. On desktop you can also p
 Tap a tier label to access options:
 
 * **Rename** - change the tier label (e.g. "S" → "Masterpiece")
-* **Change color** - pick from 12 preset colors
+* **Change color** - pick from 22 preset colors, or set your own with the HSL sliders
 * **Delete tier** - remove the tier (items return to Unranked)
 
 ![edit-tier-list-line](https://github.com/user-attachments/assets/96ff8fb2-2189-4ed2-a2fe-3c0954e81d4c)

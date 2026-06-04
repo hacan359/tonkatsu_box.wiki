@@ -28,23 +28,23 @@ Tap the **T** button → type your note → place it on the board. Use for label
 
 Tap the **Image** button → select an image from your device → place it on the board.
 
-### SteamGridDB artwork (games only)
+### SteamGridDB artwork
 
-If you have a SteamGridDB API key set up:
-
-1. Tap the **artwork** button on a game card
-2. Browse high-quality game art (grids, heroes, logos, icons)
-3. Select → it's added to your board
+If you have a SteamGridDB API key set up, tap the **image search** button in the canvas toolbar to open the artwork panel. Browse game art (grids, heroes, logos, icons) and tap a piece to drop it on the board.
 
 <!-- ![SteamGridDB artwork](screenshot) -->
+
+> On Windows there's also a **VGMaps browser** button in the same toolbar for game maps. It needs WebView2 and isn't available on Linux or Android.
 
 ## Connections
 
 Draw lines between items to show relationships:
 
-1. Long-press an item to enter connection mode
-2. Drag to another item
+1. Right-click (desktop) or long-press (mobile) an item and choose **Connect**
+2. Tap the item you want to link it to
 3. A connection line appears between them
+
+Right-click or long-press a connection line to edit or delete it.
 
 Great for: franchise timelines, "if you liked X try Y", thematic groupings.
 

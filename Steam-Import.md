@@ -8,7 +8,7 @@ Import your Steam game library into Tonkatsu Box. Games are matched against the 
 |------------|-------------|
 | Owned games | Games matched to IGDB |
 | Playtime | Saved as user comment ("Steam: 2.1h") |
-| Last played date | Saved as Started date |
+| Last played date | Saved as Last activity date |
 | Games with playtime > 0 | Status "In Progress" |
 | Unplayed games | Status "Not Started" |
 | Unmatched games | Added to Wishlist |
@@ -63,7 +63,7 @@ When importing into an existing collection:
 
 * Games already in the collection are **updated** (not skipped):
   * Playtime comment is refreshed with the latest data
-  * Started date is updated from Steam's "last played"
+  * Last activity date is updated from Steam's "last played"
   * Status is upgraded only from Not Started → In Progress (never downgrades Completed or Dropped)
 * Wishlist entries are deduplicated - existing unresolved items with the same name are not duplicated
 

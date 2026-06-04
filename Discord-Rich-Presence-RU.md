@@ -77,7 +77,7 @@ World: Agrabah | Sora • Donald • Goofy | Dalmatians 48/99 | Normal · 12/67
 ### Как включить синхронизацию RA
 
 1. Укажите данные RetroAchievements в **Настройки > API ключи**
-2. Включите **Discord Rich Presence** в **Настройки > Внешний вид**
+2. Включите **Discord Rich Presence** в **Настройки > Интеграции**
 3. Появится новый переключатель **Синхронизация RetroAchievements**, включите его
 
 Переключатель появляется только когда Discord Rich Presence включён, а данные RA указаны.
@@ -85,7 +85,7 @@ World: Agrabah | Sora • Donald • Goofy | Dalmatians 48/99 | Normal · 12/67
 ## Как включить
 
 1. Откройте **Настройки**
-2. Прокрутите до раздела **Внешний вид**
+2. Прокрутите до раздела **Интеграции**
 3. Включите **Discord Rich Presence**
 
 Переключатель виден только на десктопе. На Android он скрыт.

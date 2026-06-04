@@ -85,7 +85,7 @@ The toggle only appears when Discord Rich Presence is on and RA credentials are 
 ## How to enable
 
 1. Open **Settings**
-2. Scroll to **Appearance** section
+2. Scroll to the **Integrations** section
 3. Toggle **Discord Rich Presence** on
 
 The toggle is only visible on desktop platforms. On Android it is hidden.
