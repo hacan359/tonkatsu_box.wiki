@@ -21,6 +21,7 @@ At the top - the cover image, title, and key information:
 * For movies: **runtime**
 * For manga: **chapters and volumes**
 * For visual novels: **length, developers, platforms**
+* For books: **page count, author, publisher**
 
 ## Time Spent
 
@@ -124,6 +125,15 @@ For TV shows and anime series, an episode tracker appears:
 For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes.
 
 [[More about episode tracking →|Collections]]
+
+## Reading progress (books)
+
+For books, the detail screen tracks how far you've read by page. Enter the page you're on under **Reading Progress** and a bar fills against the total page count, with a **Mark as completed** shortcut. Setting progress nudges the status along, the same way watched episodes do for a show.
+
+Books from **Fantlab** add two extras:
+
+* **Choose edition** - a Fantlab work often has many editions, each with its own cover, year, page count, ISBN, language, and publisher. Pick one and those details, including that cover, are saved onto the book.
+* **Similar books** - a row of related titles at the bottom of the page. Tap one to open it or add it to a collection. Only Fantlab books have this, since it's the one book source with a similar-titles feed.
 
 ## Recommendations (movies & TV shows)
 

@@ -1,6 +1,6 @@
 # Tonkatsu Box
 
-Free, open-source collection manager for games, movies, TV shows, anime, visual novels, and manga.
+Free, open-source collection manager for games, movies, TV shows, anime, visual novels, manga, and books.
 
 ![01-main-all](https://github.com/user-attachments/assets/ac59f668-f88e-4f4a-9772-efb0086e658c)
 
@@ -15,6 +15,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 📝 [[Wishlist]]
 * 🔔 [[Releases & Calendar|Releases-Calendar]]
 * 📥 [[Import Export]]
+* 💾 [[Data, Sync & Backup|Data-Sync-Backup]]
 * 🌐 [[Browse Collections]]
 * 📺 [[Trakt Import]]
 * 🎮 [[Steam Import]]
@@ -41,6 +42,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 📝 [[Список желаний|Wishlist-RU]]
 * 🔔 [[Релизы и календарь|Releases-Calendar-RU]]
 * 📥 [[Импорт / Экспорт|Import-Export-RU]]
+* 💾 [[Данные, синхронизация и копии|Data-Sync-Backup-RU]]
 * 🌐 [[Каталог коллекций|Browse-Collections-RU]]
 * 📺 [[Импорт из Trakt|Trakt-Import-RU]]
 * 🎮 [[Импорт из Steam|Steam-Import-RU]]

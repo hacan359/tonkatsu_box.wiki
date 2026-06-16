@@ -103,7 +103,7 @@ Tap the sort/filter icons in the collection toolbar:
 * Status
 
 **Filter by:**
-* Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga)
+* Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga, Books)
 * Platform (for games) - multi-select with search
 
 **The search field** (top bar) inside a collection and on the All Items screen matches against:

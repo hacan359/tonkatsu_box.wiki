@@ -101,6 +101,8 @@ These sources work without any API key:
 | **VNDB** | Visual novels - search, browse by tags, ratings |
 | **AniList** | Anime and manga - search, browse by genre/format, progress |
 | **MangaBaka** | Manga, manhwa, manhua, light novels - search and browse |
+| **OpenLibrary** | Books - search by title or author, covers, descriptions |
+| **Fantlab** | Books - search, editions with their own covers, similar titles |
 | **Pre-made collections** | .xcollx files with full libraries - fully offline |
 
 > The **Steam** and **RetroAchievements** importers also need keys, but you enter those on their own import screens, not here. See [[Steam Import]] and [[RetroAchievements Import]].
@@ -115,3 +117,4 @@ These sources work without any API key:
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
 | VNDB | Visual novels | No | - |
 | AniList | Manga | No | - |
+| OpenLibrary / Fantlab | Books | No | - |

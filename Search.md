@@ -1,6 +1,6 @@
 # Search
 
-The Search screen lets you find games, movies, TV shows, anime, visual novels, and manga across multiple databases.
+The Search screen lets you find games, movies, TV shows, anime, visual novels, manga, and books across multiple databases.
 
 ## Overview
 
@@ -24,6 +24,7 @@ Sources in the dropdown are grouped with section headers and dividers:
 * **AniList** - Anime, Manga
 * **MangaBaka** - Manga, manhwa, manhua, light novels
 * **VNDB** - Visual Novels
+* **Books** - OpenLibrary, Fantlab
 
 This makes it easy to find the right source when the list grows.
 
@@ -39,6 +40,8 @@ This makes it easy to find the right source when the list grows.
 | Manga (AniList) | Manga from AniList | No |
 | Manga (MangaBaka) | Manga, manhwa, manhua, and light novels from MangaBaka | No |
 | Visual Novels | Visual novels from VNDB | No |
+| Books (OpenLibrary) | Books from Open Library | No |
+| Books (Fantlab) | Books from Fantlab, with editions and similar titles | No |
 
 To browse: select a source, leave the search field empty, apply filters and sort.
 
@@ -89,6 +92,13 @@ MangaBaka is an open catalog of manga, manhwa, manhua, and light novels. No anim
 ### Visual Novels (VNDB)
 
 * **Tags** - VNDB's native tagging (content, style, setting)
+
+### Books (OpenLibrary / Fantlab)
+
+Books come from two providers, both free and keyless:
+
+* **OpenLibrary** - type a title or author and search. Wide English-language catalog.
+* **Fantlab** - filter by **work type** (novel, novella, short story, cycle, and so on). A Fantlab book has a choice of editions, each with its own cover, and a "Similar books" row on its detail page. See [[Item Details]].
 
 ## Adding to collection
 

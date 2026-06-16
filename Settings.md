@@ -36,7 +36,7 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 * Turn offline mode on or off.
 * Choose where covers are stored (desktop only).
 * See how much space they take and how many images you have.
-* Clear all saved covers.
+* Remove unused covers. Deletes covers for items that are no longer in any collection. Covers you added yourself and board images are kept.
 
 **App data** - manage the local data file.
 * Export configuration: save all settings as a backup file.
@@ -50,6 +50,12 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 **Restore from Backup** - restores from a backup `.zip`. Shows a manifest preview with collection/item/wishlist counts and checkboxes for wishlist and settings restoration.
 
 [[More about Backup & Restore|Import-Export]]
+
+## Database
+
+Under **Settings → Database** you can export or import your settings, move the folder that stores your data, copy your whole library to another device over Wi-Fi, and roll back the last network sync. The Danger Zone here also resets the database.
+
+[[Full guide: Data, Sync & Backup|Data-Sync-Backup]]
 
 ## Import
 
