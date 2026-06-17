@@ -92,6 +92,31 @@ The app ships with built-in **developer credentials** so the integration works o
 - If a game is not found, that result is also saved so the app does not keep retrying.
 - If you see nothing on a game's detail screen, the platform may not be in the [supported list](https://github.com/hacan359/tonkatsu_box/blob/main/lib/shared/constants/screenscraper_systemes.dart), or the game name doesn't match any ScreenScraper entry.
 
+## Comic Vine - for comics & graphic novels (optional)
+
+Comic Vine adds a **Comics** source to the books search tab: a large catalog of comic and graphic-novel series (volumes) with publishers, start years, issue counts, covers, creators, and characters.
+
+There is no built-in key, so the Comics source stays empty until you add your own free key.
+
+### Step by step
+
+1. Go to [comicvine.gamespot.com](https://comicvine.gamespot.com/) and create a free account (**Sign Up**, top right). Comic Vine is part of the GameSpot network, so an existing GameSpot/Fandom login works too
+2. While logged in, open the API page: [comicvine.gamespot.com/api](https://comicvine.gamespot.com/api/)
+3. Your personal **API key** is shown at the top of that page - copy it
+
+<!-- ![Comic Vine API key page](screenshot) -->
+
+4. In Tonkatsu Box: **Settings → API Keys → ComicVine section** → paste the key
+5. Tap **Test** to verify - you should see "ComicVine API key is valid"
+
+✅ Done! Open **Search → Books** and the Comics source now returns results.
+
+### Notes
+
+- The free key is rate-limited to **200 requests per hour**. Normal browsing stays well under it.
+- Comic Vine data is for **non-commercial use** only.
+- Comics appear inside the **Books** search tab alongside OpenLibrary and Fantlab, not as a separate tab.
+
 ## No key needed
 
 These sources work without any API key:
@@ -115,6 +140,7 @@ These sources work without any API key:
 | TMDB | Movies, TV, Anime | Yes (free) or use built-in | ~3 min |
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
+| Comic Vine | Comics & graphic novels | Free key (no built-in) | ~2 min |
 | VNDB | Visual novels | No | - |
 | AniList | Manga | No | - |
 | OpenLibrary / Fantlab | Books | No | - |
