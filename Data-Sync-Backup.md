@@ -35,6 +35,8 @@ Move a full copy of your data from one device to another over the same Wi-Fi. No
 4. The **sending** device shows a request and has to **Allow** it.
 5. The data transfers, images follow as a second step, and the receiving device restarts to use it.
 
+Before you confirm, the receiving side offers an **Also transfer settings** checkbox (on by default). It copies the other device's whole configuration - every preference, plus all source keys and logins - so the new device is ready to work right after the restart, no re-entering keys. It's all or nothing; untick it to bring only the data. The checkbox shows up only when the sending device runs a new enough version.
+
 A few things worth knowing:
 
 * This **replaces** all data on the receiving device. A safety copy of the old data is kept right next to the database, so you can roll it back (see Backup below).

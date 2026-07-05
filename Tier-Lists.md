@@ -30,6 +30,8 @@ Each tier list starts with default tiers: **S, A, B, C**. All items begin in the
 * **Drag between tiers** to move items up or down
 * **Drag back to Unranked** to unrank
 
+Cards land where you drop them. Hover over a card and a gap with a bright bar opens at that exact spot - release to insert the card right there. Drop on the empty part of a row to append to the end. The order inside a tier is yours and stays put between sessions.
+
 ![add-item-to-tier-list](https://github.com/user-attachments/assets/1433b2d5-268d-42ab-95ed-2ad4e32ca3ec)
 
 ## Adding tiers
@@ -42,7 +44,10 @@ Tap a tier label to access options:
 
 * **Rename** - change the tier label (e.g. "S" → "Masterpiece")
 * **Change color** - pick from 22 preset colors, or set your own with the HSL sliders
+* **Move up / Move down** - shift the whole tier, contents and all
 * **Delete tier** - remove the tier (items return to Unranked)
+
+On desktop a tier can also be reordered by dragging its colored label onto another row.
 
 ![edit-tier-list-line](https://github.com/user-attachments/assets/96ff8fb2-2189-4ed2-a2fe-3c0954e81d4c)
 

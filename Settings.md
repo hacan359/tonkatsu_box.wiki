@@ -22,6 +22,8 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Hide empty media type filters** - hides media-type chevrons (Games, Movies, TV, Animation, Visual Novels, Manga, Anime, Custom) in the filter bar when there are no items of that type. Applies to the filter bar inside a collection and to the unified all-items view opened from the home tab. Off by default; a currently selected type stays visible even if its count drops to zero so you can still clear the filter.
 
+**Always show subcategories** - keeps the platform and format chips (game platforms, anime/manga formats) visible in the filter bar all the time, without selecting their media type first. Off by default: normally the chips appear only after you pick Games, Manga or Anime.
+
 **Rich collection view** - personalize collections with a cover image and description instead of the default cover mosaic. When enabled, collection cards and the collection screen switch to a hero-banner layout. Cover and description are edited from each collection's long-press / right-click **Rename** dialog (the Rename dialog now also handles description and cover). [[Details →|Collections#personalized-view-since-v0280]]
 
 ## Data Sources
@@ -39,7 +41,7 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 * Remove unused covers. Deletes covers for items that are no longer in any collection. Covers you added yourself and board images are kept.
 
 **App data** - manage the local data file.
-* Export configuration: save all settings as a backup file.
+* Export configuration: save all settings as a backup file. Covers everything - every source login and key, the app language, and all display toggles.
 * Import configuration: restore settings from a backup.
 * Reset data: delete all data and start fresh. ⚠️ This cannot be undone.
 

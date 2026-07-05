@@ -129,3 +129,7 @@ Tonkatsu Box использует файлы `.xcollx` для обмена ко�
 * [[Импорт из Trakt|Trakt-Import-RU]] - импорт фильмов и сериалов из Trakt.tv
 * [[Импорт из Steam|Steam-Import-RU]] - импорт библиотеки игр Steam
 * [[Импорт из RetroAchievements|RetroAchievements-Import-RU]] - импорт ретро-игр с прогрессом ачивок
+* [[Импорт из MyAnimeList|MyAnimeList-Import-RU]] - импорт списков аниме и манги с MAL
+* [[Импорт из AniList|AniList-Import-RU]] - импорт списков аниме и манги с AniList
+* [[Импорт списка IGDB|IGDB-Import-RU]] - импорт списка игр, выгруженного с IGDB.com
+* [[Импорт из Kinorium|Kinorium-Import-RU]] - импорт списков фильмов и сериалов с Кинориума

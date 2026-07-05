@@ -39,6 +39,12 @@ If the collection has tags, a tag chip appears in the header next to the source 
 
 A bell icon sits in the top bar. For a TV show or anime it follows the show, so new episodes appear on the Releases calendar. For anything else it opens a dialog to add your own date with an optional weekly or monthly repeat. See [[Releases & Calendar|Releases-Calendar]] for the full picture.
 
+## Favorite
+
+The heart in the top bar marks the item as a favorite. The same heart shows in the corner of the poster card, in the right-click / long-press menu, and as a column in the table view - toggle it wherever is closer.
+
+The flag belongs to the item in this particular collection: the same game in two collections can be a favorite in one and not the other. Favorites get their own filter and sort mode - see [[Collections|Collections]].
+
 ## Status
 
 <!-- ![Status selector](screenshot) -->
@@ -125,6 +131,24 @@ For TV shows and anime series, an episode tracker appears:
 For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes.
 
 [[More about episode tracking →|Collections]]
+
+## Likes and notes on episodes
+
+You can like a single episode or season and attach a short note to it, separately from the watched checkmarks.
+
+For TV shows and animation the controls sit right in the episode tracker: a heart and a note button on every episode row and season header. Notes save automatically as you type. Above the season list a summary bar counts your likes and notes and filters the list - **All**, **Liked**, **With notes**.
+
+> Rewatching a show? Filter to **Liked** and jump straight to the episodes you starred the first time.
+
+For media without a built-in episode list (anime, manga, books, custom items) the same feature lives in a **Notes & likes** section on the detail screen. Press **Add mark**, pick what you're marking - episode, season, chapter, volume, page, part, or type your own word - enter the number, and the mark appears in the list with its own heart and note.
+
+Marks travel with `.xcoll` / `.xcollx` exports when "Include user data" is enabled.
+
+## Progress for custom items
+
+A custom item tracks progress in the units of the type it is displayed as: episodes for a series, chapters for manga, pages for a book, parts for everything else. Series and manga also get a second, coarser counter - seasons or volumes.
+
+Set the totals when creating or editing the item, then tick off progress from the **Progress** section on the detail screen. Reaching the total marks the item completed, the same way watched episodes do for a show.
 
 ## Reading progress (books)
 

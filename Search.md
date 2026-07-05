@@ -108,6 +108,22 @@ Books come from two providers, both free and keyless:
 4. Select a collection (or create a new one)
 5. The item is added and saved locally
 
+### Adding to several collections at once
+
+Under the filter bar sits a row of collection chips. Select one or more and tapping a result drops it straight into every selected collection - no dialog per result, just one message with the outcome. A counter pinned at the left edge of the row shows how many collections are selected and clears the selection on tap.
+
+With no chips selected, tapping works as before and opens the detail sheet.
+
+> Stocking up a fresh "JRPG backlog" collection? Select its chip once and tap through the search results one after another.
+
+Opening Search from a collection's own add button pre-selects that collection's chip. Games ask for the platform once and reuse the answer for every selected collection.
+
+### What game cards show
+
+Game cards carry a small clock badge with the average time to beat, in hours. The number comes with the search results and is not saved anywhere - it's a hint for choosing, visible only here.
+
+Manga and anime cards caption their specific format (Manhwa, OVA, Light Novel, ...) instead of the generic type name.
+
 <img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/c8300d79-c157-4493-b51f-8fe57d4b069c" />
 
 <img width="951" height="536" alt="image" src="https://github.com/user-attachments/assets/ef0ebac3-f579-4d6e-84bf-aa628ddbbbf8" />

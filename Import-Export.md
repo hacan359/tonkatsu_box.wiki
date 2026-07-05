@@ -128,3 +128,7 @@ At the very end the screen shows a *Finishing up…* stage. The window closes on
 * [[Trakt Import|Trakt-Import]] - import movies and TV shows from Trakt.tv
 * [[Steam Import|Steam-Import]] - import your Steam game library
 * [[RetroAchievements Import|RetroAchievements-Import]] - import retro games with achievement progress
+* [[MyAnimeList Import|MyAnimeList-Import]] - import anime and manga lists from MAL
+* [[AniList Import|AniList-Import]] - import anime and manga lists from AniList
+* [[IGDB List Import|IGDB-Import]] - import a game list exported from IGDB.com
+* [[Kinorium Import|Kinorium-Import]] - import movie and TV lists from Kinorium

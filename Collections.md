@@ -97,14 +97,20 @@ Tap the sort/filter icons in the collection toolbar:
 **Sort by:**
 * Manual (drag-and-drop order)
 * Name (A-Z / Z-A)
-* Your rating (highest / lowest)
+* Your rating (highest / lowest) - ranks by your own rating only; unrated items go last
 * API rating (IGDB or TMDB score)
 * Date added
 * Status
+* Favorite (favorites first)
+* Activity (recently touched first; items you never touched rank by the date they were added)
+
+The direction label spells out what you'll get ("Newest first", "A-Z") instead of a generic ascending/descending. Editing a rating or status right on a card re-sorts the list immediately.
 
 **Filter by:**
 * Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga, Books)
-* Platform (for games) - multi-select with search
+* Subcategories - selecting the Games chip reveals platform chips underneath; Manga and Anime reveal format chips (Manhwa, OVA, Light Novel, ...). Chips are built from what's actually present in the collection.
+
+> Want the platform and format chips visible without selecting a media type first? Turn on **Settings → Always show subcategories**.
 
 **The search field** (top bar) inside a collection and on the All Items screen matches against:
 
@@ -208,6 +214,8 @@ The "All Items" screen on the Home tab has a status filter dropdown chip. Filter
 
 Your selection persists between sessions.
 
+Right after the status filter sits a **favorites** toggle - flip it to see only the items you marked with the heart. It also remembers its state, separately for each profile.
+
 ## Sort in collection picker
 
 When adding an item to a collection (from Search or item detail), the collection picker dialog has a sort toggle in the header. Cycle through: **A-Z**, **Z-A**, **date ascending**, **date descending**. The initial sort follows your home screen sort setting.
@@ -244,16 +252,22 @@ You can manually create items that aren't in any database. Open a collection →
 Fill in the details:
 * **Title** and optional alternate title
 * **Cover image** - from file or URL (2:3 aspect ratio recommended)
-* **Year**, **genres** (searchable multi-select), **platform**
+* **Year**, **genres** (searchable multi-select)
 * **Description** and **rating**
 * **Display type** - style the item as a game, movie, TV show, etc. (affects colors and icons)
+* **Platform** (custom games) or **format** (custom manga / anime) - picked from the same lists real items use
+* **Progress totals** - how many episodes, chapters, pages or parts the item has, so you can track progress on it later (see [[Item Details|Item-Details]])
 
-Custom items work like any other item - they appear on canvas, in tier lists, and in exports.
+Custom items work like any other item - they appear on canvas, in tier lists, and in exports. In the filter bar a custom item counts both under **Custom** and under the type it is displayed as, and its platform or format shows up in the subcategory chips.
 
 ## Table view column filtering
 
 In table view, clicking the **Status**, **Type**, or **Rating** column header cycles through values that exist in your collection instead of just toggling sort direction. Only values present in the current collection are shown. The filter resets automatically when items change.
 
+The table also has a **Favorite** column: the heart in each row toggles the flag, and clicking the column header cycles the filter - everything, favorites only, non-favorites only.
+
 ## Uncategorized items
 
 Items that are not in any collection appear in the "All Items" screen on the Home tab. You can move them to a collection at any time from the item detail screen.
+
+The Uncategorized bucket is being phased out. It is read-only now: it can't be picked as a destination when moving or adding items, its card carries a red "will be removed" warning, and the add button is hidden inside it. Move anything still living there into a normal collection - a banner on All Items reminds you until it's empty.

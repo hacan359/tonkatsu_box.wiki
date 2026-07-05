@@ -32,6 +32,8 @@ When you've found and added the item to a collection (or decided you don't want 
 
 You can unresolve items if you change your mind.
 
+Every card also carries three inline buttons - resolve/unresolve, edit and delete - so the common actions are one tap away without opening the menu.
+
 ## Clearing resolved items
 
 To clean up: tap **Clear Resolved** to remove all resolved items at once.

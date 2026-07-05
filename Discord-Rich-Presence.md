@@ -11,7 +11,7 @@ Discord Rich Presence works in two modes:
 
 ## Collection mode
 
-When you open an item detail card, your Discord status updates automatically:
+When you open an item detail card, your Discord status updates automatically. The status shows the item's own cover as the large image - the game box art, the movie poster, the manga cover - with the Tonkatsu Box logo tucked into the small corner icon. Custom items whose cover is a local file show the logo instead: Discord can only display images that live on the internet.
 
 ### Games
 ```
