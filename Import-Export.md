@@ -19,7 +19,7 @@ Tonkatsu Box uses `.xcollx` files to share collections. A single file contains a
 * Author comments
 * Canvas layout - items, text notes, connections, positions
 * Canvas images
-* Collection tags and item-tag assignments
+* Your tags and which items carry them
 
 ### Include personal data
 
@@ -71,6 +71,12 @@ Download ready-made collections directly from the app: **Settings > Import > Bro
 
 [[Full details|Browse-Collections]]
 
+## Import your own cards from a file
+
+If you keep a list somewhere else, or you script your own, you can load cards straight from a JSON or CSV file: **Settings → Import → Custom cards**. Only a title and a type are required; everything else - year, genres, cover, platform, your status, rating, notes, dates and tags - is optional.
+
+[[Full details|Custom-Cards-Import]]
+
 ## Copy as Text
 
 In addition to file export, you can copy your collection as formatted text to the clipboard:
@@ -93,6 +99,7 @@ Your custom template is saved between sessions.
 Back up everything in one click: **Settings → Backup → Backup All Data**. The backup `.zip` includes:
 
 * All collections, with your ratings, statuses, notes, canvas boards, and saved covers
+* Your tags
 * Tier lists and mood grids
 * Wishlist items
 * Episode watch progress for TV shows and anime
@@ -132,3 +139,4 @@ At the very end the screen shows a *Finishing up…* stage. The window closes on
 * [[AniList Import|AniList-Import]] - import anime and manga lists from AniList
 * [[IGDB List Import|IGDB-Import]] - import a game list exported from IGDB.com
 * [[Kinorium Import|Kinorium-Import]] - import movie and TV lists from Kinorium
+* [[Custom Cards Import|Custom-Cards-Import]] - load your own cards from a JSON or CSV file

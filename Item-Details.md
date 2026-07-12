@@ -31,9 +31,11 @@ Tap the timer to open a dialog where you enter hours and minutes. The value repl
 
 Time Spent is included in `.xcollx` exports when "Include user data" is enabled.
 
-## Tag
+## Tags
 
-If the collection has tags, a tag chip appears in the header next to the source badge and media type. Tap it to assign or change the tag. See [[Collections|Collections]] for more about tags.
+Tags are shared across the whole app, and an item can carry as many of them as you like. On the detail card the tags sit in their own row below the description. Tap it to open the picker: check the tags you want, or type a new name and create it on the spot. Everything you create lands in the same shared set, so the tags you use in one collection are ready to reuse in every other one.
+
+See [[Collections|Collections]] for the global tag manager and tag filtering.
 
 ## Releases bell
 
@@ -49,12 +51,28 @@ The flag belongs to the item in this particular collection: the same game in two
 
 <!-- ![Status selector](screenshot) -->
 
-Tap the status chip to change it:
+Tap a segment in the status switcher to change it. The six statuses are:
 
-* Not Started → In Progress → Completed → Dropped → Planned
+* **Not Started** - haven't touched it yet
+* **In Progress** - playing / watching / reading right now
+* **Completed** - finished
+* **Replaying** - going through a finished title again (**Rewatching** for movies, TV and anime, **Rereading** for manga and books)
+* **Dropped** - gave up
+* **Planned** - want to get to it later
 
-When you set "In Progress" - the **Started** date is automatically set to today (if not already set).
-When you set "Completed" - the **Completed** date is automatically set.
+When you set "In Progress" the **Started** date is filled in with today (if it wasn't set already). Setting "Completed" fills in the **Completed** date.
+
+Switching to Replaying never touches those dates - the item stays finished, you're just marking that you're going through it another time.
+
+### Rewatch count
+
+Next to the time-spent timer in the header there's a rewatch counter. It follows the same idea MyAnimeList and AniList use:
+
+* empty - not tracked
+* 0 - completed once
+* N - the number of extra times you've been through it
+
+Every time an item moves into Completed the counter bumps up on its own (the first time it lands on 0). You can also tap it and set the number by hand.
 
 ## Your rating
 
@@ -71,18 +89,28 @@ Both comment fields auto-save after a 1-second pause - no need to press a save b
 
 **Tap-to-edit anywhere in the block** - no longer need to find the ✏️ icon: a single click anywhere on the notes or review block puts the field into editing mode. Markdown links inside rendered text still work (tapping a link opens it instead of starting an edit). For read-only collections, tapping the author review is a no-op.
 
+### Linking to another card
+
+A note can point to another card in your library. Start typing `[[` in the notes field and a search box pops up over every collection - pick a card and the link is inserted for you. In view mode the link shows as a small chip with the cover, source, release year and (for games) the platform; tap it to jump straight to that card. If the same title lives in more than one collection, a short sheet asks which one to open.
+
+You can also grab a link from the item menu (⋮ on the detail screen, or the right-click / long-press menu on a card) with **Copy card link**, then paste it into any note.
+
+Links are matched by the title itself, not by an internal row number, so they keep working after you export a collection and import it into another database.
+
 ## Activity dates
 
 <!-- ![Activity dates](screenshot) -->
 
-* **Added** - when you added the item (automatic, read-only)
-* **Started** - when you started playing/watching (editable, tap to pick date)
-* **Completed** - when you finished (editable, tap to pick date)
-* **Last Activity** - last time you changed anything (automatic)
+**Started** and **Completed** sit in the progress tile row on the card, next to time spent and the rewatch count. Tap either to pick a date by hand:
 
-Tap the edit icon next to Started or Completed to change the date manually.
+* **Started** - when you started playing / watching / reading
+* **Completed** - when you finished
 
-When both Started and Completed dates are set, a **Completion time** is displayed (e.g. "Completed in 2 weeks").
+The dates the app fills in for you live behind the small info button (ℹ) in the header, to keep the card uncluttered:
+
+* **Added** - when the item first landed in the collection
+* **Last Activity** - the last time you changed anything about it
+* **Completion time** - shown when both Started and Completed are set (e.g. "Completed in 2 weeks")
 
 ## ScreenScraper gallery (games only)
 

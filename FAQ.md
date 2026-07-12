@@ -67,7 +67,7 @@ To restore, replace the folder or the data file and restart the app.
 <details>
 <summary><b>What platforms are supported?</b></summary>
 
-Windows, Linux, and Android. macOS and iOS are not currently supported.
+Windows, Linux, Android, and macOS (experimental - the build is unsigned and not yet tested by the maintainers). iOS is not supported.
 </details>
 
 <details>
@@ -172,7 +172,7 @@ If no gallery appears, the game's platform may not be supported or the title did
 <details>
 <summary><b>Какие платформы поддерживаются?</b></summary>
 
-Windows, Linux и Android. macOS и iOS пока не поддерживаются.
+Windows, Linux, Android и macOS (экспериментально - сборка без подписи и пока не проверена мейнтейнерами). iOS не поддерживается.
 </details>
 
 <details>

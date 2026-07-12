@@ -5,6 +5,7 @@
 1. Grab the latest build for your platform from [Releases](https://github.com/hacan359/tonkatsu_box/releases/latest)
    * **Windows**: portable `.zip`. Unpack it anywhere and run the `.exe`, no installer needed
    * **Linux**: `.tar.gz` (experimental). Unpack and run the binary
+   * **macOS**: `.dmg` (experimental). The build is unsigned, so the first launch shows a Gatekeeper warning - right-click the app and choose **Open** to get past it. No VGMaps browser or screenshot capture here, same as Linux
    * **Android**: `.apk`
 2. Install and launch the app
 
@@ -26,7 +27,7 @@ The first time you open the app, a 6-step wizard will guide you through setup.
 
 **Step 2 - Your Name**: Enter your name - it will appear as the author on collections you create and share.
 
-**Step 3 - Language**: Choose the app interface language (English or Русский). The wizard switches language instantly.
+**Step 3 - Language**: Choose the app interface language (English, Русский, or 中文). The wizard switches language instantly.
 
 **Step 4 - API Keys**: Enter your IGDB credentials to search games. You can skip this and do it later in Settings. [[Detailed API Keys guide|API Keys Setup]]
 
@@ -89,7 +90,7 @@ Available: 23 retro platforms, 25,000+ games. Plus movie and anime collections.
 
 ## Keyboard shortcuts (desktop)
 
-On desktop (Windows, Linux) you can navigate the app entirely with keyboard:
+On desktop (Windows, Linux, macOS) you can navigate the app entirely with keyboard:
 
 **Global shortcuts** (work everywhere):
 
@@ -114,7 +115,7 @@ On desktop (Windows, Linux) you can navigate the app entirely with keyboard:
 
 ## Gamepad support
 
-Tonkatsu Box supports gamepad navigation on Windows, Linux, and Android (great for handhelds like Odin 2 or Steam Deck).
+Tonkatsu Box supports gamepad navigation on Windows, Linux, macOS, and Android (great for handhelds like Odin 2 or Steam Deck).
 
 **Button mapping:**
 

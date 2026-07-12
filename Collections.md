@@ -58,7 +58,16 @@ A vertical list with larger tiles showing the cover, title, subtitle, ratings, d
 
 <!-- ![Table view](screenshot) -->
 
-A spreadsheet-like view with compact rows and sortable columns: name, media type, platform, status, rating, and release year. Click any column header to sort ascending or descending. Ideal for large collections where you need to quickly filter and compare items at a glance.
+A spreadsheet-like view with compact rows and columns: name, media type, platform, status, rating, release year, tags and favorite. Ideal for large collections where you want to sort and compare a lot of items at a glance.
+
+You can drag columns to reorder them, drag their edges to resize, and hide the ones you don't need. Column order, widths and which columns are hidden are remembered for each collection separately.
+
+Two buttons sit above the table:
+
+* **Filters** opens a rule editor. Each rule is a column plus a condition plus a value, and rules combine with AND. Status picks from a dropdown of the statuses you actually use; other columns take text conditions like "contains". On a narrow screen each rule stacks vertically so the controls stay readable.
+* **Columns** toggles which columns are shown.
+
+Click a column header to sort by it. Editing happens right in the row - rating stars, status, favorite and tags - and there's a checkbox column for selecting rows (see Bulk actions below). To open an item, single-tap its name or double-tap anywhere on its row. Switch the collection to manual sort and a drag-handle column appears on the left so you can reorder rows by dragging, touch included.
 
 ### Switching views
 
@@ -81,10 +90,11 @@ Each item in a collection has a status:
 | Not Started | Haven't touched it yet |
 | In Progress | Currently playing / watching / reading |
 | Completed | Finished |
+| Replaying | Going through a finished title again (Rewatching for movies / TV / anime, Rereading for manga & books) |
 | Dropped | Gave up |
 | Planned | Want to play / watch later |
 
-Change status by tapping an item → status selector at the top of the detail screen.
+Change status by tapping an item → status selector at the top of the detail screen. Replaying leaves the started and completed dates alone, so the item stays finished. See [[Item Details|Item-Details#status]] for the rewatch counter that pairs with it.
 
 ## Rating
 
@@ -125,7 +135,7 @@ Case-insensitive.
 On desktop, right-clicking items and collections shows a context menu - no need to find the ⋮ button:
 
 * **On collection cards** (Home screen): Open, Rename, Delete
-* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove - and a bottom strip with all five statuses. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
+* **On collection items** (Grid, List, Table views): Move to Collection, Copy to Collection, Remove, Tags - and a bottom strip with every status. Tap a segment to change status without leaving the menu (labels adapt to media type: *Playing* for games, *Watching* for movies & TV).
 * **On empty area of the Collections screen**: New Collection, Import Collection, Toggle view
 * **On a card in All Items**: Move / Copy / Remove + the same inline status switcher
 
@@ -147,7 +157,7 @@ Select multiple items and act on them in one go - works in every view (Grid, Lis
 
 * **Move** selected items to another collection
 * **Copy** selected items to another collection
-* **Change status** for the whole selection (Not Started / Playing / Completed / Dropped / Planned - labels adapt to media type)
+* **Change status** for the whole selection (Not Started / Playing / Completed / Replaying / Dropped / Planned - labels adapt to media type)
 * **Export as PNG** - render the selected covers into one poster image to save or share
 * **Remove** selected items from the collection (with confirmation showing the count)
 * **Move to top / Move to bottom** - visible only when the collection is set to manual (custom) sort; the selected group keeps its relative order in the new position
@@ -216,34 +226,44 @@ Your selection persists between sessions.
 
 Right after the status filter sits a **favorites** toggle - flip it to see only the items you marked with the heart. It also remembers its state, separately for each profile.
 
+On the All Items grid each collection group is headed by the collection name with a thick accent underline, the total count, a small tally per media type (the type icon with its number) and a favorites count. Items in no collection group under a muted grey Uncategorized header.
+
 ## Sort in collection picker
 
 When adding an item to a collection (from Search or item detail), the collection picker dialog has a sort toggle in the header. Cycle through: **A-Z**, **Z-A**, **date ascending**, **date descending**. The initial sort follows your home screen sort setting.
 
-## Collection tags
+## Tags
 
-Organize items within a collection into sections using custom tags. Tags act as visual groups - each item belongs to at most one tag (or none).
-
-### Managing tags
-
-1. Open a collection → menu (⋮) → **Manage Tags**
-2. Enter a tag name (e.g. "RPG", "Favorites", "Backlog") and tap **+**
-3. Rename or delete tags from the same dialog
+Tags are your own labels for grouping items - "RPG", "Favorites", "Backlog", whatever you need. They're shared across the whole app: one set of tags that every collection draws from. Create "RPG" once and it's ready to use everywhere. An item can carry any number of tags at the same time.
 
 ### Assigning tags
 
-There are two ways to assign a tag to an item:
+* **From the poster card** - tap the tag badge in the bottom-right corner of any card
+* **From the detail screen** - tap the tags row below the description
+* **From the right-click / long-press menu** - pick **Tags**
 
-* **From the poster card** - tap the tag badge in the bottom-right corner of any card → select a tag from the popup
-* **From the detail screen** - tap the tag chip in the header (next to the source badge and media type)
+Any of these opens the picker. Check as many tags as you want, or type a name and create it on the spot. On a card the badge shows the first tag plus a "+N" counter when there are more.
 
-### How it looks
+### The tag manager
 
-When tags exist, items are automatically grouped into sections with divider headers showing the tag name and item count - similar to how the "All Items" screen groups by collection. Items without a tag appear in a separate section at the bottom.
+Open the global manager from the collections screen menu or from inside a collection. From there you can:
 
-### Export / Import
+* create a tag
+* rename it
+* give it a background color, and an optional label color for when the automatic white text is hard to read
+* drag tags to reorder them
+* see how many items use each tag
+* delete a tag
 
-Tags are included in full exports (`.xcollx`). On import, tags are recreated and items are reassigned by tag name.
+### Grouping and filtering
+
+Inside a collection, items are grouped into sections by their first tag, with a header showing the tag name and count. Items with no tag sit in their own section.
+
+The tag filter is include-only: pick one or more tags and you'll see every item that carries **any** of them. A collection's filter list only shows tags actually used by items in that collection.
+
+### Moving, copying, export
+
+Moving an item to another collection keeps its tags. Copying duplicates the tag links onto the new copy. Exports write the tag names with each item, and a full backup includes the complete tag set, so your tags travel with your data. Older app versions still restore one tag per item from a newer file.
 
 ## Custom items
 
@@ -259,12 +279,6 @@ Fill in the details:
 * **Progress totals** - how many episodes, chapters, pages or parts the item has, so you can track progress on it later (see [[Item Details|Item-Details]])
 
 Custom items work like any other item - they appear on canvas, in tier lists, and in exports. In the filter bar a custom item counts both under **Custom** and under the type it is displayed as, and its platform or format shows up in the subcategory chips.
-
-## Table view column filtering
-
-In table view, clicking the **Status**, **Type**, or **Rating** column header cycles through values that exist in your collection instead of just toggling sort direction. Only values present in the current collection are shown. The filter resets automatically when items change.
-
-The table also has a **Favorite** column: the heart in each row toggles the flag, and clicking the column header cycles the filter - everything, favorites only, non-favorites only.
 
 ## Uncategorized items
 

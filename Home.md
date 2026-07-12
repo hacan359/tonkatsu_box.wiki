@@ -25,6 +25,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🌸 [[AniList Import]]
 * 🕹️ [[IGDB List Import|IGDB-Import]]
 * 🎞️ [[Kinorium Import|Kinorium-Import]]
+* 📁 [[Custom Cards Import|Custom-Cards-Import]]
 * 🎬 [[Kodi Sync]]
 * 🏆 [[Tier Lists]]
 * 🖼️ [[Mood Grid]]
@@ -55,6 +56,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🌸 [[Импорт из AniList|AniList-Import-RU]]
 * 🕹️ [[Импорт списка IGDB|IGDB-Import-RU]]
 * 🎞️ [[Импорт из Kinorium|Kinorium-Import-RU]]
+* 📁 [[Импорт своих карточек|Custom-Cards-Import-RU]]
 * 🎬 [[Синхронизация Kodi|Kodi-Sync-RU]]
 * 🏆 [[Тир-листы|Tier-Lists-RU]]
 * 🖼️ [[Mood-сетка|Mood-Grid-RU]]
@@ -70,7 +72,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 
 ## Download
 
-* **Windows / Linux**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
+* **Windows / Linux / macOS**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
 * **Android**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
 
 ## Links

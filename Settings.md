@@ -14,9 +14,9 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 ## Appearance
 
-**App Language** - switch between English and Русский. Changes the entire interface immediately.
+**App Language** - switch between English, Русский and 中文. Changes the entire interface immediately.
 
-**Content Language** - the language for movie and TV show descriptions fetched from TMDB. Choose English or Русский. This does not affect the app interface - only the content from TMDB.
+**Content Language** - the language for movie and TV show descriptions fetched from TMDB. Choose English, Русский or 中文. This does not affect the app interface - only the content from TMDB. Picking 中文 as the app language sets this to Chinese automatically.
 
 **Recommendations** - show or hide the "Similar titles" section on movie and TV show detail pages. When enabled, you'll see recommendations from TMDB at the bottom of each detail screen. Turn off if you prefer a cleaner detail view.
 
@@ -66,6 +66,8 @@ Under **Settings → Database** you can export or import your settings, move the
 **Steam Library** - import your Steam game library with IGDB matching, playtime tracking, and wishlist fallback. Requires IGDB API key and Steam Web API key. [[Learn more|Steam-Import]]
 
 **RetroAchievements** - import your retro game library with achievement progress, platform mapping, and IGDB matching. Requires IGDB API key and RetroAchievements username + API key. [[Learn more|RetroAchievements-Import]]
+
+**Custom cards** - load cards from your own JSON or CSV file. No API keys needed. [[Learn more|Custom-Cards-Import]]
 
 ## Integrations
 
