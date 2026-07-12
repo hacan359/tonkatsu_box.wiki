@@ -65,5 +65,39 @@
 * [[Discord Rich Presence|Discord-Rich-Presence-RU]]
 * [[Контрибуция коллекций|Contributing-Collections-RU]]
 * [[FAQ|FAQ]]
+
+---
+
+### 🇨🇳 中文
+
+* [[快速开始|Getting-Started-ZH]]
+* [[API 密钥设置|API-Keys-Setup-ZH]]
+* [[收藏|Collections-ZH]]
+* [[搜索|Search-ZH]]
+* [[项目详情|Item-Details-ZH]]
+* [[个性化|Personalization-ZH]]
+* [[看板|Canvas-Board-ZH]]
+* [[愿望单|Wishlist-ZH]]
+* [[发行与日历|Releases-Calendar-ZH]]
+* [[导入 / 导出|Import-Export-ZH]]
+* [[数据、同步与备份|Data-Sync-Backup-ZH]]
+* [[收藏目录|Browse-Collections-ZH]]
+* [[从 Trakt 导入|Trakt-Import-ZH]]
+* [[从 Steam 导入|Steam-Import-ZH]]
+* [[从 RetroAchievements 导入|RetroAchievements-Import-ZH]]
+* [[从 MyAnimeList 导入|MyAnimeList-Import-ZH]]
+* [[从 AniList 导入|AniList-Import-ZH]]
+* [[导入 IGDB 列表|IGDB-Import-ZH]]
+* [[从 Kinorium 导入|Kinorium-Import-ZH]]
+* [[导入自定义卡片|Custom-Cards-Import-ZH]]
+* [[Kodi 同步|Kodi-Sync-ZH]]
+* [[等级列表|Tier-Lists-ZH]]
+* [[心情格|Mood-Grid-ZH]]
+* [[用户配置|User-Profiles-ZH]]
+* [[设置|Settings-ZH]]
+* [[Discord Rich Presence|Discord-Rich-Presence-ZH]]
+* [[贡献收藏|Contributing-Collections-ZH]]
+* [[常见问题|FAQ-ZH]]
+
 ---
 💬 [Discord](https://discord.gg/JZVNPF7cS2)
