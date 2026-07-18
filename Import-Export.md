@@ -65,6 +65,8 @@ When importing into an **existing collection**, duplicates are updated (author c
 4. Canvas layout is restored (if present)
 5. If media data is not embedded - it's fetched from the API
 
+If an import fails, the app now shows the full error text with a copy button, instead of cutting it short. You can read exactly what went wrong and copy it to share when you ask for help.
+
 ## Browse Online Collections
 
 Download ready-made collections directly from the app: **Settings > Import > Browse Online Collections**. The catalog includes 45+ collections across 32 platforms, plus movies and anime.

@@ -48,6 +48,10 @@ If a row has a cover image URL (http or https), the image is downloaded only aft
 
 Platform text is matched against the app's platform list, ignoring case - you can write either the short name or the full one. If nothing matches, the text is kept as-is as a free-form platform name.
 
+## Prefill one card from a file
+
+You don't have to type every field by hand. When you create or edit a single custom card, you can load a JSON or CSV file - the same formats this bulk import accepts - to fill the form for you. Pick the file, and the fields come in prefilled. You can still change anything before you save.
+
 ## See also
 
 * [[Import / Export|Import-Export]] - the `.xcollx` collection format and full backups

@@ -117,6 +117,25 @@ Comic Vine 会在书籍搜索标签页中新增一个 **Comics** 来源：一个
 - Comic Vine 数据仅供**非商业用途**。
 - 漫画出现在**书籍**搜索标签页内，与 OpenLibrary 和 Fantlab 并列，而不是作为单独的标签页。
 
+## Hardcover：用于书籍（可选）
+
+Hardcover 会在书籍搜索标签页中新增一个书籍来源，并让你把 Hardcover 书库导入到一个收藏中。它需要一个免费的个人访问密钥。
+
+### 分步操作
+
+1. 前往 [hardcover.app](https://hardcover.app/) 并登录（或创建一个免费账号）
+2. 打开你的**账号设置**
+3. 复制你的**个人访问密钥**
+4. 在 Tonkatsu Box 中：**设置 → API 密钥 → Hardcover 部分** → 粘贴密钥
+5. 点击 **Test** 进行验证，你应能看到「Hardcover API token is valid」
+
+✅ 完成！打开**搜索 → 书籍**，Hardcover 来源现在会返回结果。你也可以从**设置 → 导入 → Hardcover** 导入一个书库。
+
+### 说明
+
+- 该访问密钥有效期为一年，每年续期一次，因此你每年需要更换一次。
+- 关于书库导入和版本选择器的工作方式，参见 [[从 Hardcover 导入|Hardcover-Import-ZH]]。
+
 ## 无需密钥
 
 以下来源无需任何 API 密钥即可使用：
@@ -141,6 +160,7 @@ Comic Vine 会在书籍搜索标签页中新增一个 **Comics** 来源：一个
 | SteamGridDB | 看板用的游戏美术图 | 可选（有内置密钥） | 约 1 分钟 |
 | ScreenScraper | 额外的游戏媒体（52 个平台） | 在 screenscraper.fr 上注册免费账号 | 约 2 分钟 |
 | Comic Vine | 漫画和图像小说 | 免费密钥（无内置） | 约 2 分钟 |
+| Hardcover | 书籍（搜索 + 书库导入） | 免费访问密钥（无内置） | 约 2 分钟 |
 | VNDB | 视觉小说 | 否 | - |
 | AniList | 漫画 | 否 | - |
 | OpenLibrary / Fantlab | 书籍 | 否 | - |

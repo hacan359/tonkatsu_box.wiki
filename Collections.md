@@ -50,6 +50,10 @@ On the Canvas board, each platform version appears as a separate card.
 
 The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.
 
+### Poster card banner
+
+Every item card carries a translucent banner along the bottom of the poster. It shows the title, the rating and year, and your reading or watching progress. On desktop, hovering a card expands the banner so the full title fits. The banner shows up wherever cards appear - the collection grid, All Items, and Browse.
+
 ### List view
 
 A vertical list with larger tiles showing the cover, title, subtitle, ratings, description, and comments. Best for browsing with more detail per item.
@@ -110,6 +114,8 @@ Tap the sort/filter icons in the collection toolbar:
 * Your rating (highest / lowest) - ranks by your own rating only; unrated items go last
 * API rating (IGDB or TMDB score)
 * Date added
+* Start date (when you began an item)
+* Completion date (when you finished it)
 * Status
 * Favorite (favorites first)
 * Activity (recently touched first; items you never touched rank by the date they were added)

@@ -7,7 +7,7 @@
 | MAL 数据 | Tonkatsu Box |
 |----------|-------------|
 | 动画 / 漫画条目 | 按 MAL ID 匹配到 AniList 的项目 |
-| `my_status` | 状态（Watching/Reading → 进行中，On-Hold → 计划中，等等） |
+| `my_status` | 状态（Watching/Reading → 进行中，On-Hold → 已弃置，等等） |
 | `my_score`（1-10） | 我的评分 |
 | `my_watched_episodes` | 当前集数（动画） |
 | `my_read_chapters` / `my_read_volumes` | 当前话数 / 卷数（漫画） |
@@ -18,6 +18,8 @@
 | 在 AniList 上找不到的条目 | 带着 MAL 备注加入愿望单 |
 
 每个导入项目的备注里都会加入一个指向 MyAnimeList 页面的链接（`https://myanimelist.net/anime/<id>` 或 `/manga/<id>`）。
+
+Tonkatsu Box 没有单独的「On-Hold」状态，所以 MAL 上 On-Hold 的条目会作为**已弃置**导入，这个状态已经涵盖了你暂停中的作品。
 
 ## 使用要求
 

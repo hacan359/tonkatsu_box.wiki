@@ -35,6 +35,10 @@ Time Spent is included in `.xcollx` exports when "Include user data" is enabled.
 
 Tags are shared across the whole app, and an item can carry as many of them as you like. On the detail card the tags sit in their own row below the description. Tap it to open the picker: check the tags you want, or type a new name and create it on the spot. Everything you create lands in the same shared set, so the tags you use in one collection are ready to reuse in every other one.
 
+The picker has a search field at the top that filters a long tag list down to what you type. When your text doesn't match an existing tag, a **Create** row appears so you can add that tag right there without leaving the picker.
+
+You can also arrange the tag chips on a card in your own order. Drag a chip to move it, and the card keeps that order for this item. Tags you haven't arranged by hand stay in the global order set in the tag manager.
+
 See [[Collections|Collections]] for the global tag manager and tag filtering.
 
 ## Releases bell
@@ -155,6 +159,8 @@ For TV shows and anime series, an episode tracker appears:
 * Mark individual episodes as watched
 * Mark entire seasons as watched
 * Progress bar shows how much you've seen
+
+Special episodes (season 0) are listed too. They sit at the end, after the regular seasons, and they don't count toward the watched-progress percentage, so the bar tracks the main run only.
 
 For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes.
 

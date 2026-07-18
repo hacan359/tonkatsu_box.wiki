@@ -7,7 +7,7 @@ Import your anime and manga lists from a MyAnimeList XML export. Entries are mat
 | MAL data | Tonkatsu Box |
 |----------|-------------|
 | Anime / manga entries | Items matched to AniList by MAL ID |
-| `my_status` | Status (Watching/Reading → In Progress, On-Hold → Planned, etc.) |
+| `my_status` | Status (Watching/Reading → In Progress, On-Hold → Dropped, etc.) |
 | `my_score` (1-10) | User rating |
 | `my_watched_episodes` | Current episode (anime) |
 | `my_read_chapters` / `my_read_volumes` | Current chapter / volume (manga) |
@@ -18,6 +18,8 @@ Import your anime and manga lists from a MyAnimeList XML export. Entries are mat
 | Entries not found on AniList | Added to Wishlist with the MAL note |
 
 A link back to the MyAnimeList page (`https://myanimelist.net/anime/<id>` or `/manga/<id>`) is added to every imported item's comment.
+
+Tonkatsu Box has no separate "On-Hold" status, so MAL's On-Hold entries come in as **Dropped**, which already covers a title you have paused.
 
 ## Requirements
 

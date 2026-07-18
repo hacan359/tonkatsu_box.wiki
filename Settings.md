@@ -14,9 +14,11 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 ## Appearance
 
-**App Language** - switch between English, Русский and 中文. Changes the entire interface immediately.
+**App Language** - switch between English, Русский, 中文 and Español. Changes the entire interface immediately.
 
-**Content Language** - the language for movie and TV show descriptions fetched from TMDB. Choose English, Русский or 中文. This does not affect the app interface - only the content from TMDB. Picking 中文 as the app language sets this to Chinese automatically.
+**Content Language** - the language for movie and TV show descriptions fetched from TMDB. The list is now much wider, with around 45 languages to choose from, so you can read titles and descriptions in the one that suits you. This does not affect the app interface - only the content from TMDB. Picking 中文 as the app language sets this to Chinese automatically.
+
+**Cover size** - a slider that scales poster cards across the collection grid, All Items and Browse. Drag it up for bigger covers, which means fewer cards per row; drag it down to fit more.
 
 **Recommendations** - show or hide the "Similar titles" section on movie and TV show detail pages. When enabled, you'll see recommendations from TMDB at the bottom of each detail screen. Turn off if you prefer a cleaner detail view.
 
@@ -81,6 +83,12 @@ Under **Settings → Database** you can export or import your settings, move the
 * **Manga/VN**: "Reading One Piece" - chapter progress
 
 The RA icon appears on games linked to RetroAchievements, showing achievement count and award status (Beaten/Mastered). Status clears when you leave the detail screen. Requires Discord desktop app to be running.
+
+## Laboratory
+
+An experimental area, available in normal builds. It's where new ideas are tried out before they settle into the app.
+
+**Card banner gallery** - pick one of your collections and see several poster-card banner layouts drawn on your real posters, side by side, so you can compare them at a glance. A link at the top opens the project Discord channel, where you can vote for the design you like best.
 
 ## About
 

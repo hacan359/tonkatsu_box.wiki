@@ -117,6 +117,25 @@ There is no built-in key, so the Comics source stays empty until you add your ow
 - Comic Vine data is for **non-commercial use** only.
 - Comics appear inside the **Books** search tab alongside OpenLibrary and Fantlab, not as a separate tab.
 
+## Hardcover - for books (optional)
+
+Hardcover adds a book source to the Books search tab, and it lets you import a Hardcover library into a collection. It needs a free personal access key.
+
+### Step by step
+
+1. Go to [hardcover.app](https://hardcover.app/) and log in (or create a free account)
+2. Open your **account settings**
+3. Copy your **personal access key**
+4. In Tonkatsu Box: **Settings → API Keys → Hardcover section** → paste the key
+5. Tap **Test** to verify - you should see "Hardcover API token is valid"
+
+✅ Done! Open **Search → Books** and the Hardcover source now returns results. You can also import a library from **Settings → Import → Hardcover**.
+
+### Notes
+
+- The access key is valid for one year and renews each year, so you replace it once a year.
+- See [[Hardcover Import]] for how the library import and the edition picker work.
+
 ## No key needed
 
 These sources work without any API key:
@@ -141,6 +160,7 @@ These sources work without any API key:
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
 | Comic Vine | Comics & graphic novels | Free key (no built-in) | ~2 min |
+| Hardcover | Books (search + library import) | Free access key (no built-in) | ~2 min |
 | VNDB | Visual novels | No | - |
 | AniList | Manga | No | - |
 | OpenLibrary / Fantlab | Books | No | - |
