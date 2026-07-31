@@ -28,6 +28,8 @@ When exporting, an optional **"Include personal data"** checkbox is available. W
 * User status and dates (started, completed, last activity)
 * Personal notes (user comments)
 * Episode progress (current season, current episode)
+* Watched-episode marks - which exact episodes you ticked off, re-applied to the target collection on import
+* Likes and notes on episodes, seasons, chapters and the other units
 * Sort order and date added
 
 Files with personal data have a `user_data: true` flag in the header. On import, personal data is automatically restored when present. Files without the flag import as before (backward compatible).
@@ -53,7 +55,9 @@ Files with personal data have a `user_data: true` flag in the header. On import,
 
 **Full export** (`.xcollx`): All items, covers, metadata, canvas layout, and tier lists. Works offline on import.
 
-**Light export** (`.xcoll`): Items and metadata only, smaller file size. Requires API keys on import to fetch covers and details.
+**Light export** (`.xcoll`): Items and metadata only, smaller file size. Requires API keys on import to fetch covers and details. Each item is refetched from the provider it came from, so TVmaze shows, Kitsu and MangaDex titles and books all come back with their own source, not only TMDB and AniList items.
+
+> Light files exported by versions before 0.40 do not carry the provider id for books and MangaDex manga: those arrive unresolved and a **Refresh from source** on the item fixes them.
 
 When importing into an **existing collection**, duplicates are updated (author comment, rating) instead of skipped. Tier lists and tags from the file are imported normally. Canvas layout is skipped to avoid duplication (canvas items have no unique constraint).
 
@@ -86,7 +90,9 @@ In addition to file export, you can copy your collection as formatted text to th
 * **Copy as List**: Quick copy using the default template `{name} ({year})` - one click, no dialog
 * **Copy as Text…**: Opens a dialog with a customizable template, token chips, sort options, and a live preview
 
-Available tokens: `{name}`, `{year}`, `{rating}`, `{myRating}`, `{platform}`, `{status}`, `{genres}`, `{notes}`, `{type}`, `{#}`
+Available tokens: `{name}`, `{year}`, `{rating}`, `{myRating}`, `{platform}`, `{status}`, `{genres}`, `{notes}`, `{type}`, `{link}`, `{#}`
+
+`{link}` outputs the item's page on its source - IGDB for games, TMDB for movies and shows, AniList for anime and manga, your own link for custom items. `{type}` prints the type a custom item is displayed as (Game, Anime, ...) rather than a flat "Custom". An empty token is dropped together with its separator.
 
 Your custom template is saved between sessions.
 
@@ -110,6 +116,8 @@ Back up everything in one click: **Settings → Backup → Backup All Data**. Th
 * App settings
 
 Older backups made before some of these were added still restore fine; they simply won't bring in the parts they never had.
+
+A restore keeps the original dates: when each collection was created and when each item was added, so the "added by month" history in [[Statistics]] survives the round trip. Mood-grid caption and cell-label templates come back too.
 
 To restore: **Settings → Backup → Restore from Backup** → select the `.zip` file. A confirmation dialog shows a manifest preview (collection count, item count, wishlist count) with checkboxes for restoring wishlist and settings. Collections are always created as new (no merge). Wishlist entries are deduplicated by text.
 

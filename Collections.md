@@ -125,6 +125,9 @@ The direction label spells out what you'll get ("Newest first", "A-Z") instead o
 **Filter by:**
 * Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga, Books)
 * Subcategories - selecting the Games chip reveals platform chips underneath; Manga and Anime reveal format chips (Manhwa, OVA, Light Novel, ...). Chips are built from what's actually present in the collection.
+* **Favorite** - a segment in the same chevron bar that narrows the list to items you starred. It combines with the type, subcategory, tag, status and search filters.
+
+The item count on each media-type chevron follows the active subfilters - pick a platform or a format and the numbers narrow with it. Which chevrons are shown still depends on the unfiltered totals, so a type never disappears from the bar mid-filtering.
 
 > Want the platform and format chips visible without selecting a media type first? Turn on **Settings → Always show subcategories**.
 
@@ -166,7 +169,10 @@ Select multiple items and act on them in one go - works in every view (Grid, Lis
 * **Change status** for the whole selection (Not Started / Playing / Completed / Replaying / Dropped / Planned - labels adapt to media type)
 * **Export as PNG** - render the selected covers into one poster image to save or share
 * **Remove** selected items from the collection (with confirmation showing the count)
+* **Add tags / Remove tags** - both open the same tag picker used for a single item, with nothing pre-checked: a checked box means "apply this to all of them", not "this item has it". Adding is additive, removing drops only the tags you picked, so tags outside your pick and their manual order survive either way
 * **Move to top / Move to bottom** - visible only when the collection is set to manual (custom) sort; the selected group keeps its relative order in the new position
+
+On a narrow window the bar stacks into two rows: the counter keeps its own line and the actions get theirs.
 
 When more items are visible than you've selected, a **Select all visible** link appears next to the count, picking every item the current filters show.
 

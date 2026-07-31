@@ -20,11 +20,14 @@ At the top - a search field and a **source dropdown**. Select a source, type a q
 Sources in the dropdown are grouped with section headers and dividers:
 
 * **TMDB** - Movies, TV Shows, Anime
+* **TVmaze** - TV Shows
 * **IGDB** - Games
 * **AniList** - Anime, Manga
+* **Kitsu** - Anime, Manga
 * **MangaBaka** - Manga, manhwa, manhua, light novels
+* **MangaDex** - Manga
 * **VNDB** - Visual Novels
-* **Books** - OpenLibrary, Fantlab
+* **Books** - OpenLibrary, Fantlab, Google Books, Hardcover, ComicVine
 
 This makes it easy to find the right source when the list grows.
 
@@ -36,12 +39,19 @@ This makes it easy to find the right source when the list grows.
 | TV Shows | Series from TMDB | TMDB key (or built-in) |
 | Anime | Animated movies & series from TMDB | TMDB key (or built-in) |
 | Games | Games from IGDB (250K+ titles, 220 platforms) | IGDB key |
+| TV Shows (TVmaze) | Series from TVmaze, with seasons and episodes | No |
 | Anime | Japanese anime from AniList (episodes, studios, seasons, format) | No |
+| Anime (Kitsu) | Japanese anime from Kitsu, with per-episode data | No |
 | Manga (AniList) | Manga from AniList | No |
+| Manga (Kitsu) | Manga from Kitsu | No |
 | Manga (MangaBaka) | Manga, manhwa, manhua, and light novels from MangaBaka | No |
+| Manga (MangaDex) | Manga from MangaDex, with localized titles and chapter counts | No |
 | Visual Novels | Visual novels from VNDB | No |
 | Books (OpenLibrary) | Books from Open Library | No |
 | Books (Fantlab) | Books from Fantlab, with editions and similar titles | No |
+| Books (Google Books) | Books from Google Books | Google key (or built-in) |
+| Books (Hardcover) | Books from Hardcover, graphic novels included | Hardcover token |
+| Comics (ComicVine) | Comic volumes and issues from ComicVine | ComicVine key |
 
 To browse: select a source, leave the search field empty, apply filters and sort.
 
@@ -78,6 +88,29 @@ Filters are chip rows above the results. Most are multi-select popovers - tap to
 * **Format** - Manga / Novel / One-shot (AniList's own `MediaFormat` enum; manhwa/manhua are tracked separately by country of origin and aren't exposed as format values)
 * **Status** - Publishing / Finished / Not yet published / Cancelled / Hiatus
 * **Year** - filters by publication start date
+
+### Anime / Manga (Kitsu)
+
+Kitsu is keyless, searchable by title, and it also browses with an empty query:
+
+* **Subtype** - TV / Movie / OVA / ONA / Special for anime; manga / novel / one-shot and the rest for manga
+* **Status** - the title's release status
+* **Sort** - Relevance / Popular / Top rated / Newest
+
+A Kitsu anime card uses the provider's wide art as the card backdrop.
+
+### Manga (MangaDex)
+
+* **Genre** - multi-select
+* **Tag** - the provider's own tag list
+* **Status** - ongoing / completed / hiatus / cancelled
+* **Demographic** - shounen / shoujo / seinen / josei
+* **Content rating** - safe / suggestive / erotica / pornographic
+* **Sort** - relevance, popularity, latest upload and so on
+
+### TV Shows (TVmaze)
+
+Title search only, no filters and no browse mode. Films are not in the TVmaze catalog.
 
 ### Manga (MangaBaka)
 
@@ -143,5 +176,6 @@ Trending is available on all tabs but disabled by default. Customize visible sec
 * **No results?** Check that you selected the right source (Games vs Movies) and that the API key is set up
 * **Slow search?** IGDB and VNDB may take 1-2 seconds per query - this is normal
 * **Visual novels don't need a key** - VNDB is free and open, works immediately
+* **Keyless alternatives** - TVmaze for TV shows, Kitsu for anime and manga, MangaDex for manga, OpenLibrary and Fantlab for books: all work with no setup at all
 * **TMDB has a built-in key** - movie/TV search works even without your own key, but a personal key is recommended for heavy use
 * **Trending sort** - some sources support a "Trending" sort option to see what's popular right now

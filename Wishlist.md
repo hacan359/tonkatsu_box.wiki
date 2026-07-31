@@ -49,7 +49,7 @@ When a specific tag is selected, its menu also offers Rename and "Delete the tag
 
 ### Auto-tags from imports
 
-When a list import from MyAnimeList, Steam, RetroAchievements, or Trakt can't find some titles, they go to the wishlist with an automatic tag like *"MyAnimeList, 2026-05-18 14:32"*. Each import gets its own tag; two imports never merge into one. Any such tag can be wiped with one tap from its menu.
+When a list import from MyAnimeList, AniList, Steam, RetroAchievements, Trakt, Simkl, Kinorium, IGDB or Hardcover can't find some titles, they go to the wishlist with an automatic tag like *"MyAnimeList, 2026-05-18 14:32"*. Each import gets its own tag; two imports never merge into one. Any such tag can be wiped with one tap from its menu.
 
 If an entry was already in the wishlist without a tag, the next import gives it the import's tag. Tags you set by hand are never touched.
 

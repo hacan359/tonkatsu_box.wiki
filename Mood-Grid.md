@@ -22,20 +22,32 @@ A Mood Grid is the second board type inside the **Tier Lists** section, alongsid
 
 ## Filling cells
 
-* **Tap an empty cell** → the item picker opens. Pick any item from any of your collections.
-* **Tap a filled cell** → the picker opens preselected with a *Replace* action.
+A cell has two tap zones:
+
+* **Tap the cover** → the item picker opens (a filled cell opens it preselected with a *Replace* action).
+* **Tap the label below the cover** → the label text becomes editable right there.
 * **Right-click** (desktop) or **long-press** (mobile) a cell to open the contextual menu:
   * **Edit label** - change the category text under the cover
   * **Pick / Replace item** - open the picker
   * **Clear item** - remove the cover but keep the label
 
-The picker supports searching by name and filtering by a specific collection - *All collections* by default.
+The picker supports searching by name and filtering by a specific collection - *All collections* by default. It keeps the collection filter and the search text while the grid stays open, so picking ten items in a row does not mean re-typing the filter ten times. A title held in several collections is listed once.
+
+## Cell labels template
+
+Next to the row-caption template there is a per-grid **Cell labels** template that uses the same tokens. When you pick an item into a cell whose label is still empty, the label is filled in from that template. Labels you typed by hand are never overwritten.
 
 ## Resizing on the fly
 
 A small toolbar above the grid shows the current size and lets you change the number of rows and columns one step at a time. Adding rows or columns creates empty cells. Removing them asks for confirmation; cells outside the new bounds are deleted.
 
-Existing cells keep their position when the grid grows.
+Existing cells keep their position when the grid grows, and each cell keeps the source its title came from.
+
+## Cell size
+
+A size stepper in the same toolbar scales the cells between 80 and 240 - on screen and in the exported image alike. The value lasts for the session and comes back at the default the next time you open the grid.
+
+On a narrow window the toolbar reflows into two rows of equal-width controls. On desktop the grid has draggable scrollbars on both axes and pans with a mouse drag.
 
 ## Row captions
 
@@ -56,6 +68,8 @@ The **Export as image** button saves the grid as a PNG with a `made by Tonkatsu 
 
 * **Desktop**: the standard Save dialog. If you remove `.png` from the file name, the extension is added automatically.
 * **Android / iOS**: the system file picker; you can pick any folder, including Files, Drive or Photos.
+
+Empty cells are exported as blank slots - the on-screen `+` placeholder is not drawn into the image. A one-column grid at a small cell size still fits the footer credit line.
 
 ## When an item is missing
 

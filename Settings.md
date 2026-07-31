@@ -14,7 +14,7 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 ## Appearance
 
-**App Language** - switch between English, Русский, 中文 and Español. Changes the entire interface immediately.
+**App Language** - switch between English, Русский, 中文, Español, Português (Brasil) and Français. Changes the entire interface immediately.
 
 **Content Language** - the language for movie and TV show descriptions fetched from TMDB. The list is now much wider, with around 45 languages to choose from, so you can read titles and descriptions in the one that suits you. This does not affect the app interface - only the content from TMDB. Picking 中文 as the app language sets this to Chinese automatically.
 
@@ -64,6 +64,8 @@ Under **Settings → Database** you can export or import your settings, move the
 ## Import
 
 **Trakt Import** - import your watch history, ratings, and watchlist from Trakt.tv. [[Learn more|Trakt Import]]
+
+**Simkl Import** - sign in with a short code and bring movies, TV shows and anime from one Simkl account, with the episode watch history. [[Learn more|Simkl Import]]
 
 **Steam Library** - import your Steam game library with IGDB matching, playtime tracking, and wishlist fallback. Requires IGDB API key and Steam Web API key. [[Learn more|Steam-Import]]
 

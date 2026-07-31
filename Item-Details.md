@@ -156,13 +156,28 @@ For TV shows and anime series, an episode tracker appears:
 <img width="940" height="536" alt="series_tracker" src="https://github.com/user-attachments/assets/87bd8b49-9233-40d4-bdf5-a75be54be624" />
 
 * See all seasons and episodes
-* Mark individual episodes as watched
+* Mark individual episodes as watched - tap the row to toggle it
 * Mark entire seasons as watched
 * Progress bar shows how much you've seen
 
+A collapsed season row shows the season poster with the air year, an all-watched badge once you finish it, and its own progress bar next to the watched count. A button on the row marks the season's next unwatched episode in one tap, loading the season from its source first if needed.
+
+An episode row shows the episode still - dimmed with a check badge once watched - the title, air date, runtime and a two-line synopsis that expands on tap. Episodes with no still of their own borrow the season poster. Season posters and episode stills are stored on disk, so a tracker you have opened once works offline.
+
 Special episodes (season 0) are listed too. They sit at the end, after the regular seasons, and they don't count toward the watched-progress percentage, so the bar tracks the main run only.
 
-For anime, the tracker also supports per-episode progress tracking with watched episode count and total episodes.
+Marking an episode moves the item to In progress, and marking every episode completes it. The card badge shows watched of total ("12/22"), both inside the collection and on the All Items screen.
+
+### Which sources have the tracker
+
+| Item | Tracker |
+|------|---------|
+| TV shows (TMDB, TVmaze) | Full season and episode list |
+| Animated series (TMDB) | Full season and episode list |
+| Anime from Kitsu | Full season and episode list |
+| Anime from AniList | Watched-episode counter only |
+
+Kitsu anime open the same season accordion as TV shows. Seasons come from Kitsu's own episode data, so a long title keeps its real structure (Bleach: 16 seasons, 366 episodes) instead of one flat list, and episode numbering stays absolute the way anime is usually counted.
 
 [[More about episode tracking →|Collections]]
 
@@ -192,6 +207,10 @@ Books from **Fantlab** add two extras:
 
 * **Choose edition** - a Fantlab work often has many editions, each with its own cover, year, page count, ISBN, language, and publisher. Pick one and those details, including that cover, are saved onto the book.
 * **Similar books** - a row of related titles at the bottom of the page. Tap one to open it or add it to a collection. Only Fantlab books have this, since it's the one book source with a similar-titles feed.
+
+## Similar manga (MangaBaka & MangaDex)
+
+Manga that came from **MangaBaka** or **MangaDex** carry a horizontal row of similar titles at the bottom of the detail card. Tap a card to open its details sheet and add it to a collection from there.
 
 ## Recommendations (movies & TV shows)
 

@@ -144,12 +144,15 @@ These sources work without any API key:
 |--------|-----------------|
 | **VNDB** | Visual novels - search, browse by tags, ratings |
 | **AniList** | Anime and manga - search, browse by genre/format, progress |
+| **Kitsu** | Anime and manga - search, browse, per-episode data for the tracker |
 | **MangaBaka** | Manga, manhwa, manhua, light novels - search and browse |
+| **MangaDex** | Manga - search, browse, localized titles, chapter counts |
+| **TVmaze** | TV shows - title search, seasons, episodes, release calendar |
 | **OpenLibrary** | Books - search by title or author, covers, descriptions |
 | **Fantlab** | Books - search, editions with their own covers, similar titles |
 | **Pre-made collections** | .xcollx files with full libraries - fully offline |
 
-> The **Steam** and **RetroAchievements** importers also need keys, but you enter those on their own import screens, not here. See [[Steam Import]] and [[RetroAchievements Import]].
+> The **Steam**, **RetroAchievements** and **Simkl** importers also need a key or a sign-in, but you do that on their own import screens, not here. See [[Steam Import]], [[RetroAchievements Import]] and [[Simkl Import]].
 
 ## Summary
 
@@ -162,5 +165,8 @@ These sources work without any API key:
 | Comic Vine | Comics & graphic novels | Free key (no built-in) | ~2 min |
 | Hardcover | Books (search + library import) | Free access key (no built-in) | ~2 min |
 | VNDB | Visual novels | No | - |
-| AniList | Manga | No | - |
+| AniList / Kitsu | Anime, manga | No | - |
+| MangaBaka / MangaDex | Manga | No | - |
+| TVmaze | TV shows | No | - |
 | OpenLibrary / Fantlab | Books | No | - |
+| Simkl | Import movies, TV shows and anime | No - sign in with a code on the import screen | ~1 min |

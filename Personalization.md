@@ -1,6 +1,10 @@
 # Personalization
 
-A hub with two views built from your own library: a word cloud of what you collect, and recommendations of what to watch next. It opens from the round logo button in the middle of the navigation bar (bottom bar on phones, side rail on desktop). A pill at the top switches between **Genre cloud** and **Recommendations**.
+A hub with three views built from your own library: your library in numbers, a word cloud of what you collect, and recommendations of what to watch next. It opens from the round logo button in the middle of the navigation bar (bottom bar on phones, side rail on desktop). A pill at the top switches between **Statistics**, **Genre cloud** and **Recommendations**, and it opens on Statistics.
+
+## Statistics
+
+Counters, per-type breakdowns, a month-by-month ribbon, platforms, formats, tags and a shareable summary card - all computed from the local library, for all time or for one year. [[Full description →|Statistics]]
 
 ## Genre cloud
 

@@ -144,12 +144,15 @@ Hardcover 会在书籍搜索标签页中新增一个书籍来源，并让你把 
 |--------|-----------------|
 | **VNDB** | 视觉小说：搜索、按标签浏览、评分 |
 | **AniList** | 动画和漫画：搜索、按题材 / 格式浏览、进度 |
+| **Kitsu** | 动画和漫画：搜索、浏览，以及供追踪器使用的逐集数据 |
 | **MangaBaka** | 漫画、韩漫、条漫、轻小说：搜索和浏览 |
+| **MangaDex** | 漫画：搜索、浏览、本地化标题、章节数 |
+| **TVmaze** | 电视剧：按标题搜索、分季、分集、发行日历 |
 | **OpenLibrary** | 书籍：按书名或作者搜索、封面、描述 |
 | **Fantlab** | 书籍：搜索、各版本各自的封面、相似作品 |
 | **预制收藏** | 含完整库的 .xcollx 文件，完全离线 |
 
-> **Steam** 和 **RetroAchievements** 导入器也需要密钥，但你要在它们各自的导入界面上输入，而不是在这里。参见 [[从 Steam 导入|Steam-Import-ZH]] 和 [[从 RetroAchievements 导入|RetroAchievements-Import-ZH]]。
+> **Steam**、**RetroAchievements** 和 **Simkl** 导入器也需要密钥或登录，但那要在它们各自的导入界面上完成，而不是在这里。参见 [[从 Steam 导入|Steam-Import-ZH]]、[[从 RetroAchievements 导入|RetroAchievements-Import-ZH]] 和 [[从 Simkl 导入|Simkl-Import-ZH]]。
 
 ## 小结
 
@@ -162,5 +165,8 @@ Hardcover 会在书籍搜索标签页中新增一个书籍来源，并让你把 
 | Comic Vine | 漫画和图像小说 | 免费密钥（无内置） | 约 2 分钟 |
 | Hardcover | 书籍（搜索 + 书库导入） | 免费访问密钥（无内置） | 约 2 分钟 |
 | VNDB | 视觉小说 | 否 | - |
-| AniList | 漫画 | 否 | - |
+| AniList / Kitsu | 动画、漫画 | 否 | - |
+| MangaBaka / MangaDex | 漫画 | 否 | - |
+| TVmaze | 电视剧 | 否 | - |
 | OpenLibrary / Fantlab | 书籍 | 否 | - |
+| Simkl | 导入电影、电视剧和动画 | 否，在导入界面用代码登录 | 约 1 分钟 |

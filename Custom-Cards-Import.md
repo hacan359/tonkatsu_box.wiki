@@ -52,6 +52,8 @@ Platform text is matched against the app's platform list, ignoring case - you ca
 
 You don't have to type every field by hand. When you create or edit a single custom card, you can load a JSON or CSV file - the same formats this bulk import accepts - to fill the form for you. Pick the file, and the fields come in prefilled. You can still change anything before you save.
 
+The create form also has **My Notes** and **Tags** of its own (tags as a comma-separated list), and a loaded file prefills them from the `comment` and `tags` columns. On Create the note is saved as the item's personal comment and the tags go through the global tag system, creating the ones that don't exist yet. The edit form does not show these two fields - change the note and tags from the item's detail screen instead.
+
 ## See also
 
 * [[Import / Export|Import-Export]] - the `.xcollx` collection format and full backups

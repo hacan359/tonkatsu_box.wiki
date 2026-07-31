@@ -16,6 +16,8 @@ A show stays on the calendar only while it's in at least one collection. Remove 
 
 Pull down on the day or week list, or tap refresh, to check for newly announced episodes.
 
+Upcoming episodes are fetched from the provider the show came from - TMDB or TVmaze for series, Kitsu for anime - so a show does not have to be a TMDB one to be followed.
+
 > You're three seasons into a show and want to know when the next episode lands. Follow it, and each new episode shows up on the calendar as the date is announced.
 
 ## Adding your own dates

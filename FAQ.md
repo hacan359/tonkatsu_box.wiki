@@ -15,7 +15,13 @@ No. The app stores everything locally on your device. No registration, no cloud 
 <details>
 <summary><b>Are API keys free?</b></summary>
 
-Yes. IGDB (via Twitch), TMDB, and SteamGridDB all offer free API keys. VNDB doesn't require a key at all. See [[API Keys Setup]] for details.
+Yes. IGDB (via Twitch), TMDB, and SteamGridDB all offer free API keys. VNDB, Kitsu, MangaDex, MangaBaka, TVmaze, OpenLibrary and Fantlab don't require a key at all. See [[API Keys Setup]] for details.
+</details>
+
+<details>
+<summary><b>What interface languages are there?</b></summary>
+
+English, Русский, 中文 (Simplified), Español, Português (Brasil) and Français. Switch in **Settings → App Language**; the whole interface changes immediately. The language of movie and TV descriptions is a separate setting (**Content Language**, about 45 options).
 </details>
 
 <details>
@@ -120,7 +126,13 @@ If no gallery appears, the game's platform may not be supported or the title did
 <details>
 <summary><b>API ключи бесплатные?</b></summary>
 
-Да. IGDB (через Twitch), TMDB и SteamGridDB предоставляют бесплатные ключи. VNDB вообще не требует ключа. Подробнее: [[Настройка API ключей|API-Keys-Setup-RU]].
+Да. IGDB (через Twitch), TMDB и SteamGridDB предоставляют бесплатные ключи. VNDB, Kitsu, MangaDex, MangaBaka, TVmaze, OpenLibrary и Fantlab вообще не требуют ключа. Подробнее: [[Настройка API ключей|API-Keys-Setup-RU]].
+</details>
+
+<details>
+<summary><b>Какие есть языки интерфейса?</b></summary>
+
+English, Русский, 中文 (упрощённый), Español, Português (Brasil) и Français. Переключается в **Настройки → Язык приложения**, интерфейс меняется сразу. Язык описаний фильмов и сериалов - отдельная настройка (**Язык контента**, около 45 вариантов).
 </details>
 
 <details>
@@ -201,7 +213,7 @@ Windows, Linux, Android и macOS (экспериментально - сборк�
 
 [ScreenScraper](https://www.screenscraper.fr/) - это коммьюнити-база с дополнительным игровым артом, которого нет в IGDB: оригинальные обложки коробок (лицо/тыл, 3D), wheel/marquee, тайтл-экраны, скриншоты, фан-арт, mix-рендеры. Покрывает 52 ретро- и современные платформы.
 
-Чтобы включить - зарегистрируйтесь бесплатно на [screenscraper.fr](https://www.screenscraper.fr/) и введите **ssid** и **sspassword** в **Настройки → API ключи → ScreenScraper**. Ключи разработчика уже зашиты в приложение. Бесплатным участникам доступно 20 000 запросов в сутки; результаты кешируются на 30 дней. Подробнее: [[Настройка API ключей#screenscraper--расширенные-медиа-для-игр-опционально|Настройка API ключей]].
+Чтобы включить - зарегистрируйтесь бесплатно на [screenscraper.fr](https://www.screenscraper.fr/) и введите **ssid** и **sspassword** в **Настройки → API ключи → ScreenScraper**. Ключи разработчика уже зашиты в приложение. Бесплатным участникам доступно 20 000 запросов в сутки; результаты кешируются на 30 дней. Подробнее: [[Настройка API ключей|API-Keys-Setup-RU]].
 
 Если галереи нет, либо платформа игры не поддерживается, либо название не сопоставилось ни с одной записью ScreenScraper.
 </details>

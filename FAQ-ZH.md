@@ -13,7 +13,13 @@
 <details>
 <summary><b>API 密钥是免费的吗？</b></summary>
 
-是的。IGDB（通过 Twitch）、TMDB 和 SteamGridDB 都提供免费的 API 密钥。VNDB 则完全不需要密钥。详见 [[API 密钥设置|API-Keys-Setup-ZH]]。
+是的。IGDB（通过 Twitch）、TMDB 和 SteamGridDB 都提供免费的 API 密钥。VNDB、Kitsu、MangaDex、MangaBaka、TVmaze、OpenLibrary 和 Fantlab 则完全不需要密钥。详见 [[API 密钥设置|API-Keys-Setup-ZH]]。
+</details>
+
+<details>
+<summary><b>有哪些界面语言？</b></summary>
+
+English、Русский、中文（简体）、Español、Português (Brasil) 和 Français。在 **设置 → 应用语言** 中切换，整个界面会立即改变。电影和剧集描述的语言是另一项设置（**内容语言**，约 45 个选项）。
 </details>
 
 <details>

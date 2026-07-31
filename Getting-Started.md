@@ -27,7 +27,7 @@ The first time you open the app, a 6-step wizard will guide you through setup.
 
 **Step 2 - Your Name**: Enter your name - it will appear as the author on collections you create and share.
 
-**Step 3 - Language**: Choose the app interface language (English, Русский, or 中文). The wizard switches language instantly.
+**Step 3 - Language**: Choose the app interface language (English, Русский, 中文, Español, Português (Brasil) or Français). The wizard switches language instantly.
 
 **Step 4 - API Keys**: Enter your IGDB credentials to search games. You can skip this and do it later in Settings. [[Detailed API Keys guide|API Keys Setup]]
 
