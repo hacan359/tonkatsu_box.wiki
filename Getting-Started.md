@@ -41,7 +41,7 @@ The first time you open the app, a 6-step wizard will guide you through setup.
 
 ### 1. Search for something
 
-Go to the **Search** tab. Pick a source from the dropdown (Movies, TV Shows, Games, Anime, Visual Novels). Type a title.
+Go to the **Search** tab. Pick what you are looking for in the first segment of the filter bar (Movies, TV Shows, Games, Anime, Manga, Visual Novels, Books) and type a title. Every provider of that type answers at once; the **Sources** row underneath lets you switch individual ones off.
 
 <img width="951" height="536" alt="search screen" src="https://github.com/user-attachments/assets/76e94bcd-8862-4593-92b8-bad3824de8f2" />
 
@@ -73,9 +73,10 @@ You can use most of the app without setting up any API keys:
 * ✅ Canvas boards
 * ✅ Wishlist
 * ✅ Export and share collections
-* ✅ Search visual novels (VNDB - no key needed)
+* ✅ Search visual novels, anime, manga and books (VNDB, AniList, Kitsu, MangaDex, MangaBaka, OpenLibrary, Fantlab - no key needed)
+* ✅ Pick a theme in **Settings → Appearance → Theme** (Dark or Sakura)
 
-API keys are needed to **search** for games (IGDB) and movies or TV shows (TMDB). [[Set up API keys|API Keys Setup]]
+API keys are needed to **search** for games (IGDB) and movies or TV shows (TMDB, TheTVDB - both ship with a built-in key). [[Set up API keys|API Keys Setup]]
 
 ## Quick start with pre-made collections
 

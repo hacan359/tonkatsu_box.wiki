@@ -4,12 +4,12 @@ Your library in numbers. It is the first view of the personalization hub - the r
 
 Everything is counted from your own local library. No key, no account, no network.
 
-## Period tabs
+## Period
 
-Underline tabs at the top pick the period:
+A dropdown across from the headline picks the period:
 
 * **All time** - the whole library.
-* **A year** - one calendar year, one tab per year that has activity.
+* **A year** - one calendar year, offered for the recent years that have activity.
 
 Every block below follows the selected period.
 

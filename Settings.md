@@ -14,6 +14,8 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 ## Appearance
 
+**Theme** - the app is no longer dark-only. The picker offers **Dark** (the original palette, unchanged) and **Sakura**, a soft light theme: a pink palette with darkened media-type accents, its own rose-tinted background wallpaper and pink counter badges. Switching applies instantly and returns you to the home screen.
+
 **App Language** - switch between English, Русский, 中文, Español, Português (Brasil) and Français. Changes the entire interface immediately.
 
 **Content Language** - the language for movie and TV show descriptions fetched from TMDB. The list is now much wider, with around 45 languages to choose from, so you can read titles and descriptions in the one that suits you. This does not affect the app interface - only the content from TMDB. Picking 中文 as the app language sets this to Chinese automatically.

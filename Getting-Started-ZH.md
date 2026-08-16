@@ -41,7 +41,7 @@ Windows 和 Linux 版本只需简单下载即可。在 Android 上，你有多�
 
 ### 1. 搜索点什么
 
-进入**搜索**标签页。从下拉菜单中选择来源（电影、电视剧、游戏、动画、视觉小说）。输入标题。
+进入**搜索**标签页。在筛选栏的第一段选择你要找什么（电影、剧集、游戏、动漫、漫画、视觉小说、书籍），然后输入标题。该类型下的所有来源会同时作答；下方的**来源**行可以逐个关闭不需要的来源。
 
 <img width="951" height="536" alt="search screen" src="https://github.com/user-attachments/assets/76e94bcd-8862-4593-92b8-bad3824de8f2" />
 
@@ -73,9 +73,10 @@ Windows 和 Linux 版本只需简单下载即可。在 Android 上，你有多�
 * ✅ 看板
 * ✅ 愿望单
 * ✅ 导出和分享收藏
-* ✅ 搜索视觉小说（VNDB，无需密钥）
+* ✅ 搜索视觉小说、动画、漫画和书籍（VNDB、AniList、Kitsu、MangaDex、MangaBaka、OpenLibrary、Fantlab，均无需密钥）
+* ✅ 在 **设置 → 外观 → 主题** 中选择主题（深色或樱花）
 
-**搜索**游戏（IGDB）以及电影或电视剧（TMDB）时需要 API 密钥。[[设置 API 密钥|API-Keys-Setup-ZH]]
+**搜索**游戏（IGDB）以及电影或剧集（TMDB、TheTVDB，两者都自带内置密钥）时需要 API 密钥。[[设置 API 密钥|API-Keys-Setup-ZH]]
 
 ## 用现成收藏快速上手
 

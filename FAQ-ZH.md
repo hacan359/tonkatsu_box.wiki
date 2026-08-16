@@ -13,7 +13,7 @@
 <details>
 <summary><b>API 密钥是免费的吗？</b></summary>
 
-是的。IGDB（通过 Twitch）、TMDB 和 SteamGridDB 都提供免费的 API 密钥。VNDB、Kitsu、MangaDex、MangaBaka、TVmaze、OpenLibrary 和 Fantlab 则完全不需要密钥。详见 [[API 密钥设置|API-Keys-Setup-ZH]]。
+是的。IGDB（通过 Twitch）、TMDB、TheTVDB 和 SteamGridDB 都提供免费的 API 密钥。VNDB、Kitsu、AniList、MangaDex、MangaBaka、TVmaze、OpenLibrary 和 Fantlab 则完全不需要密钥。详见 [[API 密钥设置|API-Keys-Setup-ZH]]。
 </details>
 
 <details>
@@ -103,4 +103,30 @@ Windows、Linux、Android 和 macOS（实验性：该版本未签名，维护者
 要启用它，请在 [screenscraper.fr](https://www.screenscraper.fr/) 上免费注册一个账号，然后在 **设置 → API 密钥 → ScreenScraper** 中填入你的 **ssid** 和 **sspassword**。开发者凭据已经内置在应用中。免费会员每天可发起 20000 次请求；结果会缓存 30 天。详见 [[API 密钥设置|API-Keys-Setup-ZH]]。
 
 如果没有出现画廊，可能是该游戏的平台不受支持，或者标题没有匹配到任何 ScreenScraper 条目。
+</details>
+
+<details>
+<summary><b>可以在浏览器里运行 Tonkatsu Box 吗？</b></summary>
+
+可以 - 自托管即可。在自己的机器或家庭服务器上执行 `docker compose up -d --build`，然后从任意设备打开 `http://<服务器IP>:8080`。数据库、封面缓存和 API 密钥都在服务器上，因此所有设备共用同一个库。桌面端专属功能（VGMaps、Discord Rich Presence、Kodi、手柄、局域网同步、用户配置）在浏览器中会被隐藏。参见 [[自托管（Web）|Self-Hosting-ZH]]。
+
+Web 版没有账号和密码 - 请只在局域网内使用。
+</details>
+
+<details>
+<summary><b>应用只有深色主题吗？</b></summary>
+
+不是。**设置 → 外观 → 主题** 提供 **深色** 和 **樱花** 两种：后者是柔和的浅色主题，有自己的配色、壁纸和强调色。切换即时生效。
+</details>
+
+<details>
+<summary><b>为什么同一部电影出现了两次？</b></summary>
+
+从 0.42 起电影是多来源的：同一部作品可以分别来自 TMDB 和 TheTVDB，两者作为各自独立的条目被追踪，拥有各自的 id 和封面。在搜索页的「来源」行里关掉你不需要的那个来源即可。
+</details>
+
+<details>
+<summary><b>为什么升级到 0.42 后电影封面重新下载了？</b></summary>
+
+封面缓存现在按来源分了命名空间，这样 TheTVDB 的海报就不会覆盖编号相同的 TMDB 影片的海报。已有封面会再抓取一次，之后照常缓存。
 </details>

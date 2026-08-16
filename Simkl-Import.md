@@ -22,7 +22,7 @@ Import your whole [Simkl](https://simkl.com/) library - movies, TV shows and ani
 ## How to import
 
 1. Go to **Settings → Import → Simkl Import**
-2. Tap **Get code**. The app shows a five-character code and a link to simkl.com/pin
+2. Tap **Get code**. The app shows a five-character code and a link to simkl.com/pin. A copy button next to the code puts it on the clipboard, so it does not have to be retyped by hand
 3. Open the link (right in the browser on desktop, on the phone or from another device), type the code and allow access
 4. The screen keeps checking on its own. As soon as you confirm, it shows **Connected account: your-name**
 5. Pick the import mode:

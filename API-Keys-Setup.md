@@ -59,6 +59,24 @@ After setting up TMDB, you can choose the language for movie/show descriptions:
 
 This controls the language of titles, descriptions, and genres from TMDB.
 
+## TheTVDB - a second source for movies & TV shows (optional)
+
+TheTVDB answers alongside TMDB in movie and TV search, and its series bring their own seasons and episodes to the episode tracker.
+
+1. Go to [thetvdb.com](https://thetvdb.com/) and create a free account
+2. Open [thetvdb.com/api-information](https://thetvdb.com/api-information) and request a **v4** API key
+3. Copy the key
+4. In Tonkatsu Box: **Settings → API Keys → TheTVDB API (Movies & TV)** → paste the key → **Test**
+
+The Test button performs a real sign-in, so an invalid key is reported immediately. A **Reset** action puts the built-in key back.
+
+### Notes
+
+* TheTVDB publishes no user rating, only a popularity score - its titles carry no rating badge.
+* Genre and year filters apply in **browse** mode. TheTVDB's search endpoint takes no filters, so with a query typed in they do not narrow the result.
+* Without a key the two TheTVDB chips start switched off instead of failing every request.
+* Movies are multi-source now: the same film can come from TMDB and from TheTVDB and they are tracked as separate entries. After upgrading to 0.42 movie covers are re-downloaded once, because the cover cache is namespaced per provider.
+
 ## SteamGridDB - for game artwork on boards (optional)
 
 1. Go to [steamgriddb.com](https://www.steamgriddb.com/) and create a free account
@@ -160,6 +178,7 @@ These sources work without any API key:
 |--------|----------|--------------|----------------|
 | IGDB | Games (250K+ titles) | Yes (free Twitch token) | ~2 min |
 | TMDB | Movies, TV, Anime | Yes (free) or use built-in | ~3 min |
+| TheTVDB | Movies, TV (second source, own episodes) | Free v4 key or use built-in | ~2 min |
 | SteamGridDB | Game artwork for boards | Optional (has built-in) | ~1 min |
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
 | Comic Vine | Comics & graphic novels | Free key (no built-in) | ~2 min |

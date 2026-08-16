@@ -34,6 +34,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🖼️ [[Mood Grid]]
 * 👤 [[User Profiles]]
 * ⚙️ [[Settings]]
+* 🐳 [[Self-Hosting (Web)|Self-Hosting]]
 * 🎧 [[Discord Rich Presence]]
 * 🤝 [[Contributing Collections]]
 * ❓ [[FAQ]]
@@ -68,6 +69,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🖼️ [[Mood-сетка|Mood-Grid-RU]]
 * 👤 [[Профили пользователей|User-Profiles-RU]]
 * ⚙️ [[Настройки|Settings-RU]]
+* 🐳 [[Selfhost (веб)|Self-Hosting-RU]]
 * 🎧 [[Discord Rich Presence|Discord-Rich-Presence-RU]]
 * 🤝 [[Контрибуция коллекций|Contributing-Collections-RU]]
 * ❓ [[FAQ]]
@@ -102,6 +104,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 * 🖼️ [[心情格|Mood-Grid-ZH]]
 * 👤 [[用户配置|User-Profiles-ZH]]
 * ⚙️ [[设置|Settings-ZH]]
+* 🐳 [[自托管（Web）|Self-Hosting-ZH]]
 * 🎧 [[Discord Rich Presence|Discord-Rich-Presence-ZH]]
 * 🤝 [[贡献收藏|Contributing-Collections-ZH]]
 * ❓ [[常见问题|FAQ-ZH]]
@@ -114,6 +117,7 @@ Free, open-source collection manager for games, movies, TV shows, anime, visual 
 
 * **Windows / Linux / macOS**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
 * **Android**: [Latest Release](https://github.com/hacan359/tonkatsu_box/releases/latest)
+* **Browser**: run it yourself with Docker - see [[Self-Hosting (Web)|Self-Hosting]]
 
 ## Links
 

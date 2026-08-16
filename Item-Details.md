@@ -110,6 +110,8 @@ Links are matched by the title itself, not by an internal row number, so they ke
 * **Started** - when you started playing / watching / reading
 * **Completed** - when you finished
 
+An already-set date can also be erased: the picker has a **No date** action, for media you consumed long ago whose dates nobody remembers. Clearing a date never touches the status - a film stays completed with an unknown watch date. The usual automation is intact in both directions: setting a date still syncs the status, and a status change still fills the dates.
+
 The dates the app fills in for you live behind the small info button (ℹ) in the header, to keep the card uncluttered:
 
 * **Added** - when the item first landed in the collection
@@ -172,7 +174,7 @@ Marking an episode moves the item to In progress, and marking every episode comp
 
 | Item | Tracker |
 |------|---------|
-| TV shows (TMDB, TVmaze) | Full season and episode list |
+| TV shows (TMDB, TVmaze, TheTVDB) | Full season and episode list |
 | Animated series (TMDB) | Full season and episode list |
 | Anime from Kitsu | Full season and episode list |
 | Anime from AniList | Watched-episode counter only |
@@ -208,9 +210,15 @@ Books from **Fantlab** add two extras:
 * **Choose edition** - a Fantlab work often has many editions, each with its own cover, year, page count, ISBN, language, and publisher. Pick one and those details, including that cover, are saved onto the book.
 * **Similar books** - a row of related titles at the bottom of the page. Tap one to open it or add it to a collection. Only Fantlab books have this, since it's the one book source with a similar-titles feed.
 
-## Similar manga (MangaBaka & MangaDex)
+## Similar manga
 
-Manga that came from **MangaBaka** or **MangaDex** carry a horizontal row of similar titles at the bottom of the detail card. Tap a card to open its details sheet and add it to a collection from there.
+Manga from **MangaBaka**, **MangaDex**, **AniList** and **Kitsu** carry a horizontal row of similar titles at the bottom of the detail card. Tap a card to open its details sheet and add it to a collection from there.
+
+## Similar anime
+
+An anime's detail page shows the same kind of row. AniList's community recommendations are the engine behind it - Kitsu has no such endpoint - but the results are shown as **Kitsu** titles, so anything you add from the row arrives with its seasons and the full episode tracker. A Kitsu seed is bridged to its AniList id first, so the row works whichever of the two the anime came from.
+
+The row is hidden while it loads, on failure, and when nothing comes back. No API key is needed for either carousel.
 
 ## Recommendations (movies & TV shows)
 

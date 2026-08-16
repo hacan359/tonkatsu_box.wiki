@@ -15,7 +15,7 @@ No. The app stores everything locally on your device. No registration, no cloud 
 <details>
 <summary><b>Are API keys free?</b></summary>
 
-Yes. IGDB (via Twitch), TMDB, and SteamGridDB all offer free API keys. VNDB, Kitsu, MangaDex, MangaBaka, TVmaze, OpenLibrary and Fantlab don't require a key at all. See [[API Keys Setup]] for details.
+Yes. IGDB (via Twitch), TMDB, TheTVDB and SteamGridDB all offer free API keys. VNDB, Kitsu, AniList, MangaDex, MangaBaka, TVmaze, OpenLibrary and Fantlab don't require a key at all. See [[API Keys Setup]] for details.
 </details>
 
 <details>
@@ -107,6 +107,32 @@ To enable it, register a free account on [screenscraper.fr](https://www.screensc
 If no gallery appears, the game's platform may not be supported or the title didn't match any ScreenScraper entry.
 </details>
 
+<details>
+<summary><b>Can I run Tonkatsu Box in a browser?</b></summary>
+
+Yes - self-host it. `docker compose up -d --build` on your own machine or home server, then open `http://<server-ip>:8080` from any device. The database, cover cache and API keys live on the server, so every device works with the same library. Desktop-only features (VGMaps, Discord Rich Presence, Kodi, gamepad, LAN sync, profiles) are hidden in the browser. See [[Self-Hosting (Web)|Self-Hosting]].
+
+There are no accounts or passwords in the web build - keep it on your LAN.
+</details>
+
+<details>
+<summary><b>Is the app dark-only?</b></summary>
+
+No. **Settings → Appearance → Theme** offers **Dark** and **Sakura**, a soft light theme with its own palette, wallpaper and accents. Switching applies instantly.
+</details>
+
+<details>
+<summary><b>Why does the same film appear twice?</b></summary>
+
+Movies are multi-source since 0.42: the same title can come from TMDB and from TheTVDB, and the two are tracked as separate entries with their own ids and covers. Switch off the provider you do not want in the Sources row on the Search screen.
+</details>
+
+<details>
+<summary><b>Why were my movie covers re-downloaded after updating to 0.42?</b></summary>
+
+The cover cache is now namespaced per provider, so a TheTVDB poster cannot overwrite the TMDB one for a film with the same number. Existing covers are fetched once more after the upgrade and then cached as before.
+</details>
+
 ---
 
 ## 🇷🇺 Русский
@@ -126,7 +152,7 @@ If no gallery appears, the game's platform may not be supported or the title did
 <details>
 <summary><b>API ключи бесплатные?</b></summary>
 
-Да. IGDB (через Twitch), TMDB и SteamGridDB предоставляют бесплатные ключи. VNDB, Kitsu, MangaDex, MangaBaka, TVmaze, OpenLibrary и Fantlab вообще не требуют ключа. Подробнее: [[Настройка API ключей|API-Keys-Setup-RU]].
+Да. IGDB (через Twitch), TMDB, TheTVDB и SteamGridDB предоставляют бесплатные ключи. VNDB, Kitsu, AniList, MangaDex, MangaBaka, TVmaze, OpenLibrary и Fantlab вообще не требуют ключа. Подробнее: [[Настройка API ключей|API-Keys-Setup-RU]].
 </details>
 
 <details>
@@ -216,4 +242,30 @@ Windows, Linux, Android и macOS (экспериментально - сборк�
 Чтобы включить - зарегистрируйтесь бесплатно на [screenscraper.fr](https://www.screenscraper.fr/) и введите **ssid** и **sspassword** в **Настройки → API ключи → ScreenScraper**. Ключи разработчика уже зашиты в приложение. Бесплатным участникам доступно 20 000 запросов в сутки; результаты кешируются на 30 дней. Подробнее: [[Настройка API ключей|API-Keys-Setup-RU]].
 
 Если галереи нет, либо платформа игры не поддерживается, либо название не сопоставилось ни с одной записью ScreenScraper.
+</details>
+
+<details>
+<summary><b>Можно ли запустить Tonkatsu Box в браузере?</b></summary>
+
+Да - через selfhost. `docker compose up -d --build` на своей машине или домашнем сервере, затем откройте `http://<ip-сервера>:8080` с любого устройства. База, кеш обложек и API-ключи живут на сервере, поэтому все устройства работают с одной библиотекой. Десктопные возможности (VGMaps, Discord Rich Presence, Kodi, геймпад, синхронизация по локальной сети, профили) в браузере скрыты. См. [[Selfhost (веб)|Self-Hosting-RU]].
+
+В веб-сборке нет аккаунтов и паролей - держите её в локальной сети.
+</details>
+
+<details>
+<summary><b>Приложение только тёмное?</b></summary>
+
+Нет. **Настройки → Оформление → Тема** предлагает **Тёмную** и **Сакуру** - мягкую светлую тему с собственной палитрой, обоями и акцентами. Переключение применяется мгновенно.
+</details>
+
+<details>
+<summary><b>Почему один и тот же фильм появляется дважды?</b></summary>
+
+С версии 0.42 фильмы мультиисточниковые: один и тот же тайтл может прийти из TMDB и из TheTVDB, и они ведутся как отдельные записи со своими id и обложками. Выключите ненужный источник в ряду «Источники» на экране поиска.
+</details>
+
+<details>
+<summary><b>Почему после обновления до 0.42 обложки фильмов перекачались?</b></summary>
+
+Кеш обложек теперь разделён по источникам, чтобы постер из TheTVDB не перезаписал постер из TMDB для фильма с тем же номером. Существующие обложки один раз скачиваются заново, а дальше кешируются как обычно.
 </details>

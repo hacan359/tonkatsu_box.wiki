@@ -6,14 +6,39 @@ Collections are the core of Tonkatsu Box - lists of items (games, movies, shows,
 
 <!-- ![Collections list](screenshot) -->
 
-The Collections tab shows all your collections as visual cards. Each card shows the name, item count, and a preview of covers.
+The Collections tab shows all your collections as visual cards.
+
+A grid card throws up to eight covers into a casual pile - every collection keeps its own stable arrangement, so a card always looks the same - and the pile gathers into a neat cascaded deck on hover or gamepad focus. The top cover carries a **+N** badge for the items beyond the visible ones.
+
+Under the name sit the item count and two markers of what is inside:
+
+* **Colored dots** - one per media type in the collection, dominant first, overlapping like an avatar stack. Past five types the rest collapse into a "+N" dot. Rich cards and the list view show the same dots.
+* **A spectrum strip** - a thin bar under the stats where each media type takes a slice sized to its share of the collection, like a language bar on a code repository.
 
 ## Creating a collection
 
 1. Go to **Collections** tab
 2. Tap **+ New Collection**
 3. Enter a name (e.g. "SNES RPGs", "2025 Watchlist", "Studio Ghibli")
-4. Done - the collection is ready, start adding items
+4. Optionally tick **Hidden collection** - see below
+5. Done - the collection is ready, start adding items
+
+## Hidden collections
+
+A collection can be marked hidden when you would rather not delete it, but also would rather not see it - a gift list, a guilty-pleasure shelf, anything you do not want on screen when someone looks over your shoulder.
+
+Mark it hidden in one of three places:
+
+* the **Hidden collection** checkbox in the New Collection dialog,
+* the same checkbox in the Edit dialog,
+* right-click (or long-press) the card → the hidden toggle.
+
+What changes:
+
+* The card shows a placeholder instead of the cover mosaic - and a hidden collection always uses the classic card, never a hero image.
+* Its items drop out of the **All Items** screen and out of the preference cloud.
+
+What does not change: the collection keeps its name and count in the list, opens normally, stays a target in every collection picker, still counts in **Statistics**, and exports without the flag. Toggling applies instantly, in both directions. A full backup remembers which collections were hidden and re-hides them on restore.
 
 ## Adding items
 
@@ -50,9 +75,15 @@ On the Canvas board, each platform version appears as a separate card.
 
 The default view. Items displayed as a visual grid with cover art. Tap any item to open its details.
 
-### Poster card banner
+### What an item card shows
 
-Every item card carries a translucent banner along the bottom of the poster. It shows the title, the rating and year, and your reading or watching progress. On desktop, hovering a card expands the banner so the full title fits. The banner shows up wherever cards appear - the collection grid, All Items, and Browse.
+The title sits **under** the artwork in a block of fixed height, together with its meta line - rating, platform, year, type, genre. The poster itself stays clear, and cards in a row line up however long the titles are. A long name is cut with an ellipsis; the full one comes up as a tooltip.
+
+The meta line opens with the **logo of the source** the entry came from - AniList, MangaDex, IGDB, TMDB, TheTVDB and the rest - so it is clear at a glance where a title is tracked. Clicking the logo opens that title's page on the source in a browser; local and custom items keep the logo as a plain marker.
+
+What stays on the poster is a thin translucent strip along the bottom: the status dot and tag on the left, the progress and its bar on the right. For an item with none of them the strip disappears entirely and the poster is bare.
+
+This is the same card everywhere it appears - the collection grid, All Items, Search and Browse.
 
 ### List view
 
@@ -208,7 +239,8 @@ Empty tokens are automatically cleaned up with their surrounding separators.
 ## Editing a collection
 <img width="951" height="536" alt="long_tap_collection" src="https://github.com/user-attachments/assets/8a71af9f-e4d2-4dec-9e15-b45851b95ccc" />
 
-* **Rename / edit** (the dialog also handles description and cover image): long-press (or right-click) the collection → Rename - opens a dialog where you can change the name, add a description, and pick a cover image (see *Personalized view* below)
+* **Rename / edit** (the dialog also handles description, cover image and the hidden flag): long-press (or right-click) the collection → Rename - opens a dialog where you can change the name, add a description, mark it hidden, and pick a cover image (see *Personalized view* below)
+* **Hide / unhide**: long-press (or right-click) → the hidden toggle, applied instantly
 * **Delete**: long-press → Delete (items are not deleted, they become uncategorized)
 
 ## Personalized view
