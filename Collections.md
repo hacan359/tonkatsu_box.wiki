@@ -128,8 +128,11 @@ Each item in a collection has a status:
 | Replaying | Going through a finished title again (Rewatching for movies / TV / anime, Rereading for manga & books) |
 | Dropped | Gave up |
 | Planned | Want to play / watch later |
+| Ignored | Kept in the library, parked on purpose |
 
-Change status by tapping an item → status selector at the top of the detail screen. Replaying leaves the started and completed dates alone, so the item stays finished. See [[Item Details|Item-Details#status]] for the rewatch counter that pairs with it.
+Change status by tapping an item → status selector at the top of the detail screen. Replaying leaves the started and completed dates alone, so the item stays finished.
+
+Ignored works like any other status: pick it on the card, in the table cell or from the bulk menu, filter by it, and see it in the collection statistics. It keeps the dates untouched, sorts last, and an import or a tracker sync never pulls an item out of it. See [[Item Details|Item-Details#status]] for the rewatch counter that pairs with it.
 
 ## Rating
 
@@ -154,7 +157,8 @@ Tap the sort/filter icons in the collection toolbar:
 The direction label spells out what you'll get ("Newest first", "A-Z") instead of a generic ascending/descending. Editing a rating or status right on a card re-sorts the list immediately.
 
 **Filter by:**
-* Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga, Books)
+* Media type (Games, Movies, TV Shows, Animation, Visual Novels, Manga, Books, Audio)
+* **Status** - the dropdown above the grid takes several statuses at once. The menu stays open while you tick them, an item passes when it matches any of the ticked ones, and the segment reads "Statuses: 3" past the first. **All** clears the set.
 * Subcategories - selecting the Games chip reveals platform chips underneath; Manga and Anime reveal format chips (Manhwa, OVA, Light Novel, ...). Chips are built from what's actually present in the collection.
 * **Favorite** - a segment in the same chevron bar that narrows the list to items you starred. It combines with the type, subcategory, tag, status and search filters.
 
@@ -162,13 +166,23 @@ The item count on each media-type chevron follows the active subfilters - pick a
 
 > Want the platform and format chips visible without selecting a media type first? Turn on **Settings → Always show subcategories**.
 
-**The search field** (top bar) inside a collection and on the All Items screen matches against:
+## Searching inside the library
+
+**The search field** in the top bar, inside a collection and on the All Items screen, has a mode menu in front of it: **By title** or **By details**. Both modes ignore case.
+
+**By title** matches:
 
 * Title name
 * Tag name
 * **Personal notes and author review** - you can find titles by what you wrote about them
+* The artist of an album and the author of a book
 
-Case-insensitive.
+**By details** matches what the title is made of: genres, tags, studios, authors, publishers, subjects, developers, artists, album label, platform, format, season and release year, across every media type.
+
+* A comma chains conditions with AND, a slash (or `|`) inside one condition gives OR: `horror / thriller, 2019` finds horror or thriller titles released in 2019.
+* A phrase counts as one value, so `kyoto animation` looks for that studio and not for the two words apart.
+
+On an item card the genres, the anime and manga tags, manga authors, an album label and a custom item's platform are chips. Tap one and the card closes, and the value runs as a details search on the screen underneath. With a details query already on screen, the tapped value joins it as one more AND condition. Tap a chip from Search or Releases and you land on Home with that query.
 
 ## Right-click context menu
 
@@ -250,7 +264,9 @@ Give each collection its own cover image and one-line description. Toggle **Sett
 When on:
 
 * **Collection cards on the Home screen** switch from the 3+3 cover mosaic to a full-bleed hero image, with the name, description, and stats overlaid in the bottom-left corner. Collections without a custom cover use one of a few bundled default banners (assigned automatically).
-* **The collection screen** gets a large hero banner at the top (image on the right, title and description on the left) that scrolls along with the grid.
+* **The collection screen** gets a large hero banner at the top (image on the right, title and description on the left) that scrolls along with the grid. The banner carries the collection name and the back control, and it stays on screen while the items load.
+
+**Settings → Appearance → Collection banner style** picks how that banner is drawn: **Classic**, **Comic**, **Sticker album**, **Brutalist** or **Strips**. Every style except Classic adds a per-status summary of the collection - a proportional color bar with a dot-and-count legend, round status badges or boxy counters, depending on the style. Strips cuts the photo into one full-bleed picture split by two slanted cuts. Comic and Sticker album draw on a fixed paper-and-ink palette; the rest follow the app theme.
 
 Pick a cover via long-press / right-click on a collection → **Rename** (the dialog also handles description and cover) → **Choose image**. Recommended dimensions: **2560×1080 (21:9)**. Place the main subject on the **right side** - the left is covered by the title, and the bottom fades into the background. Use **Remove image** to fall back to the bundled default.
 
@@ -258,19 +274,20 @@ Covers are stored locally and included in full `.xcollx` exports, so they travel
 
 ## Status filter on All Items
 
-The "All Items" screen on the Home tab has a status filter dropdown chip. Filter your items by:
+The "All Items" screen on the Home tab has a status filter dropdown chip. Tick as many statuses as you want:
 
 * **In Progress** (default) - what you're currently playing / watching
 * **Planned** - your backlog
 * **Not Started** - items with no activity yet
 * **Completed** - finished items
 * **Dropped** - items you gave up on
+* **Ignored** - titles you parked
 
-Your selection persists between sessions.
+An item passes when it carries any of the ticked statuses. **All** clears the set. The whole set persists between sessions, per profile.
 
 Right after the status filter sits a **favorites** toggle - flip it to see only the items you marked with the heart. It also remembers its state, separately for each profile.
 
-On the All Items grid each collection group is headed by the collection name with a thick accent underline, the total count, a small tally per media type (the type icon with its number) and a favorites count. Items in no collection group under a muted grey Uncategorized header.
+On the All Items grid each collection group is headed by the collection name with a thick accent underline, the total count, a small tally per media type (the type icon with its number) and a favorites count. Tap the name to open that collection; while a multi-select is running the name stays inert. Items in no collection group under a muted grey Uncategorized header.
 
 ## Sort in collection picker
 
@@ -288,16 +305,27 @@ Tags are your own labels for grouping items - "RPG", "Favorites", "Backlog", wha
 
 Any of these opens the picker. Check as many tags as you want, or type a name and create it on the spot. On a card the badge shows the first tag plus a "+N" counter when there are more.
 
-### The tag manager
+### The tag manager and the picker
 
-Open the global manager from the collections screen menu or from inside a collection. From there you can:
+**Manage tags** and the **Select tags** picker share one body, so every tag edit is available wherever you open tags:
 
-* create a tag
-* rename it
-* give it a background color, and an optional label color for when the automatic white text is hard to read
-* drag tags to reorder them
-* see how many items use each tag
-* delete a tag
+* a search field that filters the list as you type, with a **Create «…»** row for a name that does not exist yet
+* rename, background color and an optional label color for when the automatic white text is hard to read
+* how many items use each tag
+* delete
+* drag tags to reorder them in manual mode
+
+Edits in a picker row apply to the tag itself right away, independent of the checkboxes: the checkbox says which tags go on the item, the color dots and the rename apply to every item that carries the tag.
+
+A sort menu offers **Manual** (your drag order), **A–Z** and **Z–A**. The choice is remembered per profile and it also orders the tag bar above a collection and the filter sheet on narrow screens.
+
+Two tags cannot share a name: the create row hides as soon as the typed name matches an existing tag, ignoring case.
+
+### The tag bar above the grid
+
+On a wide screen the tags of the open collection sit in one chip row above the items, each chip with the tag name and how many items in this collection carry it. The **Group** toggle comes first in the row, then a reset chip showing how many tags are active. Tap chips to combine them the same way as in the filter sheet.
+
+When the chips overflow, the row scrolls sideways: edge-fade arrows on desktop, the mouse wheel, or a drag with touch or mouse. Narrow screens keep tags and sorting in the sheet behind the filter-bar button.
 
 ### Grouping and filtering
 

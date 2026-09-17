@@ -22,6 +22,10 @@ At the top - the cover image, title, and key information:
 * For manga: **chapters and volumes**
 * For visual novels: **length, developers, platforms**
 * For books: **page count, author, publisher**
+* For albums: **artist, label, release year, track count**
+* For podcasts: **author and episode count**
+
+Genres, the anime and manga tags, manga authors, an album label and a custom item's platform are chips you can tap. A tap closes the card and searches your library for that value. [[How the details search reads a query →|Collections#searching-inside-the-library]]
 
 ## Time Spent
 
@@ -55,7 +59,7 @@ The flag belongs to the item in this particular collection: the same game in two
 
 <!-- ![Status selector](screenshot) -->
 
-Tap a segment in the status switcher to change it. The six statuses are:
+Tap a segment in the status switcher to change it. The seven statuses are:
 
 * **Not Started** - haven't touched it yet
 * **In Progress** - playing / watching / reading right now
@@ -63,8 +67,11 @@ Tap a segment in the status switcher to change it. The six statuses are:
 * **Replaying** - going through a finished title again (**Rewatching** for movies, TV and anime, **Rereading** for manga and books)
 * **Dropped** - gave up
 * **Planned** - want to get to it later
+* **Ignored** - kept in the library and left alone
 
 When you set "In Progress" the **Started** date is filled in with today (if it wasn't set already). Setting "Completed" fills in the **Completed** date.
+
+Ignored keeps both dates as they are. It sorts to the end of the list, and an import or a tracker sync leaves an ignored title where you put it.
 
 Switching to Replaying never touches those dates - the item stays finished, you're just marking that you're going through it another time.
 
@@ -111,6 +118,8 @@ Links are matched by the title itself, not by an internal row number, so they ke
 * **Completed** - when you finished
 
 An already-set date can also be erased: the picker has a **No date** action, for media you consumed long ago whose dates nobody remembers. Clearing a date never touches the status - a film stays completed with an unknown watch date. The usual automation is intact in both directions: setting a date still syncs the status, and a status change still fills the dates.
+
+For a film you watched in one sitting the picker has **Started and finished this day**: it writes the picked day into both fields at once and moves the title to Completed if it is not there yet.
 
 The dates the app fills in for you live behind the small info button (ℹ) in the header, to keep the card uncluttered:
 
@@ -182,6 +191,18 @@ Marking an episode moves the item to In progress, and marking every episode comp
 Kitsu anime open the same season accordion as TV shows. Seasons come from Kitsu's own episode data, so a long title keeps its real structure (Bleach: 16 seasons, 366 episodes) instead of one flat list, and episode numbering stays absolute the way anime is usually counted.
 
 [[More about episode tracking →|Collections]]
+
+## Track and episode tracker (audio)
+
+An album carries the track list of the edition you added, a podcast carries its episode feed, and both are ticked off the same way.
+
+* The circle on the left of a row toggles the listened mark. Tap the row itself to unfold a title that got cut off.
+* A multi-disc album groups its tracks under **Disc 1**, **Disc 2** and so on.
+* A podcast feed collapses into spans, one per year (per month when everything falls inside one year), newest open. The toggle on a span header marks the whole span listened, and clears it when every episode in it is already marked.
+* A progress bar counts what you marked against the loaded list.
+* The first mark moves the item to In progress, and marking everything completes it, the same way episodes work for a show.
+* Every row has the same heart and note controls as an episode row, so tracks and podcast episodes turn up on the likes page.
+* Opening a podcast refreshes its feed and picks up episodes published since your last visit, keeping the marks you already made.
 
 ## Likes and notes on episodes
 

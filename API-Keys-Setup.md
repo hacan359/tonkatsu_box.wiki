@@ -154,6 +154,25 @@ Hardcover adds a book source to the Books search tab, and it lets you import a H
 - The access key is valid for one year and renews each year, so you replace it once a year.
 - See [[Hardcover Import]] for how the library import and the edition picker work.
 
+## Podcast Index - for podcasts (optional)
+
+Podcast Index is the podcast catalog behind the Audio tab: podcast search, trending lists and the episode feed each podcast is saved with. Release builds ship with a built-in key pair, so podcasts work out of the box; a personal pair keeps your usage separate.
+
+### Step by step
+
+1. Go to [api.podcastindex.org](https://api.podcastindex.org/) and sign up
+2. Copy the **API key** and the **API secret** from the account page
+3. In Tonkatsu Box: **Settings → API Keys → Podcast Index API** → paste both
+4. Tap **Test** to verify - you should see "Podcast Index keys are valid"
+
+The welcome wizard asks for the same pair on first launch.
+
+### Notes
+
+- Podcast Index signs every request with the current time, so a system clock that drifts by minutes gets the pair rejected. Check the clock before the keys.
+- The pair travels with a settings dump and with a full backup.
+- On the self-hosted web build the server signs the requests, so the browser never sees the secret.
+
 ## No key needed
 
 These sources work without any API key:
@@ -168,6 +187,7 @@ These sources work without any API key:
 | **TVmaze** | TV shows - title search, seasons, episodes, release calendar |
 | **OpenLibrary** | Books - search by title or author, covers, descriptions |
 | **Fantlab** | Books - search, editions with their own covers, similar titles |
+| **MusicBrainz** | Music - albums, artists, editions and track lists, covers from the Cover Art Archive |
 | **Pre-made collections** | .xcollx files with full libraries - fully offline |
 
 > The **Steam**, **RetroAchievements** and **Simkl** importers also need a key or a sign-in, but you do that on their own import screens, not here. See [[Steam Import]], [[RetroAchievements Import]] and [[Simkl Import]].
@@ -183,9 +203,11 @@ These sources work without any API key:
 | ScreenScraper | Extra game media (52 platforms) | Free account on screenscraper.fr | ~2 min |
 | Comic Vine | Comics & graphic novels | Free key (no built-in) | ~2 min |
 | Hardcover | Books (search + library import) | Free access key (no built-in) | ~2 min |
+| Podcast Index | Podcasts (search + episode feeds) | Free key/secret pair or use built-in | ~2 min |
 | VNDB | Visual novels | No | - |
 | AniList / Kitsu | Anime, manga | No | - |
 | MangaBaka / MangaDex | Manga | No | - |
 | TVmaze | TV shows | No | - |
 | OpenLibrary / Fantlab | Books | No | - |
+| MusicBrainz | Music albums | No | - |
 | Simkl | Import movies, TV shows and anime | No - sign in with a code on the import screen | ~1 min |

@@ -154,6 +154,25 @@ Hardcover 会在书籍搜索标签页中新增一个书籍来源，并让你把 
 - 该访问密钥有效期为一年，每年续期一次，因此你每年需要更换一次。
 - 关于书库导入和版本选择器的工作方式，参见 [[从 Hardcover 导入|Hardcover-Import-ZH]]。
 
+## Podcast Index：用于播客（可选）
+
+Podcast Index 是「音频」标签页背后的播客目录：播客搜索、趋势榜，以及每个播客保存时附带的剧集源。发行版内置了一对密钥，播客开箱即用；自己的一对可以把用量分开。
+
+### 分步操作
+
+1. 打开 [api.podcastindex.org](https://api.podcastindex.org/) 并注册
+2. 从账户页复制 **API key** 和 **API secret**
+3. 在 Tonkatsu Box 中：**设置 → API 密钥 → Podcast Index API** → 两个都粘贴进去
+4. 点击 **测试** 验证，应当看到「Podcast Index 密钥有效」
+
+首次启动的欢迎向导也会询问同一对密钥。
+
+### 注意
+
+- Podcast Index 用当前时间为每个请求签名，系统时钟偏差几分钟就会被拒绝。先查时钟，再查密钥。
+- 这对密钥会随设置导出和完整备份一起走。
+- 在自托管的 Web 版上由服务器签名，密文不会进入浏览器。
+
 ## 无需密钥
 
 以下来源无需任何 API 密钥即可使用：
@@ -168,6 +187,7 @@ Hardcover 会在书籍搜索标签页中新增一个书籍来源，并让你把 
 | **TVmaze** | 电视剧：按标题搜索、分季、分集、发行日历 |
 | **OpenLibrary** | 书籍：按书名或作者搜索、封面、描述 |
 | **Fantlab** | 书籍：搜索、各版本各自的封面、相似作品 |
+| **MusicBrainz** | 音乐：专辑、艺人、版本与曲目表，封面来自 Cover Art Archive |
 | **预制收藏** | 含完整库的 .xcollx 文件，完全离线 |
 
 > **Steam**、**RetroAchievements** 和 **Simkl** 导入器也需要密钥或登录，但那要在它们各自的导入界面上完成，而不是在这里。参见 [[从 Steam 导入|Steam-Import-ZH]]、[[从 RetroAchievements 导入|RetroAchievements-Import-ZH]] 和 [[从 Simkl 导入|Simkl-Import-ZH]]。
@@ -183,9 +203,11 @@ Hardcover 会在书籍搜索标签页中新增一个书籍来源，并让你把 
 | ScreenScraper | 额外的游戏媒体（52 个平台） | 在 screenscraper.fr 上注册免费账号 | 约 2 分钟 |
 | Comic Vine | 漫画和图像小说 | 免费密钥（无内置） | 约 2 分钟 |
 | Hardcover | 书籍（搜索 + 书库导入） | 免费访问密钥（无内置） | 约 2 分钟 |
+| Podcast Index | 播客（搜索 + 剧集源） | 免费密钥/密文对或用内置 | 约 2 分钟 |
 | VNDB | 视觉小说 | 否 | - |
 | AniList / Kitsu | 动画、漫画 | 否 | - |
 | MangaBaka / MangaDex | 漫画 | 否 | - |
 | TVmaze | 电视剧 | 否 | - |
 | OpenLibrary / Fantlab | 书籍 | 否 | - |
+| MusicBrainz | 音乐专辑 | 否 | - |
 | Simkl | 导入电影、电视剧和动画 | 否，在导入界面用代码登录 | 约 1 分钟 |

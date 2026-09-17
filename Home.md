@@ -1,6 +1,6 @@
 # Tonkatsu Box
 
-Free, open-source collection manager for games, movies, TV shows, anime, visual novels, manga, and books.
+Free, open-source collection manager for games, movies, TV shows, anime, visual novels, manga, books, music and podcasts.
 
 ![01-main-all](https://github.com/user-attachments/assets/ac59f668-f88e-4f4a-9772-efb0086e658c)
 

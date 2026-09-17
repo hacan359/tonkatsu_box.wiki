@@ -87,7 +87,6 @@ These features need the desktop or the Android app:
 * **Device-to-device LAN sync**
 * **User profiles** - the server holds one library
 * **Custom data folder** - the location is `TONKATSU_DATA_PATH` instead
-* **Collection hero images**
 
 Everything else works as in the desktop app.
 

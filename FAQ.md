@@ -35,7 +35,7 @@ Download pre-made collections: [tonkatsu-collections](https://github.com/hacan35
 <details>
 <summary><b>Can I mix different media types in one collection?</b></summary>
 
-Yes. A single collection can contain games, movies, TV shows, anime, visual novels, and manga together.
+Yes. A single collection can contain games, movies, TV shows, anime, visual novels, manga, books, albums and podcasts together.
 </details>
 
 <details>
@@ -172,7 +172,7 @@ English, Русский, 中文 (упрощённый), Español, Português (Br
 <details>
 <summary><b>Можно ли смешивать разные типы медиа в одной коллекции?</b></summary>
 
-Да. Одна коллекция может содержать игры, фильмы, сериалы, аниме, визуальные новеллы и мангу вместе.
+Да. Одна коллекция может содержать игры, фильмы, сериалы, аниме, визуальные новеллы, мангу, книги, альбомы и подкасты вместе.
 </details>
 
 <details>

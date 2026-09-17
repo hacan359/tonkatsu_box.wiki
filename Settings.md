@@ -22,6 +22,8 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Cover size** - a slider that scales poster cards across the collection grid, All Items and Browse. Drag it up for bigger covers, which means fewer cards per row; drag it down to fit more.
 
+**Text size** - a slider with four stops from 85% to 130%, with a live preview under it. The value multiplies the text scale the system is already set to, so it stacks with the accessibility setting of the phone or desktop.
+
 **Recommendations** - show or hide the "Similar titles" section on movie and TV show detail pages. When enabled, you'll see recommendations from TMDB at the bottom of each detail screen. Turn off if you prefer a cleaner detail view.
 
 **Hide empty media type filters** - hides media-type chevrons (Games, Movies, TV, Animation, Visual Novels, Manga, Anime, Custom) in the filter bar when there are no items of that type. Applies to the filter bar inside a collection and to the unified all-items view opened from the home tab. Off by default; a currently selected type stays visible even if its count drops to zero so you can still clear the filter.
@@ -30,9 +32,11 @@ The Settings screen is organized into sections. Access it from the **Settings** 
 
 **Rich collection view** - personalize collections with a cover image and description instead of the default cover mosaic. When enabled, collection cards and the collection screen switch to a hero-banner layout. Cover and description are edited from each collection's long-press / right-click **Rename** dialog (the Rename dialog now also handles description and cover). [[Details →|Collections#personalized-view-since-v0280]]
 
+**Collection banner style** - listed while rich collection view is on: **Classic**, **Comic**, **Sticker album**, **Brutalist** and **Strips**. Every style except Classic draws a per-status summary of the collection over the banner - a proportional color bar with a dot-and-count legend, round status badges or boxy counters, depending on the style. Strips splits the photo into one full-bleed picture with two slanted cuts. Comic and Sticker album use a fixed paper-and-ink palette; the others follow the app theme.
+
 ## Data Sources
 
-**API Keys** - configure connections to external databases (IGDB, TMDB, SteamGridDB, ScreenScraper). Shows how many keys are active. Tap to open the full credentials screen.
+**API Keys** - configure connections to external databases (IGDB, TMDB, SteamGridDB, ScreenScraper, Podcast Index). Shows how many keys are active. Tap to open the full credentials screen.
 
 [[Detailed API Keys guide|API Keys Setup]]
 

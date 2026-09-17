@@ -87,7 +87,6 @@ docker compose -f docker-compose.yml -f docker-compose.caddy.yml up -d
 * **设备间局域网同步**
 * **用户配置** - 服务器上只有一个库
 * **自定义数据目录** - 改用 `TONKATSU_DATA_PATH`
-* **收藏大图**
 
 其余功能与桌面端一致。
 

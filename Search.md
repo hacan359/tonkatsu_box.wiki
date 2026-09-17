@@ -1,6 +1,6 @@
 # Search
 
-The Search screen finds games, movies, TV shows, anime, manga, visual novels and books across fourteen catalogs.
+The Search screen finds games, movies, TV shows, anime, manga, visual novels, books, music and podcasts across sixteen catalogs.
 
 ## How it works
 
@@ -30,6 +30,7 @@ Under the bar sits the **Sources** row (desktop): one chip per provider of the c
 | Manga | AniList, MangaBaka, MangaDex, Kitsu | No |
 | Visual Novels | VNDB | No |
 | Books | OpenLibrary, Fantlab, Google Books, Hardcover, ComicVine | Google (or built-in), Hardcover token, ComicVine key; OpenLibrary and Fantlab are keyless |
+| Audio | MusicBrainz (music), Podcast Index (podcasts) | MusicBrainz is keyless; Podcast Index takes a key/secret pair and ships with a built-in one |
 
 Leave the search field empty to browse instead of search: filters and sort apply the same way.
 
@@ -84,6 +85,7 @@ Everything else stays with its provider and is grouped in the sheet under that p
 * **Genre** - multi-select
 * **Tag** - AniList's own tag catalog (~600 entries), cached locally and refreshed weekly
 * **Year** - filters on the start date, so it works for older and cancelled titles too
+* **Studio** (anime) - type a few letters, pick a studio from the live suggestions, and the tab lists that studio's works page by page. While a studio is picked the other filters and the search text stay off and the bar says so. A studio name on an anime card or in a result sheet opens this search
 
 **Anime / Manga (Kitsu)**
 
@@ -118,6 +120,24 @@ An open catalog of manga, manhwa, manhua and light novels. Single-pick dropdowns
 * **Hardcover** - editions with their own covers and localized titles
 * **ComicVine** - comic volumes and issues
 
+**Music (MusicBrainz)**
+
+Albums, EPs and singles from the open music encyclopedia, with covers from the Cover Art Archive.
+
+* **Search by** - All / Title / Artist. Artist answers with that artist's discography instead of records that mention the name
+* **Genre** - the MusicBrainz tag vocabulary (rock, pop, electronic, jazz, metal and the rest)
+* **Type** - Albums (the default), EP, Single, Broadcast, Other, or All types
+* **Releases** - **Studio only** leaves the studio discography and drops live albums, compilations, soundtracks and remixes
+* **Year**
+
+A result sheet opens with an **Editions** strip: every edition of the record, each with its own track list. Pick the edition you have and add it, and the item is saved with that track list for the listened tracker.
+
+**Podcasts (Podcast Index)**
+
+* **Category** and **Language**
+
+With the search field empty, the tab lists trending podcasts for the picked category and language. A podcast is saved together with its episode feed, which feeds the episode checklist on the card.
+
 ## What a card shows
 
 Every card opens its meta line with the **logo of the source** the entry came from, so it is clear at a glance where a title is tracked. Clicking the logo opens that title's page on the source in a browser; entries with no link keep the logo as a plain marker, and hovering it shows the source name.
@@ -150,15 +170,11 @@ With no chips selected, tapping works as before and opens the detail sheet.
 
 Opening Search from a collection's own add button pre-selects that collection's chip. Games ask for the platform once and reuse the answer for every selected collection.
 
-## Discover feed
+## Empty search field
 
-When the search field is empty, a **Discover** feed shows curated sections based on the selected media type:
+With nothing typed, every media type shows the same prompt: **Choose a filter or search**. Pick any filter and the results fill the grid without a single letter typed - that is the browse mode, with sorting and paging as usual.
 
-* **Movies** - Top Rated Movies, Upcoming Movies
-* **TV Shows** - Popular TV Shows, Top Rated TV Shows
-* **Anime** - Popular Anime
-
-Trending is available on all tabs but disabled by default. Customize visible sections via the **Customize** button.
+Poster feeds of what is airing, what is in theaters and what is trending live in the showcase: **Personalization → Showcase**. [[What the showcase shows →|Personalization#showcase]]
 
 ## Tips
 
@@ -166,5 +182,5 @@ Trending is available on all tabs but disabled by default. Customize visible sec
 * **One provider failed?** Its block shows the error and a Retry; the rest of the results are unaffected
 * **Sort greyed out?** Sorting needs a single provider - narrow with **all →** on a block first
 * **Slow search?** IGDB, VNDB and Kitsu may take 1-2 seconds per query - this is normal
-* **Keyless providers** - TVmaze, Kitsu, AniList, MangaDex, MangaBaka, VNDB, OpenLibrary and Fantlab work with no setup at all
+* **Keyless providers** - TVmaze, Kitsu, AniList, MangaDex, MangaBaka, VNDB, OpenLibrary, Fantlab and MusicBrainz work with no setup at all
 * **TMDB and TheTVDB have built-in keys** - movie and TV search works out of the box, but a personal key is recommended for heavy use

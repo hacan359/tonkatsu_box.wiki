@@ -73,7 +73,8 @@ You can use most of the app without setting up any API keys:
 * ✅ Canvas boards
 * ✅ Wishlist
 * ✅ Export and share collections
-* ✅ Search visual novels, anime, manga and books (VNDB, AniList, Kitsu, MangaDex, MangaBaka, OpenLibrary, Fantlab - no key needed)
+* ✅ Search visual novels, anime, manga, books and music (VNDB, AniList, Kitsu, MangaDex, MangaBaka, OpenLibrary, Fantlab, MusicBrainz - no key needed)
+* ✅ Search podcasts and track their episodes (Podcast Index ships with a built-in key pair)
 * ✅ Pick a theme in **Settings → Appearance → Theme** (Dark or Sakura)
 
 API keys are needed to **search** for games (IGDB) and movies or TV shows (TMDB, TheTVDB - both ship with a built-in key). [[Set up API keys|API Keys Setup]]

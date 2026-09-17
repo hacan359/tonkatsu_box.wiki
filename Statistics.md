@@ -19,11 +19,12 @@ The top of the page shows the item total over a wall of covers from your library
 
 * **movies watched**, **episodes**, **manga chapters**, **book pages**
 * **watched & played** hours, with a breakdown of how the hours were obtained: entered by hand, taken from trackers, or estimated from runtime
+* **tracks listened**
 * **average rating**, **replays**, **liked episodes**
 
 ## Library by type
 
-One card per media type - games, movies, TV shows, anime, manga, books, visual novels - with a live status bar (planned / in progress / completed / dropped) and the completion percent.
+One card per media type - games, movies, TV shows, anime, manga, books, visual novels, audio - with a live status bar (planned / in progress / completed / dropped) and the completion percent.
 
 ## Your year, month by month
 

@@ -73,7 +73,8 @@ Windows 和 Linux 版本只需简单下载即可。在 Android 上，你有多�
 * ✅ 看板
 * ✅ 愿望单
 * ✅ 导出和分享收藏
-* ✅ 搜索视觉小说、动画、漫画和书籍（VNDB、AniList、Kitsu、MangaDex、MangaBaka、OpenLibrary、Fantlab，均无需密钥）
+* ✅ 搜索视觉小说、动画、漫画、书籍和音乐（VNDB、AniList、Kitsu、MangaDex、MangaBaka、OpenLibrary、Fantlab、MusicBrainz，均无需密钥）
+* ✅ 搜索播客并标记剧集（Podcast Index 内置了一对密钥）
 * ✅ 在 **设置 → 外观 → 主题** 中选择主题（深色或樱花）
 
 **搜索**游戏（IGDB）以及电影或剧集（TMDB、TheTVDB，两者都自带内置密钥）时需要 API 密钥。[[设置 API 密钥|API-Keys-Setup-ZH]]
