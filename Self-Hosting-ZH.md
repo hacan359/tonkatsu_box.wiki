@@ -34,10 +34,27 @@ http://<服务器IP>:8080
 | `TONKATSU_PORT` | `8080` | Web 界面监听的端口 |
 | `PUID` / `PGID` | `1000` / `1000` | 数据目录中文件的属主 |
 | `TONKATSU_KEY_*` | - | API 密钥，例如 `TONKATSU_KEY_TMDB` |
+| `TONKATSU_AUTH` | `off` | 设为 `token` 时 Web 界面会要求访问令牌 |
+| `TONKATSU_AUTH_TOKEN` | 自动生成 | 用自己的令牌代替自动生成的 |
+| `TONKATSU_BIND` | `0.0.0.0` | 端口发布到宿主机的哪个网卡 |
+| `TONKATSU_IMAGE_HOSTS` | 任意 | 允许抓取封面的主机列表，逗号分隔 |
 
 密钥也可以在应用内填写（**设置 → API 密钥**），它们保存在服务器的 `data/keys.json` 中。通过 `.env` 设置的密钥会覆盖 `keys.json`。
 
 访问外部目录的是服务器而非你的浏览器：容器会附上真实凭据和正确的 user agent，因此没有任何密钥会进入浏览器标签页，也不会遇到 CORS 问题。
+
+## 访问令牌（可选）
+
+默认情况下服务器没有登录：任何能连到端口的人都能使用这个库。如果其他设备也能访问服务器，请在 `.env` 中设置 `TONKATSU_AUTH=token`。此后服务器每次启动都会打印一条登录链接：
+
+```bash
+docker compose logs tonkatsu | grep "Sign in"
+# Sign in: http://localhost:8080/?token=…
+```
+
+把 `localhost` 换成服务器地址后打开该链接：浏览器会保存令牌并把它从地址栏中去掉。没有令牌的浏览器会看到一个粘贴令牌的页面，之后可以在 **设置 → API 密钥** 中更改。令牌保存在 `data/auth_token` 中；删除该文件并重启容器即可签发新令牌，也可以通过 `TONKATSU_AUTH_TOKEN` 指定自己的令牌。
+
+`TONKATSU_BIND=127.0.0.1` 只在本机发布端口。`TONKATSU_IMAGE_HOSTS` 限制服务器从哪些主机抓取封面：逗号分隔的域名列表，子域名包含在内。除非确定需要，否则请留空：不在列表中的封面主机会显示为损坏的图片。
 
 ## 文件
 
@@ -46,6 +63,7 @@ http://<服务器IP>:8080
 | `.env` | 你的本地配置（不提交） |
 | `data/tonkatsu_box.db` | 数据库 |
 | `data/keys.json` | 应用内填写的 API 密钥 |
+| `data/auth_token` | `TONKATSU_AUTH=token` 时的访问令牌 |
 | `data/images/` | 封面缓存 |
 | `data/snapshots/` | 迁移前自动创建的数据库快照 |
 
@@ -92,5 +110,5 @@ docker compose -f docker-compose.yml -f docker-compose.caddy.yml up -d
 
 ## 说明
 
-* Web 版没有账号和密码。请只在局域网内开放 - 不要暴露到公网。
+* Web 版没有账号；`TONKATSU_AUTH=token` 会启用一个共用的访问令牌。请把它留在局域网内或放在 HTTPS 之后 - 没有令牌时不要暴露到公网。
 * 浏览器端完全没有数据库：每一次读写都是对服务器的调用，因此两台设备不会出现数据不一致。
